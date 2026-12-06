@@ -12,22 +12,20 @@
 <meta property="og:image" content="https://valmoregroup.vercel.app/assets/og-image.png">
 <meta property="og:type" content="website">
 <link rel="alternate" hreflang="ar" href="https://valmoregroup.vercel.app/ar/contact">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0;background:#FFFFFF}
-a{color:#8C1D40}a:hover{color:#0A2540}
+a{color:#7E5F35}a:hover{color:#0D1B2A}
 .ph{background:#EDEAE4;display:flex;align-items:center;justify-content:center;text-align:center;color:#5A5F66;font-size:14px;font-style:italic;padding:24px;box-sizing:border-box}
-h1,h2{font-family:Georgia,serif;font-weight:normal}
+h1,h2{font-family:var(--serif);font-weight:normal}
 </style>
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 img{max-width:100%}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #6E8FB5;outline-offset:2px}
-.ph{background-color:#0A2540 !important;background-image:url("/assets/river.svg");background-size:cover;background-position:center}
+.ph{background-color:#0D1B2A !important;background-image:url("/assets/river.svg");background-size:cover;background-position:center}
 .ph.mono{display:flex;align-items:center;justify-content:center}
-.ph.mono span{font-family:Georgia,serif;font-size:96px;color:#FFFFFF;font-style:normal}
+.ph.mono span{font-family:var(--serif);font-size:96px;color:#FFFFFF;font-style:normal}
 input,select,textarea{color:#3A3F47}
 @media (max-width:700px){
  h1{font-size:34px !important}
@@ -36,40 +34,20 @@ input,select,textarea{color:#3A3F47}
  section>div{padding-left:20px !important;padding-right:20px !important}
 }
 </style>
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-<div style="font-family: Arial, Helvetica, sans-serif; color: #3A3F47; width: 100%; min-width: 0">
-<div style="background: #0A2540; color: #FFFFFF; font-size: 13px">
-<div style="max-width: 1240px; margin: 0 auto; padding: 8px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px">
-<span>Dubai · Abu Dhabi · Sharjah · Northern Emirates</span>
-<div style="display: flex; gap: 20px; align-items: center">
-<a href="/careers" style="color: #FFFFFF; text-decoration: none">Careers</a>
-<a href="/insights" style="color: #FFFFFF; text-decoration: none">Insights</a>
-<a href="#" style="color: #FFFFFF; text-decoration: none; font-weight: bold">EN</a>
-<span aria-hidden="true" style="color: #6E8FB5">|</span>
-<a href="/ar/contact" lang="ar" style="color: #DCBBC6; text-decoration: none; font-family: 'Noto Kufi Arabic', Arial, sans-serif">العربية</a>
-</div>
-</div>
-</div>
-<header style="border-bottom: 1px solid #E7E9EC; background: #FFFFFF">
-<div style="max-width: 1240px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-<a href="/" aria-label="Valmore Education Group home"><img src="/assets/valmore-logo-horizontal.png" alt="Valmore Education Group" style="height: 52px; width: auto; display: block"></a>
-<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 26px; font-size: 15px">
-<a href="/about" style="color: #0A2540; text-decoration: none">About</a>
-<a href="/services" style="color: #0A2540; text-decoration: none">Services</a>
-<a href="/packages" style="color: #0A2540; text-decoration: none">Packages</a>
-<a href="/school-management" style="color: #0A2540; text-decoration: none">School Management</a>
-<a href="/#serve" style="color: #0A2540; text-decoration: none">Who we serve</a>
-<a href="/contact" aria-current="page" style="color: #8C1D40; text-decoration: none; font-weight: bold; border-bottom: 2px solid #8C1D40; padding-bottom: 4px">Contact</a>
-<a href="/contact" style="background: #8C1D40; color: #FFFFFF; text-decoration: none; padding: 13px 22px; border-radius: 4px; font-weight: bold">Book a consultation</a>
-</nav>
-</div>
-</header>
+<div style="font-family: var(--sans); color: #3A3F47; width: 100%; min-width: 0">
+<div class="vtop"><div class="w"><span>Dubai · Abu Dhabi · Sharjah · Northern Emirates</span><nav aria-label="Utility"><a href="/careers">Careers</a><a href="/ar/contact" lang="ar" hreflang="ar">العربية</a></nav></div></div>
+<header class="vhdr"><div class="w"><a href="/" aria-label="Valmore Education Group home"><img src="/assets/valmore-logo-horizontal.png" alt="Valmore Education Group" width="176" height="44"></a>
+<button type="button" class="vmenu" aria-expanded="false" aria-controls="vnav" onclick="var n=document.getElementById('vnav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">Menu</button>
+<nav class="vnav" id="vnav" aria-label="Main"><a href="/about">About</a><a href="/services">Services</a><a href="/packages">Packages</a><a href="/school-management">School management</a><a href="/insights">Insights</a><a href="/contact" aria-current="page">Contact</a><a class="vbtn" href="/contact">Book a consultation</a></nav></div></header>
 <section style="background: #EDEAE4">
 <div style="max-width: 1240px; margin: 0 auto; padding: 56px 24px 64px">
 <p style="margin: 0 0 20px; font-size: 14px"><a href="/" style="text-decoration: none">Home</a> › Contact</p>
-<p style="margin: 0 0 10px; color: #8C1D40; font-weight: bold; font-size: 13px; letter-spacing: 2px">CONTACT</p>
-<h1 style="margin: 0 0 18px; color: #0A2540; font-size: 48px; line-height: 1.15; max-width: 900px">Planning a school? Let's talk.</h1>
+<p style="margin: 0 0 10px; color: #7E5F35; font-weight: bold; font-size: 13px; letter-spacing: 2px">CONTACT</p>
+<h1 style="margin: 0 0 18px; color: #0D1B2A; font-size: 48px; line-height: 1.15; max-width: 900px">Planning a school? Let's talk.</h1>
 <p style="margin: 0; font-size: 19px; line-height: 1.6; max-width: 760px">Tell us where you are in your project. We'll come back within two working days with a clear next step.</p>
 </div>
 </section>
@@ -77,28 +55,28 @@ input,select,textarea{color:#3A3F47}
 <div style="max-width: 1240px; margin: 0 auto; padding: 80px 24px">
 <div style="display: flex; flex-wrap: wrap; gap: 48px">
 <form action="https://formsubmit.co/fadi.sawalha@yahoo.com" method="POST"  style="flex: 2 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px"><input type="hidden" name="_subject" value="New enquiry from valmoregroup.com"><input type="hidden" name="_template" value="table"><input type="hidden" name="_next" value="https://valmoregroup.vercel.app/thank-you"><input type="text" name="_honey" style="display: none" tabindex="-1" autocomplete="off" aria-hidden="true">
-<h2 style="margin: 0; color: #0A2540; font-size: 28px">Send an enquiry</h2>
-<div style="display: flex; flex-wrap: wrap; gap: 18px 20px"><label style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px; font-weight: bold; color: #0A2540; font-size: 14px">Full name<input type="text" name="name" required autocomplete="name" style="height: 48px; border: 1px solid #B6BEC6; border-radius: 4px; padding: 0 14px; font-size: 16px; font-family: inherit; background: #FFFFFF; box-sizing: border-box; width: 100%"></label><label style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px; font-weight: bold; color: #0A2540; font-size: 14px">Organisation<input type="text" name="organization" autocomplete="organization" style="height: 48px; border: 1px solid #B6BEC6; border-radius: 4px; padding: 0 14px; font-size: 16px; font-family: inherit; background: #FFFFFF; box-sizing: border-box; width: 100%"></label><label style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px; font-weight: bold; color: #0A2540; font-size: 14px">Email<input type="email" name="email" required autocomplete="email" style="height: 48px; border: 1px solid #B6BEC6; border-radius: 4px; padding: 0 14px; font-size: 16px; font-family: inherit; background: #FFFFFF; box-sizing: border-box; width: 100%"></label><label style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px; font-weight: bold; color: #0A2540; font-size: 14px">Phone (with country code)<input type="tel" name="tel" autocomplete="tel" style="height: 48px; border: 1px solid #B6BEC6; border-radius: 4px; padding: 0 14px; font-size: 16px; font-family: inherit; background: #FFFFFF; box-sizing: border-box; width: 100%"></label></div>
-<div style="display: flex; flex-wrap: wrap; gap: 18px 20px"><label style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px; font-weight: bold; color: #0A2540; font-size: 14px">I am<select name="type" style="height: 48px; border: 1px solid #B6BEC6; border-radius: 4px; padding: 0 14px; font-size: 16px; font-family: inherit; background: #FFFFFF; box-sizing: border-box; width: 100%"><option>An investor or developer</option><option>A school owner</option><option>An international school brand</option><option>A school board member</option><option>Other</option></select></label><label style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px; font-weight: bold; color: #0A2540; font-size: 14px">Emirate<select name="emirate" style="height: 48px; border: 1px solid #B6BEC6; border-radius: 4px; padding: 0 14px; font-size: 16px; font-family: inherit; background: #FFFFFF; box-sizing: border-box; width: 100%"><option>Dubai</option><option>Abu Dhabi</option><option>Sharjah</option><option>Ajman</option><option>Ras Al Khaimah</option><option>Fujairah</option><option>Umm Al Quwain</option></select></label></div>
-<div style="display: flex; flex-wrap: wrap; gap: 18px 20px"><label style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px; font-weight: bold; color: #0A2540; font-size: 14px">Where is your project?<select name="stage" style="height: 48px; border: 1px solid #B6BEC6; border-radius: 4px; padding: 0 14px; font-size: 16px; font-family: inherit; background: #FFFFFF; box-sizing: border-box; width: 100%"><option>An idea, not yet tested</option><option>Feasibility done, applying for permits</option><option>Approved, preparing to open</option><option>An open school</option></select></label></div>
-<label style="display: flex; flex-direction: column; gap: 6px; font-weight: bold; color: #0A2540; font-size: 14px">How can we help?<textarea name="message" rows="5" required style="border: 1px solid #B6BEC6; border-radius: 4px; padding: 12px 14px; font-size: 16px; font-family: inherit; resize: vertical"></textarea></label>
+<h2 style="margin: 0; color: #0D1B2A; font-size: 28px">Send an enquiry</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 18px 20px"><label style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px; font-weight: bold; color: #0D1B2A; font-size: 14px">Full name<input type="text" name="name" required autocomplete="name" style="height: 48px; border: 1px solid #B6BEC6; border-radius: 4px; padding: 0 14px; font-size: 16px; font-family: inherit; background: #FFFFFF; box-sizing: border-box; width: 100%"></label><label style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px; font-weight: bold; color: #0D1B2A; font-size: 14px">Organisation<input type="text" name="organization" autocomplete="organization" style="height: 48px; border: 1px solid #B6BEC6; border-radius: 4px; padding: 0 14px; font-size: 16px; font-family: inherit; background: #FFFFFF; box-sizing: border-box; width: 100%"></label><label style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px; font-weight: bold; color: #0D1B2A; font-size: 14px">Email<input type="email" name="email" required autocomplete="email" style="height: 48px; border: 1px solid #B6BEC6; border-radius: 4px; padding: 0 14px; font-size: 16px; font-family: inherit; background: #FFFFFF; box-sizing: border-box; width: 100%"></label><label style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px; font-weight: bold; color: #0D1B2A; font-size: 14px">Phone (with country code)<input type="tel" name="tel" autocomplete="tel" style="height: 48px; border: 1px solid #B6BEC6; border-radius: 4px; padding: 0 14px; font-size: 16px; font-family: inherit; background: #FFFFFF; box-sizing: border-box; width: 100%"></label></div>
+<div style="display: flex; flex-wrap: wrap; gap: 18px 20px"><label style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px; font-weight: bold; color: #0D1B2A; font-size: 14px">I am<select name="type" style="height: 48px; border: 1px solid #B6BEC6; border-radius: 4px; padding: 0 14px; font-size: 16px; font-family: inherit; background: #FFFFFF; box-sizing: border-box; width: 100%"><option>An investor or developer</option><option>A school owner</option><option>An international school brand</option><option>A school board member</option><option>Other</option></select></label><label style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px; font-weight: bold; color: #0D1B2A; font-size: 14px">Emirate<select name="emirate" style="height: 48px; border: 1px solid #B6BEC6; border-radius: 4px; padding: 0 14px; font-size: 16px; font-family: inherit; background: #FFFFFF; box-sizing: border-box; width: 100%"><option>Dubai</option><option>Abu Dhabi</option><option>Sharjah</option><option>Ajman</option><option>Ras Al Khaimah</option><option>Fujairah</option><option>Umm Al Quwain</option></select></label></div>
+<div style="display: flex; flex-wrap: wrap; gap: 18px 20px"><label style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px; font-weight: bold; color: #0D1B2A; font-size: 14px">Where is your project?<select name="stage" style="height: 48px; border: 1px solid #B6BEC6; border-radius: 4px; padding: 0 14px; font-size: 16px; font-family: inherit; background: #FFFFFF; box-sizing: border-box; width: 100%"><option>An idea, not yet tested</option><option>Feasibility done, applying for permits</option><option>Approved, preparing to open</option><option>An open school</option></select></label></div>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: bold; color: #0D1B2A; font-size: 14px">How can we help?<textarea name="message" rows="5" required style="border: 1px solid #B6BEC6; border-radius: 4px; padding: 12px 14px; font-size: 16px; font-family: inherit; resize: vertical"></textarea></label>
 <label style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.6"><input type="checkbox" name="consent" value="yes" required style="width: 20px; height: 20px; margin-top: 3px; flex: none">I agree that Valmore may contact me about my enquiry.</label>
-<button type="submit" style="align-self: flex-start; height: 52px; background: #8C1D40; color: #FFFFFF; border: none; border-radius: 4px; padding: 0 30px; font-weight: bold; font-size: 16px; font-family: inherit; cursor: pointer">Send enquiry</button>
+<button type="submit" style="align-self: flex-start; height: 52px; background: #8F6D3B; color: #FFFFFF; border: none; border-radius: 4px; padding: 0 30px; font-weight: bold; font-size: 16px; font-family: inherit; cursor: pointer">Send enquiry</button>
 </form>
 <aside style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 22px; background: #EDEAE4; border-radius: 6px; padding: 32px; align-self: flex-start">
-<h2 style="margin: 0; color: #0A2540; font-size: 22px">Other ways to reach us</h2>
-<div><p style="margin: 0 0 4px; color: #5A5F66; font-size: 14px">Office</p><p style="margin: 0; color: #0A2540; font-weight: bold; line-height: 1.6">Dubai, United Arab Emirates</p></div><div><p style="margin: 0 0 4px; color: #5A5F66; font-size: 14px">Response time</p><p style="margin: 0; color: #0A2540; font-weight: bold; line-height: 1.6">Within two working days</p></div><div><p style="margin: 0 0 4px; color: #5A5F66; font-size: 14px">Languages</p><p style="margin: 0; color: #0A2540; font-weight: bold; line-height: 1.6">English and Arabic</p></div></aside></div>
+<h2 style="margin: 0; color: #0D1B2A; font-size: 22px">Other ways to reach us</h2>
+<div><p style="margin: 0 0 4px; color: #5A5F66; font-size: 14px">Office</p><p style="margin: 0; color: #0D1B2A; font-weight: bold; line-height: 1.6">Dubai, United Arab Emirates</p></div><div><p style="margin: 0 0 4px; color: #5A5F66; font-size: 14px">Response time</p><p style="margin: 0; color: #0D1B2A; font-weight: bold; line-height: 1.6">Within two working days</p></div><div><p style="margin: 0 0 4px; color: #5A5F66; font-size: 14px">Languages</p><p style="margin: 0; color: #0D1B2A; font-weight: bold; line-height: 1.6">English and Arabic</p></div></aside></div>
 </div>
 </section>
-<footer style="background: #071B30; color: #B6BEC6; font-size: 14px">
+<footer style="background: #081320; color: #B6BEC6; font-size: 14px">
 <div style="max-width: 1240px; margin: 0 auto; padding: 48px 24px 24px; display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between; align-items: center">
 <img src="/assets/valmore-logo-horizontal-reversed.png" alt="Valmore Education Group" style="height: 52px; width: auto; display: block">
 <nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 10px 24px">
 <a href="/about" style="color: #B6BEC6; text-decoration: none">About</a><a href="/services" style="color: #B6BEC6; text-decoration: none">Services</a><a href="/packages" style="color: #B6BEC6; text-decoration: none">Packages</a><a href="/school-management" style="color: #B6BEC6; text-decoration: none">School Management</a><a href="/insights" style="color: #B6BEC6; text-decoration: none">Insights</a><a href="/careers" style="color: #B6BEC6; text-decoration: none">Careers</a><a href="/contact" style="color: #B6BEC6; text-decoration: none">Contact</a>
 </nav>
 </div>
-<div style="max-width: 1240px; margin: 0 auto; padding: 20px 24px 32px; border-top: 1px solid #23405F; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-size: 13px">
-<span>© 2026 Valmore Education Group L.L.C. · <span lang="ar" style="font-family: 'Noto Kufi Arabic', Arial, sans-serif">مجموعة فالمور للتعليم</span></span>
+<div style="max-width: 1240px; margin: 0 auto; padding: 20px 24px 32px; border-top: 1px solid #24364B; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-size: 13px">
+<span>© 2026 Valmore Education Group L.L.C. · <span lang="ar" style="font-family: var(--sans)">مجموعة فالمور للتعليم</span></span>
 <span><a href="/privacy" style="color: #B6BEC6">Privacy policy</a> · <a href="/terms" style="color: #B6BEC6">Terms of use</a></span>
 </div>
 </footer>

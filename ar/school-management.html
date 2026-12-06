@@ -12,22 +12,20 @@
 <meta property="og:image" content="https://valmoregroup.vercel.app/assets/og-image.png">
 <meta property="og:type" content="website">
 <link rel="alternate" hreflang="en" href="https://valmoregroup.vercel.app/school-management">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700&amp;family=Noto+Sans+Arabic:wght@400;700&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0;background:#FFFFFF}
-a{color:#8C1D40}a:hover{color:#0A2540}
+a{color:#7E5F35}a:hover{color:#0D1B2A}
 .ph{background:#EDEAE4;display:flex;align-items:center;justify-content:center;text-align:center;color:#5A5F66;font-size:14px;font-style:italic;padding:24px;box-sizing:border-box}
-h1,h2,h3{font-family:'Noto Kufi Arabic',Tahoma,sans-serif}
+h1,h2,h3{font-family:var(--serif)}
 </style>
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 img{max-width:100%}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #6E8FB5;outline-offset:2px}
-.ph{background-color:#0A2540 !important;background-image:url("/assets/river.svg");background-size:cover;background-position:center}
+.ph{background-color:#0D1B2A !important;background-image:url("/assets/river.svg");background-size:cover;background-position:center}
 .ph.mono{display:flex;align-items:center;justify-content:center}
-.ph.mono span{font-family:Georgia,serif;font-size:96px;color:#FFFFFF;font-style:normal}
+.ph.mono span{font-family:var(--serif);font-size:96px;color:#FFFFFF;font-style:normal}
 input,select,textarea{color:#3A3F47}
 @media (max-width:700px){
  h1{font-size:34px !important}
@@ -36,117 +34,97 @@ input,select,textarea{color:#3A3F47}
  section>div{padding-left:20px !important;padding-right:20px !important}
 }
 </style>
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-<div dir="rtl" style="font-family: 'Noto Sans Arabic', Tahoma, Arial, sans-serif; color: #3A3F47; width: 100%; min-width: 0; text-align: right">
-<div style="background: #0A2540; color: #FFFFFF; font-size: 14px">
-<div style="max-width: 1240px; margin: 0 auto; padding: 8px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px">
-<span>دبي · أبوظبي · الشارقة · الإمارات الشمالية</span>
-<div style="display: flex; gap: 20px; align-items: center">
-<a href="/ar/careers" style="color: #FFFFFF; text-decoration: none">الوظائف</a>
-<a href="/ar/insights" style="color: #FFFFFF; text-decoration: none">رؤى ومقالات</a>
-<a href="/school-management" lang="en" style="color: #DCBBC6; text-decoration: none; font-family: Arial, sans-serif">EN</a>
-<span aria-hidden="true" style="color: #6E8FB5">|</span>
-<a href="#" style="color: #FFFFFF; text-decoration: none; font-weight: bold">العربية</a>
-</div>
-</div>
-</div>
-<header style="border-bottom: 1px solid #E7E9EC; background: #FFFFFF">
-<div style="max-width: 1240px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-<a href="/ar/" aria-label="مجموعة فالمور للتعليم – الصفحة الرئيسية"><img src="/assets/valmore-logo-horizontal.png" alt="مجموعة فالمور للتعليم" style="height: 52px; width: auto; display: block"></a>
-<nav aria-label="القائمة الرئيسية" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 26px; font-size: 16px">
-<a href="/ar/about" style="color: #0A2540; text-decoration: none">من نحن</a>
-<a href="/ar/services" style="color: #0A2540; text-decoration: none">خدماتنا</a>
-<a href="/ar/packages" style="color: #0A2540; text-decoration: none">الباقات</a>
-<a href="/ar/school-management" aria-current="page" style="color: #8C1D40; text-decoration: none; font-weight: bold; border-bottom: 2px solid #8C1D40; padding-bottom: 4px">إدارة المدارس</a>
-<a href="/ar/#serve" style="color: #0A2540; text-decoration: none">من نخدم</a>
-<a href="/ar/contact" style="color: #0A2540; text-decoration: none">تواصل معنا</a>
-<a href="/ar/contact" style="background: #8C1D40; color: #FFFFFF; text-decoration: none; padding: 13px 22px; border-radius: 4px; font-weight: bold">احجز استشارة</a>
-</nav>
-</div>
-</header>
+<div dir="rtl" style="font-family: var(--sans); color: #3A3F47; width: 100%; min-width: 0; text-align: right">
+<div class="vtop"><div class="w"><span>دبي · أبوظبي · الشارقة · الإمارات الشمالية</span><nav aria-label="روابط سريعة"><a href="/ar/careers">الوظائف</a><a href="/school-management" lang="en" hreflang="en">English</a></nav></div></div>
+<header class="vhdr"><div class="w"><a href="/ar/" aria-label="مجموعة فالمور للتعليم – الصفحة الرئيسية"><img src="/assets/valmore-logo-horizontal.png" alt="مجموعة فالمور للتعليم" width="176" height="44"></a>
+<button type="button" class="vmenu" aria-expanded="false" aria-controls="vnav" onclick="var n=document.getElementById('vnav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">القائمة</button>
+<nav class="vnav" id="vnav" aria-label="القائمة الرئيسية"><a href="/ar/about">من نحن</a><a href="/ar/services">خدماتنا</a><a href="/ar/packages">الباقات</a><a href="/ar/school-management" aria-current="page">إدارة المدارس</a><a href="/ar/insights">رؤى ومقالات</a><a href="/ar/contact">تواصل معنا</a><a class="vbtn" href="/ar/contact">احجز استشارة</a></nav></div></header>
 <section style="background: #EDEAE4">
 <div style="max-width: 1240px; margin: 0 auto; padding: 56px 24px 64px">
 <p style="margin: 0 0 20px; font-size: 14px"><a href="/ar/" style="text-decoration: none">الرئيسية</a> ‹ إدارة المدارس</p>
-<p style="margin: 0 0 10px; color: #8C1D40; font-weight: bold; font-size: 15px;">إدارة المدارس</p>
-<h1 style="margin: 0 0 18px; color: #0A2540; font-size: 40px; line-height: 1.5; max-width: 900px">مدرستكم تُدار وفق المعايير التي تضعونها</h1>
+<p style="margin: 0 0 10px; color: #7E5F35; font-weight: bold; font-size: 15px;">إدارة المدارس</p>
+<h1 style="margin: 0 0 18px; color: #0D1B2A; font-size: 40px; line-height: 1.5; max-width: 900px">مدرستكم تُدار وفق المعايير التي تضعونها</h1>
 <p style="margin: 0; font-size: 19px; line-height: 1.9; max-width: 760px">عقد إدارة مصمَّم حولكم: اختاروا حجم ما نتولاه، واحتفظوا بالقرارات المهمة، وادفعوا جزءًا من الأتعاب مقابل النتائج.</p>
 </div>
 </section>
 <section>
 <div style="max-width: 1240px; margin: 0 auto; padding: 80px 24px">
-<h2 style="margin: 0 0 32px; color: #0A2540; font-size: 32px; line-height: 1.5; font-weight: 600">ثلاثة نماذج للعمل</h2><div style="display: flex; flex-wrap: wrap; gap: 20px"><div style="flex: 1 1 340px; border: 1px solid #E7E9EC; border-radius: 6px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-<span style="width: 52px; height: 52px; border-radius: 50%; background: #8C1D40; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Georgia, serif; font-size: 24px">أ</span>
-<h3 style="margin: 0; color: #0A2540; font-size: 22px">الإدارة الشاملة</h3><p style="margin: 0; line-height: 1.9; flex: 1">نتولى إدارة المدرسة كاملة، ونعيّن المدير ونشرف عليه، ونرفع التقارير إليكم وإلى مجلس الأمناء.</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.6"><strong style="color: #0A2540">الأنسب لـ:</strong> المستثمرون الذين لا يملكون فريقًا تعليميًّا، والعلامات الدولية التي تحتاج إلى مشغّل محلي</p>
-<p style="margin: 0; font-size: 15px"><strong style="color: #0A2540">المدة المعتادة:</strong> 5–10 سنوات</p></div><div style="flex: 1 1 340px; border: 1px solid #E7E9EC; border-radius: 6px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-<span style="width: 52px; height: 52px; border-radius: 50%; background: #8C1D40; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Georgia, serif; font-size: 24px">ب</span>
-<h3 style="margin: 0; color: #0A2540; font-size: 22px">الإدارة الانتقائية</h3><p style="margin: 0; line-height: 1.9; flex: 1">نتولى الحوكمة والجودة، إضافة إلى الوحدات التي تختارونها مثل المالية أو الموارد البشرية أو القبول، ويتولى فريقكم الباقي.</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.6"><strong style="color: #0A2540">الأنسب لـ:</strong> الملّاك الذين لديهم جزء من الفريق</p>
-<p style="margin: 0; font-size: 15px"><strong style="color: #0A2540">المدة المعتادة:</strong> 3–5 سنوات</p></div><div style="flex: 1 1 340px; border: 1px solid #E7E9EC; border-radius: 6px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-<span style="width: 52px; height: 52px; border-radius: 50%; background: #8C1D40; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Georgia, serif; font-size: 24px">ج</span>
-<h3 style="margin: 0; color: #0A2540; font-size: 22px">الإدارة الإشرافية</h3><p style="margin: 0; line-height: 1.9; flex: 1">يدير فريقكم المدرسة، ونحن نضع المعايير ونتابع المؤشرات ونوجّه القادة ونرفع التقارير إلى المجلس.</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.6"><strong style="color: #0A2540">الأنسب لـ:</strong> المدارس القائمة التي تريد ضمان الجودة دون التخلي عن الإدارة</p>
-<p style="margin: 0; font-size: 15px"><strong style="color: #0A2540">المدة المعتادة:</strong> 1–3 سنوات قابلة للتجديد</p></div></div>
+<h2 style="margin: 0 0 32px; color: #0D1B2A; font-size: 32px; line-height: 1.5; font-weight: 600">ثلاثة نماذج للعمل</h2><div style="display: flex; flex-wrap: wrap; gap: 20px"><div style="flex: 1 1 340px; border: 1px solid #E7E9EC; border-radius: 6px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<span style="width: 52px; height: 52px; border-radius: 50%; background: #8F6D3B; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: var(--serif); font-size: 24px">أ</span>
+<h3 style="margin: 0; color: #0D1B2A; font-size: 22px">الإدارة الشاملة</h3><p style="margin: 0; line-height: 1.9; flex: 1">نتولى إدارة المدرسة كاملة، ونعيّن المدير ونشرف عليه، ونرفع التقارير إليكم وإلى مجلس الأمناء.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6"><strong style="color: #0D1B2A">الأنسب لـ:</strong> المستثمرون الذين لا يملكون فريقًا تعليميًّا، والعلامات الدولية التي تحتاج إلى مشغّل محلي</p>
+<p style="margin: 0; font-size: 15px"><strong style="color: #0D1B2A">المدة المعتادة:</strong> 5–10 سنوات</p></div><div style="flex: 1 1 340px; border: 1px solid #E7E9EC; border-radius: 6px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<span style="width: 52px; height: 52px; border-radius: 50%; background: #8F6D3B; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: var(--serif); font-size: 24px">ب</span>
+<h3 style="margin: 0; color: #0D1B2A; font-size: 22px">الإدارة الانتقائية</h3><p style="margin: 0; line-height: 1.9; flex: 1">نتولى الحوكمة والجودة، إضافة إلى الوحدات التي تختارونها مثل المالية أو الموارد البشرية أو القبول، ويتولى فريقكم الباقي.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6"><strong style="color: #0D1B2A">الأنسب لـ:</strong> الملّاك الذين لديهم جزء من الفريق</p>
+<p style="margin: 0; font-size: 15px"><strong style="color: #0D1B2A">المدة المعتادة:</strong> 3–5 سنوات</p></div><div style="flex: 1 1 340px; border: 1px solid #E7E9EC; border-radius: 6px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<span style="width: 52px; height: 52px; border-radius: 50%; background: #8F6D3B; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: var(--serif); font-size: 24px">ج</span>
+<h3 style="margin: 0; color: #0D1B2A; font-size: 22px">الإدارة الإشرافية</h3><p style="margin: 0; line-height: 1.9; flex: 1">يدير فريقكم المدرسة، ونحن نضع المعايير ونتابع المؤشرات ونوجّه القادة ونرفع التقارير إلى المجلس.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6"><strong style="color: #0D1B2A">الأنسب لـ:</strong> المدارس القائمة التي تريد ضمان الجودة دون التخلي عن الإدارة</p>
+<p style="margin: 0; font-size: 15px"><strong style="color: #0D1B2A">المدة المعتادة:</strong> 1–3 سنوات قابلة للتجديد</p></div></div>
 </div>
 </section>
 <section style="background: #F6F4F0">
 <div style="max-width: 1240px; margin: 0 auto; padding: 80px 24px">
-<h2 style="margin: 0 0 12px; color: #0A2540; font-size: 32px; line-height: 1.5; font-weight: 600">عشر وحدات، اثنتان منها في كل عقد</h2><p style="margin: 0 0 32px; font-size: 17px; line-height: 1.9; max-width: 760px">الحوكمة والجودة جزء من كل عقد، لنتمكن دائمًا من رفع التقارير وتحمّل مسؤولية النتائج.</p><div style="display: flex; flex-wrap: wrap; gap: 14px"><div style="flex: 1 1 220px; background: #0A2540; color: #FFFFFF; border: 1px solid #0A2540; border-radius: 6px; padding: 20px; min-height: 96px; box-sizing: border-box">
-<p style="margin: 0 0 6px; font-size: 13px; font-weight: bold; color: #DCBBC6">M1 · مشمولة دائمًا</p><p style="margin: 0; font-weight: bold; line-height: 1.5">الحوكمة والتقارير</p></div><div style="flex: 1 1 220px; background: #0A2540; color: #FFFFFF; border: 1px solid #0A2540; border-radius: 6px; padding: 20px; min-height: 96px; box-sizing: border-box">
-<p style="margin: 0 0 6px; font-size: 13px; font-weight: bold; color: #DCBBC6">M2 · مشمولة دائمًا</p><p style="margin: 0; font-weight: bold; line-height: 1.5">الجودة والجاهزية للتقييم</p></div><div style="flex: 1 1 220px; background: #FFFFFF; color: #0A2540; border: 1px solid #E7E9EC; border-radius: 6px; padding: 20px; min-height: 96px; box-sizing: border-box">
-<p style="margin: 0 0 6px; font-size: 13px; font-weight: bold; color: #8C1D40">M3</p><p style="margin: 0; font-weight: bold; line-height: 1.5">القيادة</p></div><div style="flex: 1 1 220px; background: #FFFFFF; color: #0A2540; border: 1px solid #E7E9EC; border-radius: 6px; padding: 20px; min-height: 96px; box-sizing: border-box">
-<p style="margin: 0 0 6px; font-size: 13px; font-weight: bold; color: #8C1D40">M4</p><p style="margin: 0; font-weight: bold; line-height: 1.5">الإدارة الأكاديمية</p></div><div style="flex: 1 1 220px; background: #FFFFFF; color: #0A2540; border: 1px solid #E7E9EC; border-radius: 6px; padding: 20px; min-height: 96px; box-sizing: border-box">
-<p style="margin: 0 0 6px; font-size: 13px; font-weight: bold; color: #8C1D40">M5</p><p style="margin: 0; font-weight: bold; line-height: 1.5">الموارد البشرية</p></div><div style="flex: 1 1 220px; background: #FFFFFF; color: #0A2540; border: 1px solid #E7E9EC; border-radius: 6px; padding: 20px; min-height: 96px; box-sizing: border-box">
-<p style="margin: 0 0 6px; font-size: 13px; font-weight: bold; color: #8C1D40">M6</p><p style="margin: 0; font-weight: bold; line-height: 1.5">المالية</p></div><div style="flex: 1 1 220px; background: #FFFFFF; color: #0A2540; border: 1px solid #E7E9EC; border-radius: 6px; padding: 20px; min-height: 96px; box-sizing: border-box">
-<p style="margin: 0 0 6px; font-size: 13px; font-weight: bold; color: #8C1D40">M7</p><p style="margin: 0; font-weight: bold; line-height: 1.5">القبول والتسويق</p></div><div style="flex: 1 1 220px; background: #FFFFFF; color: #0A2540; border: 1px solid #E7E9EC; border-radius: 6px; padding: 20px; min-height: 96px; box-sizing: border-box">
-<p style="margin: 0 0 6px; font-size: 13px; font-weight: bold; color: #8C1D40">M8</p><p style="margin: 0; font-weight: bold; line-height: 1.5">التشغيل والمرافق</p></div><div style="flex: 1 1 220px; background: #FFFFFF; color: #0A2540; border: 1px solid #E7E9EC; border-radius: 6px; padding: 20px; min-height: 96px; box-sizing: border-box">
-<p style="margin: 0 0 6px; font-size: 13px; font-weight: bold; color: #8C1D40">M9</p><p style="margin: 0; font-weight: bold; line-height: 1.5">الامتثال والعلاقات الحكومية</p></div><div style="flex: 1 1 220px; background: #FFFFFF; color: #0A2540; border: 1px solid #E7E9EC; border-radius: 6px; padding: 20px; min-height: 96px; box-sizing: border-box">
-<p style="margin: 0 0 6px; font-size: 13px; font-weight: bold; color: #8C1D40">M10</p><p style="margin: 0; font-weight: bold; line-height: 1.5">النمو والتوسّع</p></div></div>
+<h2 style="margin: 0 0 12px; color: #0D1B2A; font-size: 32px; line-height: 1.5; font-weight: 600">عشر وحدات، اثنتان منها في كل عقد</h2><p style="margin: 0 0 32px; font-size: 17px; line-height: 1.9; max-width: 760px">الحوكمة والجودة جزء من كل عقد، لنتمكن دائمًا من رفع التقارير وتحمّل مسؤولية النتائج.</p><div style="display: flex; flex-wrap: wrap; gap: 14px"><div style="flex: 1 1 220px; background: #0D1B2A; color: #FFFFFF; border: 1px solid #0D1B2A; border-radius: 6px; padding: 20px; min-height: 96px; box-sizing: border-box">
+<p style="margin: 0 0 6px; font-size: 13px; font-weight: bold; color: #D6BE93">M1 · مشمولة دائمًا</p><p style="margin: 0; font-weight: bold; line-height: 1.5">الحوكمة والتقارير</p></div><div style="flex: 1 1 220px; background: #0D1B2A; color: #FFFFFF; border: 1px solid #0D1B2A; border-radius: 6px; padding: 20px; min-height: 96px; box-sizing: border-box">
+<p style="margin: 0 0 6px; font-size: 13px; font-weight: bold; color: #D6BE93">M2 · مشمولة دائمًا</p><p style="margin: 0; font-weight: bold; line-height: 1.5">الجودة والجاهزية للتقييم</p></div><div style="flex: 1 1 220px; background: #FFFFFF; color: #0D1B2A; border: 1px solid #E7E9EC; border-radius: 6px; padding: 20px; min-height: 96px; box-sizing: border-box">
+<p style="margin: 0 0 6px; font-size: 13px; font-weight: bold; color: #7E5F35">M3</p><p style="margin: 0; font-weight: bold; line-height: 1.5">القيادة</p></div><div style="flex: 1 1 220px; background: #FFFFFF; color: #0D1B2A; border: 1px solid #E7E9EC; border-radius: 6px; padding: 20px; min-height: 96px; box-sizing: border-box">
+<p style="margin: 0 0 6px; font-size: 13px; font-weight: bold; color: #7E5F35">M4</p><p style="margin: 0; font-weight: bold; line-height: 1.5">الإدارة الأكاديمية</p></div><div style="flex: 1 1 220px; background: #FFFFFF; color: #0D1B2A; border: 1px solid #E7E9EC; border-radius: 6px; padding: 20px; min-height: 96px; box-sizing: border-box">
+<p style="margin: 0 0 6px; font-size: 13px; font-weight: bold; color: #7E5F35">M5</p><p style="margin: 0; font-weight: bold; line-height: 1.5">الموارد البشرية</p></div><div style="flex: 1 1 220px; background: #FFFFFF; color: #0D1B2A; border: 1px solid #E7E9EC; border-radius: 6px; padding: 20px; min-height: 96px; box-sizing: border-box">
+<p style="margin: 0 0 6px; font-size: 13px; font-weight: bold; color: #7E5F35">M6</p><p style="margin: 0; font-weight: bold; line-height: 1.5">المالية</p></div><div style="flex: 1 1 220px; background: #FFFFFF; color: #0D1B2A; border: 1px solid #E7E9EC; border-radius: 6px; padding: 20px; min-height: 96px; box-sizing: border-box">
+<p style="margin: 0 0 6px; font-size: 13px; font-weight: bold; color: #7E5F35">M7</p><p style="margin: 0; font-weight: bold; line-height: 1.5">القبول والتسويق</p></div><div style="flex: 1 1 220px; background: #FFFFFF; color: #0D1B2A; border: 1px solid #E7E9EC; border-radius: 6px; padding: 20px; min-height: 96px; box-sizing: border-box">
+<p style="margin: 0 0 6px; font-size: 13px; font-weight: bold; color: #7E5F35">M8</p><p style="margin: 0; font-weight: bold; line-height: 1.5">التشغيل والمرافق</p></div><div style="flex: 1 1 220px; background: #FFFFFF; color: #0D1B2A; border: 1px solid #E7E9EC; border-radius: 6px; padding: 20px; min-height: 96px; box-sizing: border-box">
+<p style="margin: 0 0 6px; font-size: 13px; font-weight: bold; color: #7E5F35">M9</p><p style="margin: 0; font-weight: bold; line-height: 1.5">الامتثال والعلاقات الحكومية</p></div><div style="flex: 1 1 220px; background: #FFFFFF; color: #0D1B2A; border: 1px solid #E7E9EC; border-radius: 6px; padding: 20px; min-height: 96px; box-sizing: border-box">
+<p style="margin: 0 0 6px; font-size: 13px; font-weight: bold; color: #7E5F35">M10</p><p style="margin: 0; font-weight: bold; line-height: 1.5">النمو والتوسّع</p></div></div>
 </div>
 </section>
 <section>
 <div style="max-width: 1240px; margin: 0 auto; padding: 80px 24px">
 <div style="display: flex; flex-wrap: wrap; gap: 48px">
-<div style="flex: 1 1 400px; min-width: 0"><h2 style="margin: 0 0 20px; color: #0A2540; font-size: 26px">ما تحتفظون به دائمًا</h2><ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 17px"><li style="display: flex; gap: 12px; line-height: 1.9"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#8C1D40" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>الخطة الاستراتيجية والميزانية السنوية والرسوم الدراسية</span></li><li style="display: flex; gap: 12px; line-height: 1.9"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#8C1D40" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>الإنفاق الرأسمالي وأي مرحلة أو فرع جديد</span></li><li style="display: flex; gap: 12px; line-height: 1.9"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#8C1D40" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>ملكية جميع الأصول والوثائق والأنظمة والبيانات</span></li></ul></div>
-<div style="flex: 1 1 400px; min-width: 0"><h2 style="margin: 0 0 20px; color: #0A2540; font-size: 26px">النتائج التي نتحمّل مسؤوليتها</h2><ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 17px"><li style="display: flex; gap: 12px; line-height: 1.9"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#8C1D40" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>الالتحاق مقارنة بالخطة</span></li><li style="display: flex; gap: 12px; line-height: 1.9"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#8C1D40" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>نتيجة التقييم المدرسي مقارنة بالمستهدف</span></li><li style="display: flex; gap: 12px; line-height: 1.9"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#8C1D40" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>النتيجة التشغيلية مقارنة بالميزانية</span></li><li style="display: flex; gap: 12px; line-height: 1.9"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#8C1D40" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>رضا أولياء الأمور وإعادة التسجيل</span></li><li style="display: flex; gap: 12px; line-height: 1.9"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#8C1D40" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>الاحتفاظ بالمعلمين</span></li><li style="display: flex; gap: 12px; line-height: 1.9"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#8C1D40" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>الامتثال: لا ملاحظات ولا تصاريح منتهية</span></li></ul></div>
+<div style="flex: 1 1 400px; min-width: 0"><h2 style="margin: 0 0 20px; color: #0D1B2A; font-size: 26px">ما تحتفظون به دائمًا</h2><ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 17px"><li style="display: flex; gap: 12px; line-height: 1.9"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#7E5F35" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>الخطة الاستراتيجية والميزانية السنوية والرسوم الدراسية</span></li><li style="display: flex; gap: 12px; line-height: 1.9"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#7E5F35" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>الإنفاق الرأسمالي وأي مرحلة أو فرع جديد</span></li><li style="display: flex; gap: 12px; line-height: 1.9"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#7E5F35" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>ملكية جميع الأصول والوثائق والأنظمة والبيانات</span></li></ul></div>
+<div style="flex: 1 1 400px; min-width: 0"><h2 style="margin: 0 0 20px; color: #0D1B2A; font-size: 26px">النتائج التي نتحمّل مسؤوليتها</h2><ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 17px"><li style="display: flex; gap: 12px; line-height: 1.9"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#7E5F35" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>الالتحاق مقارنة بالخطة</span></li><li style="display: flex; gap: 12px; line-height: 1.9"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#7E5F35" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>نتيجة التقييم المدرسي مقارنة بالمستهدف</span></li><li style="display: flex; gap: 12px; line-height: 1.9"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#7E5F35" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>النتيجة التشغيلية مقارنة بالميزانية</span></li><li style="display: flex; gap: 12px; line-height: 1.9"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#7E5F35" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>رضا أولياء الأمور وإعادة التسجيل</span></li><li style="display: flex; gap: 12px; line-height: 1.9"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#7E5F35" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>الاحتفاظ بالمعلمين</span></li><li style="display: flex; gap: 12px; line-height: 1.9"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="flex: none; margin-top: 4px"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#7E5F35" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>الامتثال: لا ملاحظات ولا تصاريح منتهية</span></li></ul></div>
 </div>
 </div>
 </section>
-<section style="background: #8C1D40">
+<section style="background: #13263A">
 <div style="max-width: 1240px; margin: 0 auto; padding: 64px 24px">
-<h2 style="margin: 0 0 14px; color: #FFFFFF; font-size: 28px">أتعاب مرتبطة بالنتائج</h2><p style="margin: 0; color: #F4E8EC; font-size: 18px; line-height: 1.9; max-width: 860px">في الإدارة الشاملة، يرتبط جزء من أتعابنا (عادةً 20–30%) بتحقيق المؤشرات المتفق عليها. وتتحمل المدرسة دائمًا رواتب الموظفين والإنفاق الرأسمالي، لا من أتعابنا.</p>
+<h2 style="margin: 0 0 14px; color: #FFFFFF; font-size: 28px">أتعاب مرتبطة بالنتائج</h2><p style="margin: 0; color: #F3ECDF; font-size: 18px; line-height: 1.9; max-width: 860px">في الإدارة الشاملة، يرتبط جزء من أتعابنا (عادةً 20–30%) بتحقيق المؤشرات المتفق عليها. وتتحمل المدرسة دائمًا رواتب الموظفين والإنفاق الرأسمالي، لا من أتعابنا.</p>
 </div>
 </section>
 <section>
 <div style="max-width: 1240px; margin: 0 auto; padding: 80px 24px">
-<h2 style="margin: 0 0 32px; color: #0A2540; font-size: 32px; line-height: 1.5; font-weight: 600">كيف نبدأ</h2><ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 32px"><li style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 10px">
-<span style="font-family: Georgia, serif; font-size: 36px; color: #8C1D40">01</span><h3 style="margin: 0; color: #0A2540; font-size: 20px">الاستكشاف</h3><p style="margin: 0; line-height: 1.9">نراجع المدرسة وبياناتها وأهدافكم.</p></li><li style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 10px">
-<span style="font-family: Georgia, serif; font-size: 36px; color: #8C1D40">02</span><h3 style="margin: 0; color: #0A2540; font-size: 20px">العرض</h3><p style="margin: 0; line-height: 1.9">نوصي بالنموذج والوحدات والمؤشرات والأتعاب.</p></li><li style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 10px">
-<span style="font-family: Georgia, serif; font-size: 36px; color: #8C1D40">03</span><h3 style="margin: 0; color: #0A2540; font-size: 20px">الاتفاق</h3><p style="margin: 0; line-height: 1.9">عقد واضح يتضمن مصفوفة الصلاحيات وخطة الخروج.</p></li><li style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 10px">
-<span style="font-family: Georgia, serif; font-size: 36px; color: #8C1D40">04</span><h3 style="margin: 0; color: #0A2540; font-size: 20px">الانطلاق</h3><p style="margin: 0; line-height: 1.9">خطة بدء لـ 90 يومًا، ثم تقارير شهرية.</p></li></ol>
+<h2 style="margin: 0 0 32px; color: #0D1B2A; font-size: 32px; line-height: 1.5; font-weight: 600">كيف نبدأ</h2><ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 32px"><li style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: var(--serif); font-size: 36px; color: #7E5F35">01</span><h3 style="margin: 0; color: #0D1B2A; font-size: 20px">الاستكشاف</h3><p style="margin: 0; line-height: 1.9">نراجع المدرسة وبياناتها وأهدافكم.</p></li><li style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: var(--serif); font-size: 36px; color: #7E5F35">02</span><h3 style="margin: 0; color: #0D1B2A; font-size: 20px">العرض</h3><p style="margin: 0; line-height: 1.9">نوصي بالنموذج والوحدات والمؤشرات والأتعاب.</p></li><li style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: var(--serif); font-size: 36px; color: #7E5F35">03</span><h3 style="margin: 0; color: #0D1B2A; font-size: 20px">الاتفاق</h3><p style="margin: 0; line-height: 1.9">عقد واضح يتضمن مصفوفة الصلاحيات وخطة الخروج.</p></li><li style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: var(--serif); font-size: 36px; color: #7E5F35">04</span><h3 style="margin: 0; color: #0D1B2A; font-size: 20px">الانطلاق</h3><p style="margin: 0; line-height: 1.9">خطة بدء لـ 90 يومًا، ثم تقارير شهرية.</p></li></ol>
 </div>
 </section>
-<section style="background: #0A2540; color: #FFFFFF">
+<section style="background: #0D1B2A; color: #FFFFFF">
 <div style="max-width: 1240px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; gap: 24px 48px; align-items: center; justify-content: space-between">
 <div style="flex: 1 1 520px; min-width: 0">
 <h2 style="margin: 0 0 12px; font-size: 32px; line-height: 1.4; color: #FFFFFF">تخططون لإنشاء مدرسة؟ لنتحدث.</h2>
 <p style="margin: 0; color: #B6BEC6; font-size: 17px; line-height: 1.7">أخبرونا أين وصلتم في مشروعكم، وسنعود إليكم خلال يومَي عمل بخطوة تالية واضحة.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 14px">
-<a href="/ar/contact" style="background: #8C1D40; color: #FFFFFF; text-decoration: none; padding: 16px 28px; border-radius: 4px; font-weight: bold">احجز استشارة</a>
+<a href="/ar/contact" style="background: #8F6D3B; color: #FFFFFF; text-decoration: none; padding: 16px 28px; border-radius: 4px; font-weight: bold">احجز استشارة</a>
 <a href="/ar/services" style="border: 2px solid #FFFFFF; color: #FFFFFF; text-decoration: none; padding: 14px 26px; border-radius: 4px; font-weight: bold">استكشف خدماتنا</a>
 </div>
 </div>
 </section>
-<footer style="background: #071B30; color: #B6BEC6; font-size: 15px">
+<footer style="background: #081320; color: #B6BEC6; font-size: 15px">
 <div style="max-width: 1240px; margin: 0 auto; padding: 48px 24px 24px; display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between; align-items: center">
 <img src="/assets/valmore-logo-stacked-bilingual-reversed.png" alt="مجموعة فالمور للتعليم" style="height: 110px; width: auto; display: block">
 <nav aria-label="روابط التذييل" style="display: flex; flex-wrap: wrap; gap: 10px 24px">
 <a href="/ar/about" style="color: #B6BEC6; text-decoration: none">من نحن</a><a href="/ar/services" style="color: #B6BEC6; text-decoration: none">خدماتنا</a><a href="/ar/packages" style="color: #B6BEC6; text-decoration: none">الباقات</a><a href="/ar/school-management" style="color: #B6BEC6; text-decoration: none">إدارة المدارس</a><a href="/ar/insights" style="color: #B6BEC6; text-decoration: none">رؤى ومقالات</a><a href="/ar/careers" style="color: #B6BEC6; text-decoration: none">الوظائف</a><a href="/ar/contact" style="color: #B6BEC6; text-decoration: none">تواصل معنا</a>
 </nav>
 </div>
-<div style="max-width: 1240px; margin: 0 auto; padding: 20px 24px 32px; border-top: 1px solid #23405F; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-size: 14px">
+<div style="max-width: 1240px; margin: 0 auto; padding: 20px 24px 32px; border-top: 1px solid #24364B; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-size: 14px">
 <span>© 2026 مجموعة فالمور للتعليم ذ.م.م</span>
 <span><a href="/ar/privacy" style="color: #B6BEC6">سياسة الخصوصية</a> · <a href="/ar/terms" style="color: #B6BEC6">شروط الاستخدام</a></span>
 </div>

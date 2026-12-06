@@ -10,46 +10,46 @@
 /* VOICE: calm internal working form. IDEA: a printed founder worksheet. PICTURE: the form itself.
    COLOUR: Valmore navy, crimson accent, stone panels. TYPE: Georgia titles, Arial body. LAYOUT: one column, sticky progress. */
 *{box-sizing:border-box;min-width:0}
-body{margin:0;font:16px/1.55 Arial,Helvetica,sans-serif;color:#3A3F47;background:#F6F4F0}
-h1,h2,legend .nm{font-family:Georgia,serif;font-weight:normal;color:#0A2540}
-a{color:#8C1D40}
+body{margin:0;font:16px/1.55 var(--sans);color:#3A3F47;background:#F6F4F0}
+h1,h2,legend .nm{font-family:var(--serif);font-weight:normal;color:#0D1B2A}
+a{color:#7E5F35}
 .top{background:#FFFFFF;border-bottom:1px solid #E7E9EC}
 .top .in{max-width:960px;margin:0 auto;padding:16px 20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
 .top img{height:46px;width:auto;display:block}
-.tag{background:#F4E8EC;color:#8C1D40;font-weight:bold;font-size:13px;padding:6px 12px;border-radius:20px}
+.tag{background:#F3ECDF;color:#7E5F35;font-weight:bold;font-size:13px;padding:6px 12px;border-radius:20px}
 .wrap{max-width:960px;margin:0 auto;padding:32px 20px 80px}
-.intro{background:#0A2540;color:#FFFFFF;border-radius:8px;padding:32px}
+.intro{background:#0D1B2A;color:#FFFFFF;border-radius:8px;padding:32px}
 .intro h1{color:#FFFFFF;margin:0 0 12px;font-size:36px;line-height:1.15}
 .intro p{margin:0 0 10px;color:#DDE3EA;max-width:720px}
 .card{background:#FFFFFF;border:1px solid #E7E9EC;border-radius:8px;padding:24px;margin-top:24px}
 .card h2{margin:0 0 16px;font-size:24px}
 .row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:12px}
 .row.three{grid-template-columns:repeat(3,minmax(0,1fr))}
-.f{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:bold;color:#0A2540}
+.f{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:bold;color:#0D1B2A}
 .f.wide{margin-top:12px}
-input[type=text],input[type=email],input[type=number],select,textarea{font:16px Arial,sans-serif;color:#3A3F47;border:1px solid #B6BEC6;border-radius:4px;padding:10px 12px;min-height:44px;background:#FFFFFF;width:100%}
+input[type=text],input[type=email],input[type=number],select,textarea{font:16px var(--sans);color:#3A3F47;border:1px solid #B6BEC6;border-radius:4px;padding:10px 12px;min-height:44px;background:#FFFFFF;width:100%}
 textarea{resize:vertical}
 input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #6E8FB5;outline-offset:2px}
 .jump{position:sticky;top:0;z-index:5;background:#F6F4F0;padding:12px 0;margin-top:24px;border-bottom:1px solid #E7E9EC}
 .jump .bar{height:8px;background:#E7E9EC;border-radius:4px;overflow:hidden;margin-bottom:10px}
-.jump .bar i{display:block;height:100%;width:0;background:#8C1D40;transition:width .3s}
+.jump .bar i{display:block;height:100%;width:0;background:#8F6D3B;transition:width .3s}
 .jump .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:14px}
 .jump nav{display:flex;gap:8px;overflow-x:auto;padding-top:8px}
-.jump nav a{flex:none;text-decoration:none;background:#FFFFFF;border:1px solid #B6BEC6;color:#0A2540;border-radius:20px;padding:6px 12px;font-size:14px}
-.jump nav a span{color:#8C1D40}
+.jump nav a{flex:none;text-decoration:none;background:#FFFFFF;border:1px solid #B6BEC6;color:#0D1B2A;border-radius:20px;padding:6px 12px;font-size:14px}
+.jump nav a span{color:#7E5F35}
 .grp h2{font-size:28px;margin:40px 0 4px}
-.grp h2 span{font-family:Arial,sans-serif;font-size:14px;color:#8C1D40;margin-left:8px}
+.grp h2 span{font-family:var(--sans);font-size:14px;color:#7E5F35;margin-left:8px}
 .svc{background:#FFFFFF;border:1px solid #E7E9EC;border-radius:8px;padding:20px 22px;margin:16px 0 0}
 .svc.done{border-color:#2E7D5B;box-shadow:inset 4px 0 0 #2E7D5B}
 legend{display:flex;gap:12px;align-items:baseline;padding:0 6px}
-legend .num{font-family:Georgia,serif;color:#8C1D40;font-size:24px}
+legend .num{font-family:var(--serif);color:#7E5F35;font-size:24px}
 legend .nm{font-size:21px}
 .desc{margin:4px 0 12px;font-size:15px}
 details.more{margin:0 0 14px;border:1px solid #E7E9EC;border-radius:6px;background:#F9F8F5}
-details.more summary{cursor:pointer;padding:10px 14px;min-height:44px;display:flex;align-items:center;font-weight:bold;color:#8C1D40;font-size:14px}
+details.more summary{cursor:pointer;padding:10px 14px;min-height:44px;display:flex;align-items:center;font-weight:bold;color:#7E5F35;font-size:14px}
 details.more summary:hover{text-decoration:underline}
 details.more dl{margin:0;padding:4px 16px 14px;display:grid;grid-template-columns:170px minmax(0,1fr);gap:8px 16px;font-size:15px}
-details.more dt{font-weight:bold;color:#0A2540}
+details.more dt{font-weight:bold;color:#0D1B2A}
 details.more dd{margin:0}
 @media(max-width:760px){details.more dl{grid-template-columns:minmax(0,1fr);gap:2px}details.more dd{margin-bottom:8px}}
 .req{color:#B42318}
@@ -60,21 +60,23 @@ details.more dd{margin:0}
 .f.bad input,.f.bad select{border-color:#B42318;background:#FDF3F2}
 .radios.bad label{border-color:#B42318}
 .hint{color:#5A5F66;font-size:14px}
-.ql{margin:0 0 6px;font-weight:bold;color:#0A2540;font-size:14px}
+.ql{margin:0 0 6px;font-weight:bold;color:#0D1B2A;font-size:14px}
 .radios{display:flex;flex-wrap:wrap;gap:8px}
 .radios label{display:flex;align-items:center;gap:8px;border:1px solid #B6BEC6;border-radius:22px;padding:8px 14px;min-height:44px;cursor:pointer;font-size:15px}
-.radios input{width:18px;height:18px;accent-color:#8C1D40}
-.radios label:has(input:checked){background:#0A2540;color:#FFFFFF;border-color:#0A2540}
+.radios input{width:18px;height:18px;accent-color:#7E5F35}
+.radios label:has(input:checked){background:#0D1B2A;color:#FFFFFF;border-color:#0D1B2A}
 .submit{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:16px}
-button{font:bold 16px Arial,sans-serif;background:#8C1D40;color:#FFFFFF;border:0;border-radius:4px;padding:0 28px;min-height:52px;cursor:pointer}
-button.ghost{background:#FFFFFF;color:#0A2540;border:2px solid #0A2540}
+button{font:bold 16px var(--sans);background:#8F6D3B;color:#FFFFFF;border:0;border-radius:4px;padding:0 28px;min-height:52px;cursor:pointer}
+button.ghost{background:#FFFFFF;color:#0D1B2A;border:2px solid #0D1B2A}
 .msg{font-size:14px;color:#5A5F66}
 .err{color:#B42318;font-weight:bold}
 .check{display:flex;gap:10px;align-items:flex-start;font-size:15px;margin-top:14px}
-.check input{width:20px;height:20px;margin-top:2px;accent-color:#8C1D40;flex:none}
+.check input{width:20px;height:20px;margin-top:2px;accent-color:#7E5F35;flex:none}
 @media(max-width:760px){.row,.row.three{grid-template-columns:minmax(0,1fr)}.intro h1{font-size:28px}.grp h2{font-size:23px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
 <div class="top"><div class="in"><a href="/" aria-label="Valmore Education Group home"><img src="/assets/valmore-logo-horizontal.png" alt="Valmore Education Group"></a><span class="tag">Founders only · Confidential</span></div></div>
