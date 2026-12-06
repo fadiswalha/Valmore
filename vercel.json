@@ -1,6 +1,13 @@
 {
  "cleanUrls": true,
  "trailingSlash": false,
+ "redirects": [
+  {
+   "source": "/partners-survey",
+   "destination": "/founders-survey",
+   "permanent": true
+  }
+ ],
  "headers": [
   {
    "source": "/(.*)",
