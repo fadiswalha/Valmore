@@ -52,6 +52,13 @@ details.more dl{margin:0;padding:4px 16px 14px;display:grid;grid-template-column
 details.more dt{font-weight:bold;color:#0A2540}
 details.more dd{margin:0}
 @media(max-width:760px){details.more dl{grid-template-columns:minmax(0,1fr);gap:2px}details.more dd{margin-bottom:8px}}
+.req{color:#B42318}
+.na{display:none;margin:10px 0 0;font-size:14px;color:#5A5F66}
+.svc.skip .na{display:block}
+.svc.skip .row .req{display:none}
+.svc.missing{border-color:#B42318;box-shadow:inset 4px 0 0 #B42318}
+.f.bad input,.f.bad select{border-color:#B42318;background:#FDF3F2}
+.radios.bad label{border-color:#B42318}
 .hint{color:#5A5F66;font-size:14px}
 .ql{margin:0 0 6px;font-weight:bold;color:#0A2540;font-size:14px}
 .radios{display:flex;flex-wrap:wrap;gap:8px}
@@ -75,7 +82,7 @@ button.ghost{background:#FFFFFF;color:#0A2540;border:2px solid #0A2540}
 <div class="intro">
 <h1>Partner questionnaire: our 38 services</h1>
 <p>For each service, tell us whether you can deliver it, what you think we should charge, and how many people it needs for one school. Your answers will set our price list and who leads each service.</p>
-<p>It takes about 30–40 minutes. Your answers are saved in this browser as you go, so you can close the page and come back. Nothing is sent until you press <strong>Submit</strong>.</p>
+<p>It takes about 30–40 minutes. Your answers are saved in this browser as you go, so you can close the page and come back. Nothing is sent until you press <strong>Submit</strong>. Questions marked <span class="req">*</span> are required; if a service is not your area, fee, people and time can be left empty.</p>
 </div>
 <form id="qf" action="https://formsubmit.co/fadi.sawalha@yahoo.com" method="POST" novalidate>
 <input type="hidden" name="_subject" value="Valmore partner questionnaire">
@@ -86,8 +93,8 @@ button.ghost{background:#FFFFFF;color:#0A2540;border:2px solid #0A2540}
 <div class="card">
 <h2>About you</h2>
 <div class="row three">
-<label class="f">Full name (required)<input type="text" name="name" id="pname" autocomplete="name" required></label>
-<label class="f">Email (required)<input type="email" name="email" id="pemail" autocomplete="email" required></label>
+<label class="f"><span>Name <span class="req">*</span></span><input type="text" name="name" id="pname" autocomplete="name" required></label>
+<label class="f">Email<input type="email" name="email" id="pemail" autocomplete="email"></label>
 <label class="f">Phone<input type="text" name="phone" autocomplete="tel" inputmode="tel"></label>
 </div>
 <label class="f wide">Your main areas of expertise<textarea name="expertise" rows="2" placeholder="e.g. school leadership, finance, recruitment, regulatory"></textarea></label>
@@ -102,51 +109,54 @@ button.ghost{background:#FFFFFF;color:#0A2540;border:2px solid #0A2540}
 <legend><span class="num">1</span><span class="nm">Feasibility and financial model</span></legend>
 <p class="desc">Market demand, fees, enrolment ramp-up, costs, funding, break-even and return.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Tell the investor whether the school is worth building, and on what terms.</dd><dt>Scope</dt><dd>Catchment and demand analysis; competitor schools, fees and ratings; curriculum and fee-band recommendation; enrolment ramp-up; capex and opex; staffing cost; total investment, equity and loan; cash flow, break-even and ROI; sensitivity scenarios.</dd><dt>Deliverables</dt><dd>Feasibility report; financial model and dashboard; go / no-go recommendation.</dd><dt>Client and trigger</dt><dd>Investor or developer with a plot or an idea, before committing capital.</dd><dt>Typical duration</dt><dd>4–6 weeks.</dd><dt>Team</dt><dd>Strategy and Finance.</dd><dt>Success measures</dt><dd>Investment decision taken on the report; model accepted by the bank or investors; actual enrolment within 10% of plan in year 1.</dd></dl></details>
-<div class="q"><p class="ql" id="cap1-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap1-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap1-l">
 <label><input type="radio" name="s1_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s1_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s1_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s1_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s1_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s1_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s1_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s1_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s1_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s1_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s1_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s1_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="2" id="s2">
 <legend><span class="num">2</span><span class="nm">Vision, mission and strategic plan</span></legend>
 <p class="desc">School identity, values and a 3–5 year plan with goals and KPIs.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Give the school a clear identity and a plan that guides every later decision.</dd><dt>Scope</dt><dd>Owner and stakeholder workshops; vision, mission and values; unique selling points; 3–5 year goals; KPIs and targets.</dd><dt>Deliverables</dt><dd>Identity statement; strategic plan; KPI scorecard.</dd><dt>Client and trigger</dt><dd>Owner after a positive feasibility decision; existing schools resetting direction.</dd><dt>Typical duration</dt><dd>3–4 weeks.</dd><dt>Team</dt><dd>Strategy and Finance with Academic and Quality.</dd><dt>Success measures</dt><dd>Plan approved by the board; KPIs used in board reports.</dd></dl></details>
-<div class="q"><p class="ql" id="cap2-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap2-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap2-l">
 <label><input type="radio" name="s2_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s2_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s2_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s2_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s2_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s2_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s2_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s2_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s2_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s2_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s2_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s2_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="3" id="s3">
 <legend><span class="num">3</span><span class="nm">Academic plan</span></legend>
 <p class="desc">Curriculum choice and a full academic plan ready for the regulator.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Produce the academic plan the regulator needs to approve the school, and the blueprint for teaching.</dd><dt>Scope</dt><dd>Curriculum choice and rationale; phases and grade structure; timetable and curriculum hours; mandatory subjects (Arabic, Islamic Education, Moral Education, UAE Social Studies); assessment, inclusion, wellbeing and language approaches; staffing assumptions; alignment to the regulator&#x27;s template (KHDA, ADEK, SPEA or MoE); responses to regulator comments.</dd><dt>Deliverables</dt><dd>Submission-ready academic plan; responses to queries until approval.</dd><dt>Client and trigger</dt><dd>Owner ready to apply for the school permit.</dd><dt>Typical duration</dt><dd>6–10 weeks, plus regulator review time.</dd><dt>Team</dt><dd>Regulatory with Academic and Quality.</dd><dt>Success measures</dt><dd>Plan approved without major resubmission.</dd></dl></details>
-<div class="q"><p class="ql" id="cap3-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap3-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap3-l">
 <label><input type="radio" name="s3_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s3_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s3_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s3_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s3_fee_basis"><option>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option selected>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s3_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s3_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s3_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s3_fee_basis"><option>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option selected>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s3_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s3_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s3_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset></section><section class="grp" id="g-Build"><h2>Build package <span>Services 4–16</span></h2>
@@ -154,221 +164,234 @@ button.ghost{background:#FFFFFF;color:#0A2540;border:2px solid #0A2540}
 <legend><span class="num">4</span><span class="nm">School governance framework</span></legend>
 <p class="desc">Decision rights, delegation of authority, policies, risk and compliance.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Set out who decides what in the school, so that owner, board and principal work without conflict.</dd><dt>Scope</dt><dd>Governance model; delegation of authority matrix; policy framework and document hierarchy; risk management framework and risk register; compliance calendar; internal audit plan; document control; KPI scorecard and reporting cycle.</dd><dt>Deliverables</dt><dd>Governance framework manual; DOA matrix; risk register; compliance calendar.</dd><dt>Client and trigger</dt><dd>New schools before opening; existing schools with governance findings.</dd><dt>Typical duration</dt><dd>4–6 weeks.</dd><dt>Team</dt><dd>Founder with Academic and Quality.</dd><dt>Success measures</dt><dd>Framework adopted by the board; governance judged at least Good at inspection.</dd></dl></details>
-<div class="q"><p class="ql" id="cap4-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap4-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap4-l">
 <label><input type="radio" name="s4_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s4_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s4_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s4_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s4_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s4_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s4_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s4_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s4_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s4_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s4_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s4_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="5" id="s5">
 <legend><span class="num">5</span><span class="nm">Board governance framework</span></legend>
 <p class="desc">Board charter, committees, conduct rules, meeting cycle and induction.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Build a board that oversees the school effectively and meets inspection expectations for governance.</dd><dt>Scope</dt><dd>Board model and charter; size, composition and skills matrix; committees and terms of reference; code of conduct and conflict-of-interest rules; annual meeting cycle and board pack template; board evaluation tool; recruiting and inducting members, including parent and community representation where required.</dd><dt>Deliverables</dt><dd>Board governance framework; appointed and inducted board; first-year board calendar.</dd><dt>Client and trigger</dt><dd>New schools before opening; boards seeking renewal.</dd><dt>Typical duration</dt><dd>6–8 weeks, including member recruitment.</dd><dt>Team</dt><dd>Founder.</dd><dt>Success measures</dt><dd>Board meets to its calendar; positive board self-evaluation after year 1.</dd></dl></details>
-<div class="q"><p class="ql" id="cap5-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap5-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap5-l">
 <label><input type="radio" name="s5_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s5_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s5_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s5_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s5_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s5_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s5_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s5_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s5_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s5_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s5_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s5_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="6" id="s6">
 <legend><span class="num">6</span><span class="nm">Organisation structure</span></legend>
 <p class="desc">Organisation charts, job descriptions, salary scales and a staffing plan.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Design the school&#x27;s structure so that it is staffed right for each stage of growth and affordable within the financial plan.</dd><dt>Scope</dt><dd>Organisation chart for opening and each growth year; roles and reporting lines; job descriptions; grading and salary scales; year-by-year staffing plan tied to enrolment and the financial model.</dd><dt>Deliverables</dt><dd>Organisation charts; job description set; grading structure; staffing plan.</dd><dt>Client and trigger</dt><dd>Owner after academic plan; growing schools adding phases.</dd><dt>Typical duration</dt><dd>3–5 weeks.</dd><dt>Team</dt><dd>Projects and People with Strategy and Finance.</dd><dt>Success measures</dt><dd>Staff costs within budget; no unplanned vacancies at opening.</dd></dl></details>
-<div class="q"><p class="ql" id="cap6-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap6-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap6-l">
 <label><input type="radio" name="s6_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s6_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s6_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s6_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s6_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s6_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s6_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s6_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s6_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s6_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s6_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s6_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="7" id="s7">
 <legend><span class="num">7</span><span class="nm">Principal and senior leadership recruitment</span></legend>
 <p class="desc">Search, assessment and appointment of the founding principal and leaders.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Hire the founding principal and senior team who will make or break the school.</dd><dt>Scope</dt><dd>Role profiles; search and advertising; long list and screening; assessment centre; panel interviews with owner and board; reference and qualification checks; regulator approval; offer and relocation support.</dd><dt>Deliverables</dt><dd>Appointed principal and senior leaders; candidate reports.</dd><dt>Client and trigger</dt><dd>12–18 months before opening; leadership vacancy in an existing school.</dd><dt>Typical duration</dt><dd>10–16 weeks per search.</dd><dt>Team</dt><dd>Projects and People, with a search partner for international reach.</dd><dt>Success measures</dt><dd>Appointment within timeline; leader still in post after two years.</dd></dl></details>
-<div class="q"><p class="ql" id="cap7-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap7-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap7-l">
 <label><input type="radio" name="s7_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s7_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s7_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s7_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s7_fee_basis"><option>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option selected>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s7_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s7_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s7_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s7_fee_basis"><option>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option selected>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s7_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s7_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s7_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="8" id="s8">
 <legend><span class="num">8</span><span class="nm">Teacher recruitment</span></legend>
 <p class="desc">UAE and international campaigns, checks, approvals and onboarding.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Fill every teaching post with qualified, approved staff before opening day.</dd><dt>Scope</dt><dd>Staffing model and ratios; UAE and international campaigns; screening; lesson observation or demo lesson; interviews; qualification attestation and regulator approval; contracts; visas and relocation coordination; onboarding.</dd><dt>Deliverables</dt><dd>Hired and approved teaching staff; recruitment report.</dd><dt>Client and trigger</dt><dd>6–9 months before opening, then each recruitment season.</dd><dt>Typical duration</dt><dd>4–6 months per cycle.</dd><dt>Team</dt><dd>Projects and People with a licensed recruitment agency partner.</dd><dt>Success measures</dt><dd>All posts filled by opening; first-year teacher turnover below the sector average.</dd></dl></details>
-<div class="q"><p class="ql" id="cap8-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap8-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap8-l">
 <label><input type="radio" name="s8_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s8_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s8_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s8_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s8_fee_basis"><option>Fixed fee</option><option>Per month</option><option>Per year</option><option selected>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s8_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s8_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s8_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s8_fee_basis"><option>Fixed fee</option><option>Per month</option><option>Per year</option><option selected>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s8_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s8_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s8_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="9" id="s9">
 <legend><span class="num">9</span><span class="nm">Operations staff recruitment</span></legend>
 <p class="desc">Admissions, finance, HR, IT, facilities, clinic, transport and security.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Staff the non-teaching functions that keep the school running safely and smoothly.</dd><dt>Scope</dt><dd>Job descriptions and grading for admissions, finance, HR, IT, facilities, nurse and clinic, transport, security and administration; sourcing; interviews; checks and licensing (for example DHA licensing for clinic staff); onboarding.</dd><dt>Deliverables</dt><dd>Hired operations team; onboarding plan.</dd><dt>Client and trigger</dt><dd>3–6 months before opening; vacancies in existing schools.</dd><dt>Typical duration</dt><dd>2–4 months.</dd><dt>Team</dt><dd>Projects and People with a recruitment agency partner.</dd><dt>Success measures</dt><dd>All operations roles filled two months before opening.</dd></dl></details>
-<div class="q"><p class="ql" id="cap9-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap9-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap9-l">
 <label><input type="radio" name="s9_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s9_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s9_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s9_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s9_fee_basis"><option>Fixed fee</option><option>Per month</option><option>Per year</option><option selected>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s9_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s9_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s9_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s9_fee_basis"><option>Fixed fee</option><option>Per month</option><option>Per year</option><option selected>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s9_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s9_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s9_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="10" id="s10">
 <legend><span class="num">10</span><span class="nm">Policy manual</span></legend>
 <p class="desc">Every policy the school needs, written to regulator requirements.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Give the school every policy it needs, compliant with the regulator and tailored to the school.</dd><dt>Scope</dt><dd>Drafting all policies listed in the School setup kit (safeguarding, admissions, inclusion, behaviour, assessment, health and safety, HR, finance, IT and others); legal and regulator alignment; Arabic and English versions; approval by the board.</dd><dt>Deliverables</dt><dd>Approved policy manual with version control.</dd><dt>Client and trigger</dt><dd>New schools before opening; schools with policy gaps found at inspection.</dd><dt>Typical duration</dt><dd>6–8 weeks.</dd><dt>Team</dt><dd>Academic and Quality.</dd><dt>Success measures</dt><dd>No policy gaps raised at regulator checks or inspection.</dd></dl></details>
-<div class="q"><p class="ql" id="cap10-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap10-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap10-l">
 <label><input type="radio" name="s10_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s10_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s10_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s10_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s10_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s10_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s10_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s10_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s10_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s10_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s10_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s10_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="11" id="s11">
 <legend><span class="num">11</span><span class="nm">Operational procedures</span></legend>
 <p class="desc">Step-by-step procedures and forms for every school process.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Turn policies into step-by-step procedures so staff know exactly how to do each task.</dd><dt>Scope</dt><dd>Procedures (SOPs) with forms, owners and timelines for admissions, attendance, fees and collections, procurement, HR lifecycle, clinic, transport, facilities, IT, examinations, incidents, complaints and emergencies; process maps; staff training.</dd><dt>Deliverables</dt><dd>Procedures manual with forms and process maps; training sessions.</dd><dt>Client and trigger</dt><dd>New schools in the last 3–4 months before opening; schools with operational failures.</dd><dt>Typical duration</dt><dd>6–10 weeks.</dd><dt>Team</dt><dd>Projects and People with Academic and Quality.</dd><dt>Success measures</dt><dd>Procedures in daily use; fewer operational incidents and complaints.</dd></dl></details>
-<div class="q"><p class="ql" id="cap11-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap11-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap11-l">
 <label><input type="radio" name="s11_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s11_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s11_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s11_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s11_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s11_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s11_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s11_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s11_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s11_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s11_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s11_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="12" id="s12">
 <legend><span class="num">12</span><span class="nm">Handbooks, contracts and templates</span></legend>
 <p class="desc">Staff, parent and student handbooks, contracts and templates.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Give staff, parents and students clear written terms and guidance from day one.</dd><dt>Scope</dt><dd>Staff, parent and student handbooks; parent contract; employment contract templates; offer letters; report card and letter templates; forms library.</dd><dt>Deliverables</dt><dd>Handbook set; contract templates (reviewed by a law partner); template library.</dd><dt>Client and trigger</dt><dd>New schools before admissions open.</dd><dt>Typical duration</dt><dd>3–5 weeks.</dd><dt>Team</dt><dd>Projects and People with legal partner.</dd><dt>Success measures</dt><dd>Documents used without legal disputes; parent contract accepted by the regulator.</dd></dl></details>
-<div class="q"><p class="ql" id="cap12-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap12-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap12-l">
 <label><input type="radio" name="s12_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s12_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s12_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s12_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s12_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s12_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s12_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s12_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s12_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s12_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s12_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s12_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="13" id="s13">
 <legend><span class="num">13</span><span class="nm">Platform selection</span></legend>
 <p class="desc">Choosing the student, learning, assessment, finance and HR systems.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Help the school choose the right systems once, at the right price.</dd><dt>Scope</dt><dd>Requirements workshops; vendor long list; demos and scoring for the student information system, learning management system, assessment and benchmarking platforms, finance and HR systems, parent communication app, and transport, library and canteen systems; integration and data protection review; contract and price negotiation support.</dd><dt>Deliverables</dt><dd>Requirements document; vendor scoring; recommendation and shortlist.</dd><dt>Client and trigger</dt><dd>9–12 months before opening; schools replacing systems.</dd><dt>Typical duration</dt><dd>4–6 weeks.</dd><dt>Team</dt><dd>Projects and People with Strategy and Finance.</dd><dt>Success measures</dt><dd>Platforms chosen within budget; no system replaced in the first three years.</dd></dl></details>
-<div class="q"><p class="ql" id="cap13-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap13-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap13-l">
 <label><input type="radio" name="s13_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s13_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s13_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s13_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s13_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s13_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s13_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s13_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s13_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s13_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s13_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s13_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="14" id="s14">
 <legend><span class="num">14</span><span class="nm">Platform setup and data</span></legend>
 <p class="desc">Configuring platforms, loading data, training users and dashboards.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Get the chosen platforms working with clean data before day one.</dd><dt>Scope</dt><dd>Configuration with vendors; data structures; loading student, staff and fee data; user roles; training; dashboards for leaders and board.</dd><dt>Deliverables</dt><dd>Live, configured platforms; trained users; leadership dashboard.</dd><dt>Client and trigger</dt><dd>3–6 months before opening.</dd><dt>Typical duration</dt><dd>6–10 weeks.</dd><dt>Team</dt><dd>Projects and People with vendors.</dd><dt>Success measures</dt><dd>All systems live at opening; regulator data returns submitted on time.</dd></dl></details>
-<div class="q"><p class="ql" id="cap14-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap14-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap14-l">
 <label><input type="radio" name="s14_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s14_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s14_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s14_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s14_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s14_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s14_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s14_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s14_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s14_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s14_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s14_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="15" id="s15">
 <legend><span class="num">15</span><span class="nm">Government liaison and permits</span></legend>
 <p class="desc">Trade, health, municipality, civil defence and transport permits.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Secure every permit the school needs beyond the education regulator, and keep them valid.</dd><dt>Scope</dt><dd>Permit map for the emirate; applications and follow-up with commercial licensing (in Dubai, the Department of Economy and Tourism), the health authority (DHA in Dubai) for the clinic and medical staff, Municipality (building, food safety), Civil Defence, RTA (transport) and equivalents in other emirates; inspection visits; permit register with renewal dates.</dd><dt>Deliverables</dt><dd>Issued permits; permit register and renewal calendar.</dd><dt>Client and trigger</dt><dd>From construction completion to opening; existing schools with lapsed permits.</dd><dt>Typical duration</dt><dd>3–6 months, depending on authorities.</dd><dt>Team</dt><dd>Regulatory.</dd><dt>Success measures</dt><dd>All permits issued before opening; no lapsed permits.</dd></dl></details>
-<div class="q"><p class="ql" id="cap15-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap15-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap15-l">
 <label><input type="radio" name="s15_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s15_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s15_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s15_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s15_fee_basis"><option>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option selected>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s15_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s15_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s15_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s15_fee_basis"><option>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option selected>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s15_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s15_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s15_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="16" id="s16">
 <legend><span class="num">16</span><span class="nm">Opening readiness review</span></legend>
 <p class="desc">A full check of people, building, permits and systems before day one.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Confirm the school is ready to open safely and smoothly, and fix gaps in time.</dd><dt>Scope</dt><dd>Checklist review of staffing, building and permits, policies and procedures, platforms, timetable, admissions and enrolment, transport, clinic and safeguarding; walk-through and drills.</dd><dt>Deliverables</dt><dd>Readiness report with red-amber-green status; fix list with owners and dates.</dd><dt>Client and trigger</dt><dd>8–12 weeks before opening, with a re-check 2 weeks before.</dd><dt>Typical duration</dt><dd>2 weeks plus re-check.</dd><dt>Team</dt><dd>Academic and Quality with Projects and People.</dd><dt>Success measures</dt><dd>School opens on time with no critical gaps.</dd></dl></details>
-<div class="q"><p class="ql" id="cap16-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap16-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap16-l">
 <label><input type="radio" name="s16_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s16_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s16_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s16_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s16_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s16_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s16_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s16_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s16_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s16_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s16_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s16_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset></section><section class="grp" id="g-Operate"><h2>Operate package <span>Services 17–24</span></h2>
@@ -376,136 +399,144 @@ button.ghost{background:#FFFFFF;color:#0A2540;border:2px solid #0A2540}
 <legend><span class="num">17</span><span class="nm">Operations partner</span></legend>
 <p class="desc">Monthly on-site and remote support to the principal and owner.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Give the owner and principal an experienced partner through the hardest years of a new school.</dd><dt>Scope</dt><dd>Regular on-site and remote support; operating rhythm (weekly leadership meetings, monthly owner reviews); problem solving and escalations; coaching the principal; tracking the improvement plan.</dd><dt>Deliverables</dt><dd>Monthly operations report; action log.</dd><dt>Client and trigger</dt><dd>New schools from opening day to the first inspection.</dd><dt>Typical duration</dt><dd>Up to 3 years, reviewed each year.</dd><dt>Team</dt><dd>Founder with practice leads as needed.</dd><dt>Success measures</dt><dd>Enrolment on plan; staff turnover controlled; a Good or better first inspection.</dd></dl></details>
-<div class="q"><p class="ql" id="cap17-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap17-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap17-l">
 <label><input type="radio" name="s17_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s17_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s17_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s17_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s17_fee_basis"><option>Fixed fee</option><option selected>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s17_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s17_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s17_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s17_fee_basis"><option>Fixed fee</option><option selected>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s17_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s17_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s17_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="18" id="s18">
 <legend><span class="num">18</span><span class="nm">Assessment and data analysis</span></legend>
 <p class="desc">Benchmark testing and progress tracking that leaders act on.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Show leaders and the board how well students are learning, and where to act.</dd><dt>Scope</dt><dd>Baseline and external benchmark assessments; internal assessment design; attainment and progress tracking by grade, subject and group (gender, nationality, special needs, Emirati students); analysis meetings with leaders and teachers; data for self-evaluation.</dd><dt>Deliverables</dt><dd>Termly data report; data dashboard; action points for leaders.</dd><dt>Client and trigger</dt><dd>From the first term; schools whose data does not support inspection judgements.</dd><dt>Typical duration</dt><dd>Ongoing, termly cycle.</dd><dt>Team</dt><dd>Academic and Quality.</dd><dt>Success measures</dt><dd>Progress improving term on term; leaders use the data in decisions and inspection.</dd></dl></details>
-<div class="q"><p class="ql" id="cap18-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap18-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap18-l">
 <label><input type="radio" name="s18_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s18_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s18_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s18_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s18_fee_basis"><option>Fixed fee</option><option>Per month</option><option selected>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s18_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s18_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s18_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s18_fee_basis"><option>Fixed fee</option><option>Per month</option><option selected>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s18_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s18_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s18_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="19" id="s19">
 <legend><span class="num">19</span><span class="nm">Self-evaluation and improvement planning</span></legend>
 <p class="desc">Self-evaluation against the inspection framework and an improvement plan.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Help the school judge itself honestly against the inspection framework and plan improvement.</dd><dt>Scope</dt><dd>Self-evaluation workshops against each performance standard; evidence gathering; school improvement plan with priorities, owners, measures and dates; termly progress reviews.</dd><dt>Deliverables</dt><dd>Self-evaluation form; school improvement plan; progress reviews.</dd><dt>Client and trigger</dt><dd>End of year 1, then yearly; before any inspection.</dd><dt>Typical duration</dt><dd>4–6 weeks per cycle.</dd><dt>Team</dt><dd>Academic and Quality.</dd><dt>Success measures</dt><dd>Inspectors&#x27; judgements match the school&#x27;s own self-evaluation.</dd></dl></details>
-<div class="q"><p class="ql" id="cap19-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap19-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap19-l">
 <label><input type="radio" name="s19_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s19_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s19_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s19_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s19_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s19_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s19_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s19_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s19_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s19_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s19_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s19_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="20" id="s20">
 <legend><span class="num">20</span><span class="nm">Governance support</span></legend>
 <p class="desc">Board packs, reporting, minutes, actions and risk updates.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Keep the board working well while it is new.</dd><dt>Scope</dt><dd>Board meeting packs; KPI and risk reports; minutes and action tracking; compliance calendar follow-up; annual board self-review.</dd><dt>Deliverables</dt><dd>Board pack for every meeting; annual board review.</dd><dt>Client and trigger</dt><dd>Boards in their first three years.</dd><dt>Typical duration</dt><dd>Ongoing.</dd><dt>Team</dt><dd>Founder.</dd><dt>Success measures</dt><dd>Every meeting held with a full pack; governance judged Good or better.</dd></dl></details>
-<div class="q"><p class="ql" id="cap20-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap20-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap20-l">
 <label><input type="radio" name="s20_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s20_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s20_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s20_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s20_fee_basis"><option>Fixed fee</option><option>Per month</option><option selected>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s20_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s20_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s20_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s20_fee_basis"><option>Fixed fee</option><option>Per month</option><option selected>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s20_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s20_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s20_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="21" id="s21">
 <legend><span class="num">21</span><span class="nm">Mock inspections and inspection readiness</span></legend>
 <p class="desc">Full mock inspections with a clear action plan.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Prepare the school for its first inspection so there are no surprises.</dd><dt>Scope</dt><dd>Full mock inspections against the UAE School Inspection Framework: lesson observations, work scrutiny, data and document checks, interviews with leaders, staff, students and parents; feedback to leaders; readiness for short-notice inspections.</dd><dt>Deliverables</dt><dd>Mock inspection report with judgements; action plan.</dd><dt>Client and trigger</dt><dd>Once in year 2 and once in year 3; any school expecting inspection.</dd><dt>Typical duration</dt><dd>3–5 days on site, report within 2 weeks.</dd><dt>Team</dt><dd>Academic and Quality with associate inspectors; a separate team for schools we manage.</dd><dt>Success measures</dt><dd>Actual inspection rating equal to or better than the mock judgement.</dd></dl></details>
-<div class="q"><p class="ql" id="cap21-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap21-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap21-l">
 <label><input type="radio" name="s21_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s21_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s21_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s21_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s21_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s21_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s21_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s21_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s21_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s21_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s21_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s21_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="22" id="s22">
 <legend><span class="num">22</span><span class="nm">Staff development and performance</span></legend>
 <p class="desc">Induction, professional development and appraisal.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Build teaching quality and keep good staff.</dd><dt>Scope</dt><dd>Induction programme; professional development plan linked to the improvement plan; coaching for middle leaders; appraisal and performance management cycle.</dd><dt>Deliverables</dt><dd>PD plan and calendar; appraisal framework; training sessions.</dd><dt>Client and trigger</dt><dd>From opening; schools with weak teaching judgements.</dd><dt>Typical duration</dt><dd>Annual programme.</dd><dt>Team</dt><dd>Academic and Quality.</dd><dt>Success measures</dt><dd>Lesson observation grades rising; teacher retention improving.</dd></dl></details>
-<div class="q"><p class="ql" id="cap22-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap22-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap22-l">
 <label><input type="radio" name="s22_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s22_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s22_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s22_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s22_fee_basis"><option>Fixed fee</option><option>Per month</option><option selected>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s22_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s22_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s22_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s22_fee_basis"><option>Fixed fee</option><option>Per month</option><option selected>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s22_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s22_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s22_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="23" id="s23">
 <legend><span class="num">23</span><span class="nm">Enrolment growth and retention</span></legend>
 <p class="desc">Admissions pipeline, marketing, surveys and re-enrolment.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Fill the school to plan and keep families coming back.</dd><dt>Scope</dt><dd>Admissions funnel and conversion tracking; marketing plan and campaigns with the school&#x27;s agency; open days; parent satisfaction surveys; re-enrolment tracking and follow-up.</dd><dt>Deliverables</dt><dd>Enrolment plan; monthly funnel report; parent survey results.</dd><dt>Client and trigger</dt><dd>From 12 months before opening through the growth years.</dd><dt>Typical duration</dt><dd>Ongoing.</dd><dt>Team</dt><dd>Strategy and Finance.</dd><dt>Success measures</dt><dd>Enrolment at or above plan; re-enrolment rate above 85%.</dd></dl></details>
-<div class="q"><p class="ql" id="cap23-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap23-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap23-l">
 <label><input type="radio" name="s23_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s23_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s23_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s23_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s23_fee_basis"><option>Fixed fee</option><option selected>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s23_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s23_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s23_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s23_fee_basis"><option>Fixed fee</option><option selected>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s23_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s23_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s23_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="24" id="s24">
 <legend><span class="num">24</span><span class="nm">Financial monitoring</span></legend>
 <p class="desc">Actuals against plan, fee and cost reviews, cash-flow warnings.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Keep the school&#x27;s finances on plan and spot problems early.</dd><dt>Scope</dt><dd>Monthly actuals against budget and the financial model; fee collection and cost reviews; cash-flow forecasts; reports to owner and board.</dd><dt>Deliverables</dt><dd>Quarterly finance review; updated forecast.</dd><dt>Client and trigger</dt><dd>From opening; schools under financial pressure.</dd><dt>Typical duration</dt><dd>Ongoing.</dd><dt>Team</dt><dd>Strategy and Finance.</dd><dt>Success measures</dt><dd>Results within 5% of budget; break-even reached on plan.</dd></dl></details>
-<div class="q"><p class="ql" id="cap24-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap24-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap24-l">
 <label><input type="radio" name="s24_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s24_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s24_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s24_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s24_fee_basis"><option>Fixed fee</option><option>Per month</option><option selected>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s24_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s24_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s24_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s24_fee_basis"><option>Fixed fee</option><option>Per month</option><option selected>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s24_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s24_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s24_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset></section><section class="grp" id="g-Sustain"><h2>Sustain package <span>Services 25–32</span></h2>
@@ -513,136 +544,144 @@ button.ghost{background:#FFFFFF;color:#0A2540;border:2px solid #0A2540}
 <legend><span class="num">25</span><span class="nm">Retained operations partnership</span></legend>
 <p class="desc">Ongoing, lighter operations support with quarterly reviews.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Keep expert support on hand once the school is established, at a lower intensity.</dd><dt>Scope</dt><dd>Quarterly reviews with owner and principal; on-call advice; annual planning support; access to other services at retained rates.</dd><dt>Deliverables</dt><dd>Quarterly review report; annual plan input.</dd><dt>Client and trigger</dt><dd>Schools after their first inspection; existing schools wanting a long-term adviser.</dd><dt>Typical duration</dt><dd>Annual, renewable.</dd><dt>Team</dt><dd>Founder.</dd><dt>Success measures</dt><dd>Renewal each year; KPIs on track.</dd></dl></details>
-<div class="q"><p class="ql" id="cap25-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap25-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap25-l">
 <label><input type="radio" name="s25_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s25_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s25_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s25_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s25_fee_basis"><option>Fixed fee</option><option>Per month</option><option selected>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s25_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s25_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s25_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s25_fee_basis"><option>Fixed fee</option><option>Per month</option><option selected>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s25_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s25_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s25_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="26" id="s26">
 <legend><span class="num">26</span><span class="nm">Rating improvement programme</span></legend>
 <p class="desc">A targeted plan to move up an inspection rating.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Move the school up an inspection rating, which supports fee increases and enrolment.</dd><dt>Scope</dt><dd>Diagnosis from the inspection report and data; focused plan on the weakest performance standards; teaching and leadership coaching; termly progress checks and a mock inspection before the next visit.</dd><dt>Deliverables</dt><dd>Improvement programme; termly progress reports; pre-inspection review.</dd><dt>Client and trigger</dt><dd>After an inspection rated below the owner&#x27;s target.</dd><dt>Typical duration</dt><dd>12–24 months.</dd><dt>Team</dt><dd>Academic and Quality with associate inspectors.</dd><dt>Success measures</dt><dd>Target rating reached at the next inspection.</dd></dl></details>
-<div class="q"><p class="ql" id="cap26-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap26-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap26-l">
 <label><input type="radio" name="s26_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s26_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s26_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s26_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s26_fee_basis"><option>Fixed fee</option><option>Per month</option><option selected>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s26_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s26_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s26_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s26_fee_basis"><option>Fixed fee</option><option>Per month</option><option selected>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s26_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s26_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s26_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="27" id="s27">
 <legend><span class="num">27</span><span class="nm">Annual assessment and data service</span></legend>
 <p class="desc">Yearly benchmark cycle, trends and value-added analysis.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Track long-term trends in attainment and progress.</dd><dt>Scope</dt><dd>Benchmark testing cycle; trend and cohort analysis; value-added measures; comparison with similar schools; annual data review with leaders and board.</dd><dt>Deliverables</dt><dd>Annual data review report; updated dashboard.</dd><dt>Client and trigger</dt><dd>Established schools; continuation of service 18.</dd><dt>Typical duration</dt><dd>Annual cycle.</dd><dt>Team</dt><dd>Academic and Quality.</dd><dt>Success measures</dt><dd>Data used to set targets; progress trends improving.</dd></dl></details>
-<div class="q"><p class="ql" id="cap27-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap27-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap27-l">
 <label><input type="radio" name="s27_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s27_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s27_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s27_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s27_fee_basis"><option>Fixed fee</option><option>Per month</option><option selected>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s27_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s27_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s27_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s27_fee_basis"><option>Fixed fee</option><option>Per month</option><option selected>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s27_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s27_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s27_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="28" id="s28">
 <legend><span class="num">28</span><span class="nm">Board effectiveness review</span></legend>
 <p class="desc">Independent board review, renewal and governor training.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Check that the board is still fit for purpose and renew it.</dd><dt>Scope</dt><dd>Review against the board governance framework; interviews and questionnaire; observation of a meeting; skills gap analysis; member renewal; governor training.</dd><dt>Deliverables</dt><dd>Board review report; renewal plan; training sessions.</dd><dt>Client and trigger</dt><dd>Every 2–3 years, or after governance findings.</dd><dt>Typical duration</dt><dd>4–6 weeks.</dd><dt>Team</dt><dd>Founder, or an outside reviewer for managed schools.</dd><dt>Success measures</dt><dd>Recommendations adopted; governance judged Good or better.</dd></dl></details>
-<div class="q"><p class="ql" id="cap28-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap28-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap28-l">
 <label><input type="radio" name="s28_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s28_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s28_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s28_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s28_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s28_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s28_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s28_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s28_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s28_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s28_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s28_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="29" id="s29">
 <legend><span class="num">29</span><span class="nm">Leadership succession and recruitment</span></legend>
 <p class="desc">Replacing leaders and annual teacher recruitment.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Keep the school well led as people move on and the school grows.</dd><dt>Scope</dt><dd>Succession planning for principal and senior roles; replacement searches; annual teacher recruitment cycles; organisation structure updates as phases are added.</dd><dt>Deliverables</dt><dd>Succession plan; appointments; updated organisation chart.</dd><dt>Client and trigger</dt><dd>Planned or unplanned leadership change; each recruitment season.</dd><dt>Typical duration</dt><dd>As needed.</dd><dt>Team</dt><dd>Projects and People.</dd><dt>Success measures</dt><dd>No leadership gaps longer than one term.</dd></dl></details>
-<div class="q"><p class="ql" id="cap29-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap29-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap29-l">
 <label><input type="radio" name="s29_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s29_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s29_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s29_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s29_fee_basis"><option>Fixed fee</option><option>Per month</option><option>Per year</option><option selected>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s29_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s29_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s29_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s29_fee_basis"><option>Fixed fee</option><option>Per month</option><option>Per year</option><option selected>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s29_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s29_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s29_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="30" id="s30">
 <legend><span class="num">30</span><span class="nm">Quality management and accreditation</span></legend>
 <p class="desc">ISO 21001 quality system and international accreditation.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Give the school an audited quality system and international recognition.</dd><dt>Scope</dt><dd>ISO 21001 quality management system design; internal audits; certification preparation; accreditation preparation with bodies such as BSO, CIS, NEASC or IB.</dd><dt>Deliverables</dt><dd>Quality manual; internal audit reports; certification or accreditation achieved.</dd><dt>Client and trigger</dt><dd>Schools seeking a quality mark or accreditation, usually from year 3.</dd><dt>Typical duration</dt><dd>9–18 months.</dd><dt>Team</dt><dd>Academic and Quality, led by an ISO lead auditor.</dd><dt>Success measures</dt><dd>Certification or accreditation achieved first time.</dd></dl></details>
-<div class="q"><p class="ql" id="cap30-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap30-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap30-l">
 <label><input type="radio" name="s30_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s30_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s30_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s30_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s30_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s30_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s30_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s30_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s30_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s30_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s30_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s30_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="31" id="s31">
 <legend><span class="num">31</span><span class="nm">Policy, permit and compliance updates</span></legend>
 <p class="desc">Annual policy reviews and permit renewals.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Keep the school compliant as rules change.</dd><dt>Scope</dt><dd>Annual review of policies and procedures against new regulator requirements; renewal of the trade licence, clinic licence and other permits; platform contract reviews; compliance calendar update.</dd><dt>Deliverables</dt><dd>Updated manuals; renewed permits; updated permit register.</dd><dt>Client and trigger</dt><dd>Every year, before the new academic year.</dd><dt>Typical duration</dt><dd>4–6 weeks each year.</dd><dt>Team</dt><dd>Regulatory with Academic and Quality.</dd><dt>Success measures</dt><dd>No compliance findings; no lapsed permits.</dd></dl></details>
-<div class="q"><p class="ql" id="cap31-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap31-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap31-l">
 <label><input type="radio" name="s31_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s31_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s31_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s31_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s31_fee_basis"><option>Fixed fee</option><option>Per month</option><option selected>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s31_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s31_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s31_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s31_fee_basis"><option>Fixed fee</option><option>Per month</option><option selected>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s31_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s31_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s31_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="32" id="s32">
 <legend><span class="num">32</span><span class="nm">Expansion advisory</span></legend>
 <p class="desc">New phases, a second campus or a new curriculum.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Help successful schools grow: new phases, a second campus or a new curriculum.</dd><dt>Scope</dt><dd>Demand study; financial model for the expansion; regulator approvals for curriculum or capacity changes; staffing and space plans.</dd><dt>Deliverables</dt><dd>Expansion plan and model; approval files.</dd><dt>Client and trigger</dt><dd>Schools near capacity or planning a new phase.</dd><dt>Typical duration</dt><dd>6–12 weeks for the plan.</dd><dt>Team</dt><dd>Strategy and Finance with Regulatory.</dd><dt>Success measures</dt><dd>Expansion approved and filled on plan.</dd></dl></details>
-<div class="q"><p class="ql" id="cap32-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap32-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap32-l">
 <label><input type="radio" name="s32_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s32_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s32_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s32_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s32_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s32_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s32_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s32_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s32_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s32_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s32_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s32_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset></section><section class="grp" id="g-Manage"><h2>Manage package <span>Services 33</span></h2>
@@ -650,17 +689,18 @@ button.ghost{background:#FFFFFF;color:#0A2540;border:2px solid #0A2540}
 <legend><span class="num">33</span><span class="nm">School management contract</span></legend>
 <p class="desc">Running the school on your behalf: full, selective or supervisory.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Manage the school on the owner&#x27;s behalf, to the extent the owner chooses, so the owner gets a well-performing school without building a full education team.</dd><dt>Scope</dt><dd>One of three contract models, built from ten management modules (M1–M10). Model A, Full management: all modules M1–M10; we appoint and line-manage the principal and run every function. Model B, Selective management: core modules M1 (governance and reporting) and M2 (quality and inspection readiness) plus at least two optional modules chosen by the investor, such as finance, HR, admissions or operations. Model C, Supervisory management: the school&#x27;s own team runs everything; we set standards, monitor KPIs, coach leaders and report to the board.</dd><dt>Deliverables</dt><dd>Management agreement with schedules (model and modules, decision-rights matrix, KPIs, fees, reporting calendar, exit plan); monthly KPI and finance reports for the chosen modules; termly board reports; annual business plan (Model A).</dd><dt>Client and trigger</dt><dd>Model A for owners and investors with no education team, and brands needing a local operator; Model B for owners with part of a team in place; Model C for established schools wanting assurance.</dd><dt>Typical duration</dt><dd>Model A 5–10 years; Model B 3–5 years; Model C 1–3 years, renewable.</dd><dt>Team</dt><dd>School Operations division (director of school operations, finance controller, HR lead) with the practice lines needed for the chosen modules.</dd><dt>Success measures</dt><dd>KPIs for the chosen modules met: enrolment, inspection rating, financial result, parent satisfaction, teacher retention and compliance.</dd></dl></details>
-<div class="q"><p class="ql" id="cap33-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap33-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap33-l">
 <label><input type="radio" name="s33_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s33_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s33_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s33_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s33_fee_basis"><option>Fixed fee</option><option>Per month</option><option selected>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s33_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s33_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s33_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s33_fee_basis"><option>Fixed fee</option><option>Per month</option><option selected>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s33_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s33_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s33_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset></section><section class="grp" id="g-Grow"><h2>Grow package <span>Services 34–38</span></h2>
@@ -668,85 +708,90 @@ button.ghost{background:#FFFFFF;color:#0A2540;border:2px solid #0A2540}
 <legend><span class="num">34</span><span class="nm">Own school brand and education model</span></legend>
 <p class="desc">A school brand and model that investors can license.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Create our own school brand and model that investors can license, adding a recurring revenue line.</dd><dt>Scope</dt><dd>Brand identity and promise; education model and standards; curriculum framework; operating manuals (built from the School setup kit); quality marks and audits for licensed schools; licence terms.</dd><dt>Deliverables</dt><dd>Brand and model handbook; licence agreement template; audit framework for licensed schools.</dd><dt>Client and trigger</dt><dd>Investors who want a ready-made school concept; built once the first managed schools prove the model.</dd><dt>Typical duration</dt><dd>6–9 months to build; licences run for many years.</dd><dt>Team</dt><dd>Founder with all practice lines; brand agency and law partner.</dd><dt>Success measures</dt><dd>Number of licensed schools; licensed schools meeting brand standards at audit.</dd></dl></details>
-<div class="q"><p class="ql" id="cap34-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap34-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap34-l">
 <label><input type="radio" name="s34_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s34_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s34_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s34_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s34_fee_basis"><option>Fixed fee</option><option>Per month</option><option selected>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s34_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s34_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s34_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s34_fee_basis"><option>Fixed fee</option><option>Per month</option><option selected>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s34_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s34_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s34_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="35" id="s35">
 <legend><span class="num">35</span><span class="nm">International brand partnerships</span></legend>
 <p class="desc">Bringing UK and international school brands to the UAE.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Bring respected UK and international school brands to the UAE, with Valmore as their local partner.</dd><dt>Scope</dt><dd>Matching brands with investors; structuring the brand licence and management arrangements; regulatory pathway; acting as local operating partner through setup and management.</dd><dt>Deliverables</dt><dd>Partnership structure; brand licence and management agreements (with law partner); launch plan.</dd><dt>Client and trigger</dt><dd>International brands seeking UAE expansion; investors seeking a premium brand.</dd><dt>Typical duration</dt><dd>3–6 months to structure; ongoing partnership.</dd><dt>Team</dt><dd>Founder with Strategy and Finance.</dd><dt>Success measures</dt><dd>Signed partnership; branded school opened and rated to the brand&#x27;s standard.</dd></dl></details>
-<div class="q"><p class="ql" id="cap35-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap35-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap35-l">
 <label><input type="radio" name="s35_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s35_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s35_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s35_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s35_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s35_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s35_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s35_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s35_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s35_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s35_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s35_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="36" id="s36">
 <legend><span class="num">36</span><span class="nm">Investor and funding advisory</span></legend>
 <p class="desc">Finding investors and lenders, and structuring finance.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Help school projects find the right investors and finance.</dd><dt>Scope</dt><dd>Investor and lender search; financing structure (equity, debt, lease); investor and bank packs built from the financial model; introductions; support through due diligence. Arranging finance or securities is done through a licensed financial partner where regulation requires.</dd><dt>Deliverables</dt><dd>Investor pack; funding structure; introductions.</dd><dt>Client and trigger</dt><dd>Promoters with a strong project but a funding gap.</dd><dt>Typical duration</dt><dd>3–9 months.</dd><dt>Team</dt><dd>Strategy and Finance with licensed financial partner.</dd><dt>Success measures</dt><dd>Funding secured on acceptable terms.</dd></dl></details>
-<div class="q"><p class="ql" id="cap36-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap36-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap36-l">
 <label><input type="radio" name="s36_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s36_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s36_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s36_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s36_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s36_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s36_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s36_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s36_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s36_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s36_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s36_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="37" id="s37">
 <legend><span class="num">37</span><span class="nm">Site, real estate and acquisition advisory</span></legend>
 <p class="desc">Site search, lease or build, and due diligence on schools for sale.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Find the right site or building, or the right school to buy, and avoid costly mistakes.</dd><dt>Scope</dt><dd>Site and building search; lease versus build analysis; buying or taking over existing schools; education, regulatory, financial and operational due diligence on schools for sale; formal property valuations through a registered valuer partner.</dd><dt>Deliverables</dt><dd>Site options report; due diligence report; valuation (through partner).</dd><dt>Client and trigger</dt><dd>Investors choosing a location; buyers of existing schools.</dd><dt>Typical duration</dt><dd>4–10 weeks.</dd><dt>Team</dt><dd>Strategy and Finance with Regulatory; real estate and valuation partners.</dd><dt>Success measures</dt><dd>Site or acquisition completed without unexpected regulatory or financial issues.</dd></dl></details>
-<div class="q"><p class="ql" id="cap37-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap37-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap37-l">
 <label><input type="radio" name="s37_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s37_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s37_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s37_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s37_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s37_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s37_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s37_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s37_fee_basis"><option selected>Fixed fee</option><option>Per month</option><option>Per year</option><option>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s37_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s37_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s37_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset><fieldset class="svc" data-n="38" id="s38">
 <legend><span class="num">38</span><span class="nm">Talent pool and recruitment platform</span></legend>
 <p class="desc">Our own pool of leaders, teachers and staff, ready to shortlist.</p>
 <details class="more"><summary>Full service description</summary><dl><dt>Purpose</dt><dd>Build our own pool of school leaders and staff, so client schools hire faster and at lower cost.</dd><dt>Scope</dt><dd>Candidate database built from every search; talent events and campaigns; pre-screened shortlists; references and qualification records kept up to date with consent.</dd><dt>Deliverables</dt><dd>Shortlists on demand; annual talent market report for clients.</dd><dt>Client and trigger</dt><dd>All schools we serve; volume hiring seasons.</dd><dt>Typical duration</dt><dd>Ongoing.</dd><dt>Team</dt><dd>Projects and People.</dd><dt>Success measures</dt><dd>Share of hires filled from the pool; time to hire falling year on year.</dd></dl></details>
-<div class="q"><p class="ql" id="cap38-l">Can you deliver this service?</p>
+<div class="q"><p class="ql" id="cap38-l">Can you deliver this service? <span class="req">*</span></p>
 <div class="radios" role="radiogroup" aria-labelledby="cap38-l">
 <label><input type="radio" name="s38_ability" value="Can lead"> I can lead it</label>
 <label><input type="radio" name="s38_ability" value="Can contribute"> I can contribute</label>
 <label><input type="radio" name="s38_ability" value="Not my area"> Not my area</label>
 </div></div>
+<p class="na">Not your area, so fee, people and time are optional for this service.</p>
 <div class="row">
-<label class="f">Suggested fee (AED)<input type="number" name="s38_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
-<label class="f">Fee basis<select name="s38_fee_basis"><option>Fixed fee</option><option>Per month</option><option>Per year</option><option selected>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
-<label class="f">People needed per school<input type="number" name="s38_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
-<label class="f">Time needed<input type="text" name="s38_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
+<label class="f"><span>Suggested fee (AED) <span class="req">*</span></span><input type="number" name="s38_fee_aed" min="0" step="500" inputmode="numeric" placeholder="e.g. 45000"></label>
+<label class="f"><span>Fee basis <span class="req">*</span></span><select name="s38_fee_basis"><option>Fixed fee</option><option>Per month</option><option>Per year</option><option selected>Per hire</option><option>Per day</option><option>Per milestone</option><option>Percentage</option><option>Other</option></select></label>
+<label class="f"><span>People needed per school <span class="req">*</span></span><input type="number" name="s38_people" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+<label class="f"><span>Time needed <span class="req">*</span></span><input type="text" name="s38_time" placeholder="e.g. 6 weeks, 2 days/month"></label>
 </div>
 <label class="f wide">Comments (optional)<textarea name="s38_notes" rows="2" placeholder="Assumptions, partners you would use, risks"></textarea></label>
 </fieldset></section>
@@ -784,9 +829,19 @@ function load() {
     else el.value = d[el.name];
   }
 }
+function complete(s) {
+  const n = s.dataset.n, miss = [];
+  const ab = s.querySelector('input[type=radio]:checked');
+  s.classList.toggle('skip', !!ab && ab.value === 'Not my area');
+  if (!ab) miss.push(s.querySelector('.radios'));
+  if (!ab || ab.value !== 'Not my area') {
+    ['_fee_aed','_fee_basis','_people','_time'].forEach(k => { const el = f.elements['s'+n+k]; if (!String(el.value).trim()) miss.push(el); });
+  }
+  return miss;
+}
 function progress() {
   let k = 0;
-  svcs.forEach(s => { const ok = !!s.querySelector('input[type=radio]:checked'); s.classList.toggle('done', ok); if (ok) k++; });
+  svcs.forEach(s => { const ok = complete(s).length === 0; s.classList.toggle('done', ok); if (ok) s.classList.remove('missing'); if (ok) k++; });
   document.getElementById('ptext').textContent = k + ' of ' + svcs.length + ' services answered';
   document.getElementById('pbar').style.width = (k / svcs.length * 100) + '%';
 }
@@ -800,8 +855,8 @@ function csv() {
   });
   return rows.join('\n');
 }
-f.addEventListener('input', () => { save(); progress(); });
-f.addEventListener('change', () => { save(); progress(); });
+f.addEventListener('input', ev => { const b = ev.target.closest('.bad'); if (b) b.classList.remove('bad'); save(); progress(); });
+f.addEventListener('change', ev => { const b = ev.target.closest('.bad'); if (b) b.classList.remove('bad'); save(); progress(); });
 document.getElementById('clear').addEventListener('click', () => {
   const e = document.getElementById('err');
   if (e.dataset.arm !== '1') { e.dataset.arm = '1'; e.textContent = 'Press Clear again to erase all your answers.'; return; }
@@ -811,8 +866,12 @@ document.getElementById('clear').addEventListener('click', () => {
 f.addEventListener('submit', ev => {
   const e = document.getElementById('err'); e.textContent = '';
   const nm = document.getElementById('pname'), em = document.getElementById('pemail');
-  if (!nm.value.trim()) { ev.preventDefault(); e.textContent = 'Please enter your full name.'; nm.focus(); return; }
-  if (!em.value.trim() || !em.checkValidity()) { ev.preventDefault(); e.textContent = 'Please enter a valid email address.'; em.focus(); return; }
+  f.querySelectorAll('.bad').forEach(x => x.classList.remove('bad'));
+  if (!nm.value.trim()) { ev.preventDefault(); e.textContent = 'Please enter your name.'; nm.focus(); nm.scrollIntoView({block:'center'}); return; }
+  if (em.value.trim() && !em.checkValidity()) { ev.preventDefault(); e.textContent = 'Please check your email address, or leave it empty.'; em.focus(); return; }
+  let first = null, cnt = 0;
+  svcs.forEach(s => { const m = complete(s); s.classList.toggle('missing', m.length > 0); if (m.length) { cnt++; m.forEach(el => (el.classList.contains('radios') ? el : el.closest('.f')).classList.add('bad')); if (!first) first = s; } });
+  if (first) { ev.preventDefault(); e.textContent = (cnt === 1 ? '1 service is not complete. It is marked in red.' : cnt + ' services are not complete. They are marked in red.'); first.scrollIntoView({block:'start'}); const t = complete(first)[0]; (t.querySelector ? (t.querySelector('input') || t) : t).focus({preventScroll:true}); return; }
   if (!document.getElementById('confirm').checked) { ev.preventDefault(); e.textContent = 'Please tick the confirmation box.'; return; }
   f.querySelector('input[name=_subject]').value = 'Valmore partner questionnaire: ' + nm.value.trim();
   document.getElementById('csv').value = csv();
