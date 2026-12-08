@@ -1,4 +1,8 @@
 
+/* header: cream with a mustard line */
+.vhdr,header.site{background:#F6F0E5!important;border-bottom-color:transparent!important;box-shadow:inset 0 -3px 0 #EEB969!important}
+.vhdr.scrolled,header.site.scrolled{background:rgba(246,240,229,.97)!important;box-shadow:inset 0 -3px 0 #EEB969,0 8px 20px rgba(43,43,43,.07)!important}
+
 .vl{display:inline-flex;align-items:center;gap:12px;height:46px;transition:height .3s ease,gap .3s ease;vertical-align:middle}
 .vl-ic{height:100%;width:auto;overflow:visible}
 .vl-s{transform-box:fill-box;transform-origin:50% 100%;transition:transform .45s cubic-bezier(.2,1.4,.4,1)}
