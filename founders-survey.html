@@ -803,7 +803,7 @@ button.ghost{background:#FFFFFF;color:#0D1B2A;border:2px solid #0D1B2A}
 <label class="f">Services we should add, drop or combine<textarea name="general_comments" rows="4"></textarea></label>
 <label class="check"><input type="checkbox" name="confirm" value="yes" id="confirm"> I confirm these are my own estimates for Valmore's internal planning.</label>
 <div class="submit"><button type="submit">Submit my answers</button><button type="button" class="ghost" id="clear">Clear my answers</button><span id="err" class="err" role="alert"></span></div>
-<p class="msg">Your answers are sent to Valmore by email. Fees are estimates for discussion and exclude VAT.</p>
+<p class="msg">Your answers are saved securely by Valmore when you press Submit. Fees are estimates for discussion and exclude VAT.</p>
 </div>
 </form>
 </main>
@@ -879,6 +879,24 @@ f.addEventListener('submit', ev => {
   f.querySelector('input[name=_subject]').value = 'Valmore founder questionnaire: ' + nm.value.trim();
   document.getElementById('csv').value = csv();
   save();
+  if (f.dataset.fallback === '1') return;
+  ev.preventDefault();
+  const btn = f.querySelector('button[type=submit]'); btn.disabled = true; btn.textContent = 'Sending…';
+  const g = k => ((f.elements[k] || {}).value || '').trim();
+  const payload = { name: g('name'), email: g('email'), phone: g('phone'), expertise: g('expertise'), general_comments: g('general_comments'), _honey: g('_honey'),
+    services: svcs.map(s => { const n = s.dataset.n, ab = s.querySelector('input[type=radio]:checked');
+      return { n: +n, service: s.querySelector('.nm').textContent, ability: ab ? ab.value : '', fee_aed: g('s'+n+'_fee_aed'), fee_basis: g('s'+n+'_fee_basis'), people: g('s'+n+'_people'), time: g('s'+n+'_time'), notes: g('s'+n+'_notes') }; }) };
+  fetch('/api/founders-submit', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) })
+    .then(r => r.json().then(j => ({ ok: r.ok && j.ok })))
+    .catch(() => ({ ok: false }))
+    .then(r => {
+      if (r.ok) {
+        try { fetch('https://formsubmit.co/ajax/fadi.sawalha@yahoo.com', { method: 'POST', headers: { 'Accept': 'application/json' }, body: new FormData(f) }).catch(() => {}); } catch (x) {}
+        setTimeout(() => { location.href = '/thank-you'; }, 600);
+      } else {
+        f.dataset.fallback = '1'; f.submit();
+      }
+    });
 });
 load(); progress();
 }
