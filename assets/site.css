@@ -46,6 +46,7 @@ a{color:var(--goldtxt)}a:hover{color:var(--navy)}
 @keyframes vup{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 .vrv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
 .vrv.in{opacity:1;transform:none}
+[data-vd="1"]{transition-delay:80ms;animation-delay:90ms}[data-vd="2"]{transition-delay:160ms;animation-delay:180ms}[data-vd="3"]{transition-delay:240ms;animation-delay:270ms}[data-vd="4"]{transition-delay:320ms;animation-delay:360ms}[data-vd="5"]{transition-delay:400ms;animation-delay:450ms}[data-vd="6"]{transition-delay:480ms;animation-delay:540ms}
 .vrv.now{transition:none}
 .vgo{display:inline-block;margin-left:6px;transition:transform .2s}
 [dir=rtl] .vgo{margin-left:0;margin-right:6px}
