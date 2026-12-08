@@ -1,0 +1,10 @@
+.cv{display:block;width:100%;height:100%}
+.cv-flow{animation:cvflow 1.2s linear infinite}@keyframes cvflow{to{stroke-dashoffset:-32}}
+.cv-sun{animation:cvpulse 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes cvpulse{50%{transform:scale(1.12)}}
+.cv-flag{animation:cvflag 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:0 50%}@keyframes cvflag{50%{transform:scaleX(.7)}}
+.cv-needle{animation:cvneedle 5s ease-in-out infinite}@keyframes cvneedle{0%,100%{transform:rotate(-25deg)}50%{transform:rotate(35deg)}}
+.cv-scan{animation:cvscan 5s ease-in-out infinite}@keyframes cvscan{0%,100%{transform:translate(0,0)}50%{transform:translate(-56px,12px)}}
+.cv-stamp{animation:cvstamp 3.5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes cvstamp{0%,70%,100%{opacity:1}80%{opacity:.4}}
+.cv-pop{transform-box:fill-box;transform-origin:center;animation:cvpop .6s cubic-bezier(.2,1.6,.4,1) both;animation-delay:calc(var(--i,0)*.18s + .2s)}@keyframes cvpop{from{opacity:0;transform:scale(.3)}}
+@media (prefers-reduced-motion:reduce){.cv *{animation:none!important}}
+.cov,.cv-box{overflow:hidden;border-radius:18px}.cv-box{background:#EDE4D2}
