@@ -63,6 +63,15 @@ html.th-k.t3 footer{background:#2A5E5A}
 html.th-k.t3 h1,html.th-k.t3 h2,html.th-k.t3 h3{font-weight:800}
 html.th-k.t3 body,html.th-k.t3 main{background:#F6F0E5}
 html.th-k.t3 header.site{background:#F6F0E5}
+/* founder survey */
+html.th-k .intro{background:#357470!important}html.th-k .intro h1{color:#FFFFFF!important}html.th-k .intro p{color:#E4EFEE!important}
+html.th-k .tag{background:#FBEBCB!important;color:#2B2B2B!important}
+html.th-k #qf button[type=submit]{background:#EEB969;color:#2B2B2B;border-radius:12px;font-family:"Barlow Condensed",sans-serif;font-size:19px;text-transform:uppercase}
+html.th-k #qf button.ghost{border-color:#357470;color:#357470;border-radius:12px}
+html.th-k .radios label:has(input:checked){background:#357470!important;border-color:#357470!important}
+html.th-k .jump .bar i{background:#EEB969!important}html.th-k legend .num{color:#DE8C6C!important;font-family:"Barlow Condensed",sans-serif;font-weight:800}
+html.th-k legend .nm{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:23px}
+html.th-k details.more summary{color:#2F6A66!important}html.th-k .card,html.th-k .svc{border-radius:16px}
 /* sample badge */
 .vk-badge{position:fixed;left:16px;bottom:16px;z-index:60;background:#357470;color:#FFFFFF;border-radius:14px;padding:10px 14px;font:600 14px Barlow,Arial,sans-serif;display:flex;gap:12px;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.2)}
 .vk-badge a{color:#EEB969!important;font-weight:700}

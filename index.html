@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="t3 f3">
+<html lang="en" class="th-k t3 f3">
 <head>
 <meta charset="utf-8">
 <title>Valmore Education Group – School setup and management in the UAE</title>
@@ -280,6 +280,11 @@ html.f6 h1,html.f6 h2,html.f6 h3{font-weight:300;letter-spacing:-.02em}html.f6 .
 html.t3 .btn.pri{background:#8F6D3B}html.t3 .btn.pri:hover{background:#7A5C31}
 html.t3 .final .btn.pri{background:#8F6D3B}
 footer .ar{font-family:var(--sans)}
+.cj{padding-top:96px}.cjg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:40px}
+.cjc{display:block;text-decoration:none;border-radius:18px;overflow:hidden;background:#FFFFFF;border:1px solid var(--line);transition:transform .25s,box-shadow .25s}
+.cjc:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(0,0,0,.10)}.cjc img{display:block;width:100%;height:auto}
+.cjc span{display:block;padding:18px 22px;font-family:var(--serif);font-size:24px;color:var(--navy)}
+@media(max-width:760px){.cjg{grid-template-columns:minmax(0,1fr)}}
 /* switcher */
 .sw{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:50;background:#FFFFFF;border:1px solid #DCD8D0;border-radius:12px;box-shadow:0 20px 50px rgba(10,37,64,.25);padding:14px 16px;width:min(760px,calc(100% - 24px));font-family:Inter,Arial,sans-serif}
 .sw .row{display:flex;gap:8px;overflow-x:auto}
@@ -294,7 +299,6 @@ footer .ar{font-family:var(--sans)}
 
 </style>
 <link rel="stylesheet" href="/assets/theme-knowledge.css">
-<script>(function(){try{var q=new URLSearchParams(location.search).get('theme');if(q)localStorage.setItem('vtheme',q);var t=localStorage.getItem('vtheme');if(t==='knowledge'){document.documentElement.classList.add('th-k');addEventListener('DOMContentLoaded',function(){var ar=document.documentElement.lang==='ar',b=document.createElement('div');b.className='vk-badge';b.setAttribute('role','note');b.innerHTML=(ar?'معاينة: نمط الألوان التجريبي ':'Sample colour theme ')+'<a href="?theme=default">'+(ar?'العودة للتصميم الحالي':'Back to current design')+'</a>';document.body.appendChild(b)})}}catch(e){}})();</script>
 </head>
 <body>
 <div class="top"><div class="wrap"><span>Dubai · Abu Dhabi · Sharjah · Northern Emirates</span><div><a href="/careers">Careers</a><a href="/insights">Insights</a><a href="/ar/" lang="ar" hreflang="ar">العربية</a></div></div></div>
@@ -349,6 +353,12 @@ footer .ar{font-family:var(--sans)}
 <p style="margin:48px 0 0"><a class="arrow" href="/services">Browse all 38 services</a></p>
 </div></section>
 
+<section class="cj"><div class="wrap">
+<div class="rv" style="max-width:760px"><p class="kicker">Client journeys</p><h2 class="h2">Your journey with us, step by step.</h2><p class="sub">Two maps of how we work: one for a new school, one for a school that is already open.</p></div>
+<div class="cjg rv">
+<a class="cjc" href="/client-journeys#investors"><img src="/assets/journeys/investor-journey-en.jpg" alt="" width="1600" height="1000"><span>Investors and developers <b aria-hidden="true">→</b></span></a>
+<a class="cjc" href="/client-journeys#owners"><img src="/assets/journeys/owner-journey-en.jpg" alt="" width="1600" height="1000"><span>School owners <b aria-hidden="true">→</b></span></a>
+</div></div></section>
 <section class="mgmt"><div class="wrap split">
 <div class="rv"><p class="kicker" style="color:#E4B9C6">School management</p><h2 class="h2">Your school, run to the standard you set.</h2>
 <ul><li>Full, selective or supervisory management: all modules or only the ones you need</li><li>Fees linked to results agreed with the owner</li><li>Monthly dashboards and termly board reports</li><li>Leadership, staffing and compliance handled</li></ul>
