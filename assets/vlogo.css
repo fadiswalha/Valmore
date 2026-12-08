@@ -15,7 +15,7 @@ a:hover>.vl .vl-g,a:hover>.vl .vl-d,a:focus-visible>.vl .vl-g,a:focus-visible>.v
 @keyframes vlRule{from{transform:scaleY(0)}to{transform:none}}
 @keyframes vlName{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
 @keyframes vlTag{from{opacity:0;letter-spacing:.1em}to{opacity:1;letter-spacing:.43em}}
-.vl-play .vl-s{animation:vlIn .8s cubic-bezier(.2,1.2,.4,1) both}
+.vl-play .vl-s{animation:vlIn .8s cubic-bezier(.2,1.2,.4,1) backwards}
 .vl-play .vl-t{animation-delay:.05s}.vl-play .vl-m{animation-delay:.25s}.vl-play .vl-g,.vl-play .vl-d{animation-delay:.42s}
 .vl-play .vl-r{animation:vlRule .5s ease .6s both}
 .vl-play .vl-w b{animation:vlName .6s ease .7s both}
