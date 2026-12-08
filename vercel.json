@@ -6,6 +6,16 @@
    "source": "/partners-survey",
    "destination": "/founders-survey",
    "permanent": true
+  },
+  {
+   "source": "/services",
+   "destination": "/packages",
+   "permanent": true
+  },
+  {
+   "source": "/ar/services",
+   "destination": "/ar/packages",
+   "permanent": true
   }
  ],
  "headers": [
