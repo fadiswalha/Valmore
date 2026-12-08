@@ -27,7 +27,7 @@ module.exports = async (req, res) => {
   try {
     const blobs = []; let cursor;
     do { const r = await list({ prefix: 'founders/', cursor, limit: 1000 }); blobs.push(...r.blobs); cursor = r.hasMore ? r.cursor : undefined; } while (cursor);
-    const items = (await Promise.all(blobs.map(readBlob))).filter(Boolean);
+    const items = (await Promise.all(blobs.map(async b => { const d = await readBlob(b); if (d) d._url = b.url; return d; }))).filter(Boolean);
     items.sort((a, b) => String(b.received_at).localeCompare(String(a.received_at)));
     return res.status(200).json({ ok: true, items });
   } catch (e) {

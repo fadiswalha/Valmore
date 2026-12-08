@@ -35,7 +35,7 @@ table{width:100%;border-collapse:collapse;font-size:15px}
 th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 th{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute);background:var(--s)}
 .person{margin:0 0 14px;padding:0;overflow:hidden}
-.person summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1.2fr) repeat(3,minmax(0,.7fr)) 120px;gap:12px;align-items:center;padding:18px 22px}
+.person summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1.2fr) repeat(3,minmax(0,.6fr)) 190px;gap:12px;align-items:center;padding:18px 22px}
 .person summary::-webkit-details-marker{display:none}
 .person summary h3{font-size:24px}
 .person .sub{color:var(--mute);font-size:14px}
@@ -81,7 +81,7 @@ function render(){
   if(!data.length){L.innerHTML='<p class="empty card">No submissions yet.</p>';return}
   L.innerHTML=data.map(function(p,i){
     var rows=(p.services||[]).map(function(s){return '<tr><td>'+esc(s.n)+'</td><td>'+esc(s.service)+'</td><td><span class="pill '+cls(s.ability)+'">'+esc(s.ability||'–')+'</span></td><td>'+esc(s.fee_aed)+'</td><td>'+esc(s.fee_basis)+'</td><td>'+esc(s.people)+'</td><td>'+esc(s.time)+'</td><td>'+esc(s.notes)+'</td></tr>'}).join('');
-    return '<details class="person card"'+(i===0?' open':'')+'><summary><div><h3>'+esc(p.name)+'</h3><div class="sub">'+esc(fmt(p.received_at))+'</div></div><div class="sub hide-s">'+esc(p.email||'No email')+(p.phone?'<br>'+esc(p.phone):'')+'</div><div><span class="n">'+count(p,'Can lead')+'</span><div class="sub">Can lead</div></div><div><span class="n">'+count(p,'Can contribute')+'</span><div class="sub">Can contribute</div></div><div class="hide-s"><span class="n">'+count(p,'Not my area')+'</span><div class="sub">Not my area</div></div><div><button type="button" class="ghost" data-csv="'+i+'">CSV</button></div></summary>'+
+    return '<details class="person card"'+(i===0?' open':'')+'><summary><div><h3>'+esc(p.name)+'</h3><div class="sub">'+esc(fmt(p.received_at))+'</div></div><div class="sub hide-s">'+esc(p.email||'No email')+(p.phone?'<br>'+esc(p.phone):'')+'</div><div><span class="n">'+count(p,'Can lead')+'</span><div class="sub">Can lead</div></div><div><span class="n">'+count(p,'Can contribute')+'</span><div class="sub">Can contribute</div></div><div class="hide-s"><span class="n">'+count(p,'Not my area')+'</span><div class="sub">Not my area</div></div><div style="display:flex;gap:6px;flex-wrap:wrap"><button type="button" class="ghost" data-csv="'+i+'">CSV</button><button type="button" class="ghost" data-del="'+i+'">Delete</button></div></summary>'+
       '<div class="inner"><div class="meta"><div><span>Expertise</span>'+esc(p.expertise||'–')+'</div><div><span>Other comments</span>'+esc(p.general_comments||'–')+'</div></div>'+
       '<table><thead><tr><th>#</th><th>Service</th><th>Ability</th><th>Fee (AED)</th><th>Fee basis</th><th>People per school</th><th>Time</th><th>Comments</th></tr></thead><tbody>'+rows+'</tbody></table></div></details>'}).join('');
 }
@@ -105,7 +105,11 @@ gate.addEventListener('submit',function(e){e.preventDefault();load(pc.value)});
 document.getElementById('dl').addEventListener('click',function(){csv(data)});
 document.getElementById('rf').addEventListener('click',function(){var c='';try{c=sessionStorage.getItem('vfr')||''}catch(e){}load(c)});
 document.getElementById('lo').addEventListener('click',function(){try{sessionStorage.removeItem('vfr')}catch(e){}data=[];out.hidden=true;gate.hidden=false;pc.value=''});
-document.getElementById('list').addEventListener('click',function(e){var b=e.target.closest('[data-csv]');if(b){e.preventDefault();csv([data[+b.getAttribute('data-csv')]])}});
+document.getElementById('list').addEventListener('click',function(e){var b=e.target.closest('[data-csv]');if(b){e.preventDefault();csv([data[+b.getAttribute('data-csv')]]);return}
+  var d=e.target.closest('[data-del]');if(!d)return;e.preventDefault();var p=data[+d.getAttribute('data-del')];
+  if(d.dataset.arm!=='1'){d.dataset.arm='1';d.textContent='Confirm delete';d.style.background='#B42318';d.style.color='#fff';return}
+  d.textContent='Deleting…';var c='';try{c=sessionStorage.getItem('vfr')||''}catch(x){}
+  fetch('/api/founders-delete',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({passcode:c,url:p._url})}).then(function(r){return r.json()}).then(function(j){if(j.ok)load(c);else{d.textContent='Could not delete'}}).catch(function(){d.textContent='Could not delete'})});
 var saved='';try{saved=sessionStorage.getItem('vfr')||''}catch(e){}if(saved)load(saved);
 })();
 </script>
