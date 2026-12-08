@@ -1,283 +1,450 @@
 <!doctype html>
-<html lang="ar" dir="rtl" class="th-k">
+<html lang="ar" dir="rtl" class="th-k t3 f3">
 <head>
 <meta charset="utf-8">
-<title>مجموعة فالمور للتعليم – الرئيسية</title>
+<title>مجموعة فالمور للتعليم – مدارس أعظم بتخطيط متقن</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="مجموعة فالمور للتعليم: نخطط للمدارس ونؤسسها وندير تشغيلها في جميع أنحاء الإمارات، من الخطة الأولى حتى النجاح المستدام.">
+<meta name="description" content="Valmore Education Group plans, builds and runs schools across the UAE, from the first plan to long-term success.">
 <meta name="robots" content="noindex">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
-<meta property="og:title" content="مجموعة فالمور للتعليم – الرئيسية">
-<meta property="og:description" content="مجموعة فالمور للتعليم: نخطط للمدارس ونؤسسها وندير تشغيلها في جميع أنحاء الإمارات، من الخطة الأولى حتى النجاح المستدام.">
+<meta property="og:title" content="Valmore Education Group">
+<meta property="og:description" content="نخطط للمدارس ونؤسسها وندير تشغيلها في جميع أنحاء الإمارات.">
 <meta property="og:image" content="https://valmoregroup.vercel.app/assets/og-image.png">
-<meta property="og:type" content="website">
 <link rel="alternate" hreflang="en" href="https://valmoregroup.vercel.app/">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
 <style>
-body{margin:0;background:#FFFFFF}
-a{color:#7E5F35}a:hover{color:#0D1B2A}
-.ph{background:#EDEAE4;display:flex;align-items:center;justify-content:center;text-align:center;color:#5A5F66;font-size:15px;padding:24px;box-sizing:border-box}
-h1,h2,h3{font-family:var(--serif)}
-</style>
-<style>
-*{box-sizing:border-box}
+/* VOICE: assured, quiet authority — a governance firm, not a startup.
+   IDEA: the river in the logo is the journey of a school; it runs through the page and carries the six stages.
+   PICTURE: illustration, type and diagrams in brand colours; no stock photos.
+   COLOUR: navy #0A2540 dominant, crimson #8C1D40 as the single accent, warm stone #F6F4F0 / #EDEAE4 as paper.
+   TYPE: Source Serif 4 display (large, light), Inter body.
+   LAYOUT: editorial — asymmetric splits, numbered lists, one interactive journey; cards only where content is a set. */
+:root{--navy:#0A2540;--navy2:#21416A;--crim:#8C1D40;--stone:#F6F4F0;--stone2:#EDEAE4;--ink:#2F343B;--mute:#5A5F66;--line:#DCD8D0;--serif:"Source Serif 4",Georgia,serif;--sans:Inter,Arial,Helvetica,sans-serif}
+*{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-img{max-width:100%}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #6E8FB5;outline-offset:2px}
-.ph{background-color:#0D1B2A !important;background-image:url("/assets/river.svg");background-size:cover;background-position:center}
-.ph.mono{display:flex;align-items:center;justify-content:center}
-.ph.mono span{font-family:var(--serif);font-size:96px;color:#FFFFFF;font-style:normal}
-input,select,textarea{color:#3A3F47}
-@media (max-width:700px){
- h1{font-size:34px !important}
- h2{font-size:26px !important}
- header nav{gap:6px 16px !important;font-size:15px !important}
- section>div{padding-left:20px !important;padding-right:20px !important}
+body{margin:0;font:17px/1.6 var(--sans);color:var(--ink);background:#FFFFFF;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,svg{display:block;max-width:100%}
+:focus-visible{outline:3px solid #6E8FB5;outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--navy);margin:0;letter-spacing:-.01em}
+.kicker{font:600 12px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--crim);margin:0 0 14px}
+.arrow{font-weight:600;color:var(--crim);text-decoration:none;display:inline-flex;gap:8px;align-items:center;min-height:44px}
+.arrow::after{content:"→";transition:transform .2s}
+.arrow:hover::after{transform:translateX(4px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:2px;font-weight:600;font-size:16px;text-decoration:none;transition:background .2s,color .2s}
+.btn.pri{background:var(--crim);color:#FFFFFF}.btn.pri:hover{background:#6F1532}
+.btn.ghost{border:1px solid rgba(255,255,255,.5);color:#FFFFFF}.btn.ghost:hover{background:#FFFFFF;color:var(--navy)}
+/* header */
+.top{background:var(--navy);color:#C9D2DD;font-size:13px}
+.top .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.top a{color:#C9D2DD;text-decoration:none;margin-left:20px}.top a:hover{color:#FFFFFF}
+header.site{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid transparent;transition:border-color .2s}
+header.site.scrolled{border-color:var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:84px}
+header.site img{height:44px;width:auto}
+nav.main{display:flex;align-items:center;gap:28px;font-size:15px}
+nav.main a{text-decoration:none;color:var(--navy);padding:10px 0;position:relative}
+nav.main a:not(.btn)::after{content:"";position:absolute;left:0;right:100%;bottom:4px;height:2px;background:var(--crim);transition:right .25s}
+nav.main a:not(.btn):hover::after{right:0}
+nav.main .btn{min-height:44px;padding:0 20px;font-size:15px}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:2px;min-height:44px;min-width:44px;font:600 14px var(--sans);color:var(--navy)}
+/* hero */
+.hero{background:var(--navy);color:#FFFFFF;position:relative;overflow:hidden}
+.hero .wrap{position:relative;z-index:2;padding-top:112px;padding-bottom:16px}
+.hero .tag{font-family:var(--serif);font-style:italic;font-size:22px;color:#E4B9C6;margin:0 0 20px}
+.hero h1{color:#FFFFFF;font-size:clamp(44px,6.4vw,92px);line-height:1.02;max-width:12.5em;font-weight:400}
+.hero h1 em{font-style:italic;color:#F1D7DF}
+.hero .lede{font-size:20px;line-height:1.55;color:#C9D2DD;max-width:620px;margin:32px 0 40px}
+.hero .cta{display:flex;gap:16px;flex-wrap:wrap}
+.journey-svg{position:relative;z-index:1;width:100%;height:auto;margin-top:24px}
+.journey-svg .river{fill:none;stroke:var(--crim);stroke-width:14;stroke-linecap:round}
+.journey-svg .thin{fill:none;stroke:#3A5A80;stroke-width:1.5}
+.journey-svg .node circle{fill:var(--navy);stroke:#FFFFFF;stroke-width:2}
+.journey-svg .node text{fill:#FFFFFF;font:500 15px var(--sans)}
+.journey-svg .node .num{fill:#E4B9C6;font:400 13px var(--sans)}
+.draw{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 2.4s cubic-bezier(.65,0,.35,1) .2s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.node{opacity:0;animation:fade .5s ease forwards}
+@keyframes fade{to{opacity:1}}
+/* regulator strip */
+.regs{border-bottom:1px solid var(--line)}
+.regs .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:20px 48px;padding-top:28px;padding-bottom:28px}
+.regs p{margin:0;font-size:14px;color:var(--mute);max-width:280px}
+.regs ul{display:flex;flex-wrap:wrap;gap:12px 40px;list-style:none;margin:0;padding:0;font-family:var(--serif);font-size:22px;color:var(--navy)}
+/* sections */
+section{padding:120px 0}
+.split{display:grid;grid-template-columns:5fr 7fr;gap:80px;align-items:start}
+.h2{font-size:clamp(34px,4vw,54px);line-height:1.1}
+.sub{font-size:19px;color:var(--mute);margin:20px 0 0;max-width:520px}
+/* audiences */
+.aud{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.aud li{border-bottom:1px solid var(--line)}
+.aud a{display:grid;grid-template-columns:64px 1fr 40px;gap:24px;align-items:baseline;padding:32px 0;text-decoration:none;transition:padding .25s}
+.aud a:hover{padding-left:12px}
+.aud .n{font-family:var(--serif);font-size:20px;color:var(--crim)}
+.aud h3{font-size:30px;margin-bottom:8px}
+.aud p{margin:0;color:var(--mute)}
+.aud .go{font-size:24px;color:var(--crim);transition:transform .25s}
+.aud a:hover .go{transform:translateX(6px)}
+/* journey */
+.journey{background:var(--stone)}
+.journey .head{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;margin-bottom:56px}
+.tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));position:relative;border-top:2px solid var(--line)}
+.tabs .bar{position:absolute;top:-2px;height:2px;background:var(--crim);transition:left .35s,width .35s}
+.tabs button{background:none;border:0;text-align:left;padding:20px 16px 20px 0;cursor:pointer;font-family:var(--sans);color:var(--mute);display:flex;flex-direction:column;gap:2px;min-height:44px}
+.tabs .n{font-size:13px}
+.tabs .t{font-family:var(--serif);font-size:28px;color:var(--navy);opacity:.55;transition:opacity .2s}
+.tabs .c{font-size:13px}
+.tabs button[aria-selected=true] .t,.tabs button:hover .t{opacity:1}
+.tabs button[aria-selected=true] .n{color:var(--crim);font-weight:600}
+.panel{display:grid;grid-template-columns:5fr 7fr;gap:80px;padding-top:56px;animation:fade .35s ease}
+.panel[hidden]{display:none}
+.panel h3{font-size:56px;line-height:1;margin-bottom:20px}
+.panel-head p:not(.kicker){font-size:19px;color:var(--ink);margin:0 0 20px}
+.svc-list{list-style:none;margin:0;padding:0;columns:2;column-gap:40px}
+.svc-list li{break-inside:avoid;border-top:1px solid var(--line)}
+.svc-list a{display:flex;gap:14px;padding:14px 0;text-decoration:none;color:var(--navy);font-size:16px;line-height:1.4;transition:color .2s}
+.svc-list a:hover{color:var(--crim)}
+.svc-list span{font-size:13px;color:var(--crim);padding-top:2px;flex:none;width:22px}
+/* management */
+.mgmt{background:var(--navy);color:#C9D2DD}
+.mgmt h2{color:#FFFFFF}
+.mgmt .split{align-items:center}
+.mgmt ul{list-style:none;padding:0;margin:32px 0 40px}
+.mgmt li{padding:14px 0 14px 32px;border-top:1px solid #21416A;position:relative}
+.mgmt li::before{content:"";position:absolute;left:0;top:24px;width:14px;height:2px;background:var(--crim)}
+.dash{background:#FFFFFF;border-radius:4px;padding:28px;color:var(--ink);box-shadow:0 30px 60px rgba(0,0,0,.25)}
+.dash .dh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:20px;font-size:14px;color:var(--mute)}
+.dash .dh b{font-family:var(--serif);font-weight:500;font-size:20px;color:var(--navy)}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:24px}
+.kpi{background:var(--stone);padding:16px;border-radius:3px}
+.kpi small{display:block;font-size:12px;color:var(--mute)}
+.kpi strong{font-family:var(--serif);font-weight:500;font-size:30px;color:var(--navy)}
+.kpi em{font-style:normal;font-size:12px;color:#2E7D5B;margin-left:6px}
+.dash .rows div{display:grid;grid-template-columns:140px 1fr 44px;gap:12px;align-items:center;font-size:13px;padding:7px 0}
+.dash .track{height:8px;background:var(--stone2);border-radius:4px;overflow:hidden}
+.dash .track i{display:block;height:100%;background:var(--navy)}
+.dash .track i.c{background:var(--crim)}
+.dash .note{font-size:12px;color:var(--mute);margin:16px 0 0}
+/* principles */
+.princ{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 80px;margin-top:64px}
+.princ div{border-top:1px solid var(--navy);padding-top:24px}
+.princ .n{font-family:var(--serif);font-size:15px;color:var(--crim)}
+.princ h3{font-size:28px;margin:8px 0 12px}
+.princ p{margin:0;color:var(--mute)}
+.quote{margin:96px 0 0;padding:56px 0 0;border-top:1px solid var(--line);font-family:var(--serif);font-size:clamp(28px,3.2vw,42px);line-height:1.3;color:var(--navy);max-width:22em}
+.quote span{color:var(--crim)}
+/* process */
+.process{background:var(--stone2)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:64px;counter-reset:s;position:relative}
+.steps::before{content:"";position:absolute;top:23px;left:0;right:0;height:1px;background:#BDB7AC}
+.steps li{list-style:none;position:relative}
+.steps .dot{width:48px;height:48px;border-radius:50%;background:var(--navy);color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:20px;position:relative;margin-bottom:24px}
+.steps li:last-child .dot{background:var(--crim)}
+.steps h3{font-size:24px;margin-bottom:8px}
+.steps p{margin:0;color:var(--mute);font-size:16px}
+.steps ol{padding:0;margin:0}
+/* insights */
+.ins .head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:48px}
+.arts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.art{text-decoration:none;display:block}
+.art .cov{border-radius:3px;overflow:hidden;margin-bottom:24px;aspect-ratio:400/220}
+.art .cov svg{width:100%;height:100%;transition:transform .5s}
+.art:hover .cov svg{transform:scale(1.04)}
+.art h3{font-size:25px;line-height:1.25;margin-bottom:10px;transition:color .2s}
+.art:hover h3{color:var(--crim)}
+.art p:not(.kicker){margin:0;color:var(--mute);font-size:16px}
+/* careers + cta */
+.careers{padding:0}
+.careers .wrap{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:56px;padding-bottom:56px}
+.careers h2{font-size:32px}
+.careers p{margin:8px 0 0;color:var(--mute)}
+.careers .btn{border:1px solid var(--navy);color:var(--navy)}.careers .btn:hover{background:var(--navy);color:#FFFFFF}
+.final{background:var(--crim);color:#F6E4EA;position:relative;overflow:hidden}
+.final .wrap{position:relative;z-index:1;text-align:center}
+.final h2{color:#FFFFFF;font-size:clamp(40px,5vw,72px);line-height:1.05}
+.final p{font-size:20px;max-width:600px;margin:24px auto 40px}
+.final .btn.pri{background:#FFFFFF;color:var(--crim)}.final .btn.pri:hover{background:var(--navy);color:#FFFFFF}
+.final svg{position:absolute;left:0;right:0;bottom:-10px;width:100%;opacity:.35}
+/* footer */
+footer{background:var(--navy);color:#C9D2DD;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;padding-top:80px;padding-bottom:56px}
+footer img{height:48px;width:auto;margin-bottom:20px}
+footer h4{font:600 13px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#FFFFFF;margin:0 0 16px}
+footer ul{list-style:none;margin:0;padding:0}
+footer li a{display:inline-block;padding:6px 0;text-decoration:none;color:#C9D2DD}footer li a:hover{color:#FFFFFF}
+footer .ar{font-family:"Noto Kufi Arabic",sans-serif;margin:0 0 6px}
+footer .tl{font-family:var(--serif);font-style:italic;margin:0}
+.legal .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #21416A;padding-top:24px;padding-bottom:32px;font-size:13px;grid-template-columns:none}
+.legal a{color:#C9D2DD}
+/* reveal on scroll */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media (max-width:1000px){
+ nav.main{display:none;position:absolute;top:84px;left:0;right:0;background:#FFFFFF;flex-direction:column;align-items:stretch;gap:0;padding:8px 32px 24px;border-bottom:1px solid var(--line)}
+ nav.main.open{display:flex}
+ nav.main a{padding:14px 0;border-bottom:1px solid var(--line)}
+ nav.main .btn{margin-top:16px;border:0}
+ .menu-btn{display:inline-flex;align-items:center;justify-content:center;padding:0 14px}
+ .split,.panel{grid-template-columns:minmax(0,1fr);gap:40px}
+ .tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .tabs .bar{display:none}
+ .tabs button[aria-selected=true]{box-shadow:inset 0 2px 0 var(--crim)}
+ .princ{grid-template-columns:minmax(0,1fr)}
+ .steps{grid-template-columns:repeat(2,minmax(0,1fr))}.steps::before{display:none}
+ .arts{grid-template-columns:minmax(0,1fr)}
+ footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+@media (max-width:640px){
+ .wrap{padding:0 20px}
+ section{padding:80px 0}
+ .hero .wrap{padding-top:72px}
+ .hero .lede{font-size:18px}
+ .journey-svg .node text{display:none}.journey-svg .node circle{r:16}.journey-svg .river{stroke-width:20}
+ .tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tabs .t{font-size:24px}
+ .panel h3{font-size:44px}
+ .svc-list{columns:1}
+ .aud a{grid-template-columns:40px 1fr;}.aud .go{display:none}
+ .aud h3{font-size:25px}
+ .kpis{grid-template-columns:minmax(0,1fr)}
+ .dash .rows div{grid-template-columns:110px 1fr 40px}
+ .steps{grid-template-columns:minmax(0,1fr)}
+ footer .wrap{grid-template-columns:minmax(0,1fr)}
+ .top .wrap span{display:none}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.draw{stroke-dashoffset:0}.node,.rv{opacity:1;transform:none}}
+
+/* ---------- theme options ---------- */
+html.t2{--serif:"Fraunces",Georgia,serif;--sans:"Manrope",Arial,sans-serif;--stone:#F7F3EC;--stone2:#EFE8DC;--line:#E0D8CB}
+html.t2 h1,html.t2 h2,html.t2 h3{font-weight:300;letter-spacing:-.02em}
+html.t2 .hero{background:#F7F3EC;color:var(--navy)}
+html.t2 .hero h1{color:var(--navy)}html.t2 .hero h1 em{color:var(--crim)}
+html.t2 .hero .tag{color:var(--crim)}html.t2 .hero .lede{color:var(--mute)}
+html.t2 .hero .btn.ghost{border-color:var(--navy);color:var(--navy)}html.t2 .hero .btn.ghost:hover{background:var(--navy);color:#FFFFFF}
+html.t2 .journey-svg .thin{stroke:#CFC5B4}html.t2 .journey-svg .node circle{fill:#F7F3EC;stroke:var(--navy)}
+html.t2 .journey-svg .node text{fill:var(--navy)}html.t2 .journey-svg .node .num{fill:var(--crim)}
+html.t2 .top{background:#F7F3EC;color:var(--mute);border-bottom:1px solid var(--line)}html.t2 .top a{color:var(--navy)}
+html.t2 .journey{background:#FFFFFF;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+html.t2 .process{background:var(--stone)}
+
+html.t3{--serif:"Cormorant Garamond",Georgia,serif;--sans:"Montserrat",Arial,sans-serif;--navy:#0D1B2A;--navy2:#24364B;--crim:#A8834F;--stone:#F5F2EC;--stone2:#ECE6DA}
+html.t3 h1,html.t3 h2,html.t3 h3{font-weight:500;letter-spacing:0}
+html.t3 .hero h1{font-size:clamp(48px,7vw,100px)}
+html.t3 .hero .tag,html.t3 .mgmt .kicker{color:#D6BE93!important}html.t3 .hero h1 em{color:#E3CFA8}
+html.t3 .btn.pri{background:#A8834F}html.t3 .btn.pri:hover{background:#8A6A3E}
+html.t3 .kicker{letter-spacing:.22em}
+html.t3 .kicker,html.t3 .arrow,html.t3 .aud .n,html.t3 .princ .n,html.t3 .svc-list span,html.t3 .tabs button[aria-selected=true] .n{color:#7E5F35}
+html.t3 .svc-list a:hover,html.t3 .art:hover h3{color:#7E5F35}
+html.t3 .final{background:var(--navy)}html.t3 .final .btn.pri{background:#A8834F;color:#FFFFFF}
+html.t3 .top{background:#081320}
+html.t3 body{font-size:16px}
+
+html.t4{--serif:"Playfair Display",Georgia,serif;--sans:"Source Sans 3",Arial,sans-serif;--crim:#8C1D40}
+html.t4 body{font-size:18px}
+html.t4 .hero{background:#7A1A38}html.t4 .top{background:#5E1229}
+html.t4 .hero .tag{color:#F2C9D5}html.t4 .hero h1 em{color:#FFFFFF;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:10px}
+html.t4 .hero .lede{color:#F2DDE3}
+html.t4 .hero .btn.pri{background:#FFFFFF;color:#7A1A38}html.t4 .hero .btn.pri:hover{background:var(--navy);color:#FFFFFF}
+html.t4 .journey-svg .river{stroke:#FFFFFF}html.t4 .journey-svg .thin{stroke:#B0506E}
+html.t4 .journey-svg .node circle{fill:#7A1A38}html.t4 .journey-svg .node .num{fill:#F2C9D5}
+html.t4 .final{background:var(--navy)}html.t4 .final .btn.pri{color:var(--navy)}
+html.t4 .journey{background:#F8EFF2}html.t4 .process{background:#F3ECE6}
+html.t4 h2.h2{font-weight:500}
+
+html.t5{--serif:"Plus Jakarta Sans",Arial,sans-serif;--sans:"Plus Jakarta Sans",Arial,sans-serif;--navy:#0B2A3C;--navy2:#1F4A63;--crim:#A0213F;--stone:#F3F5F7;--stone2:#E8ECF0;--line:#DCE2E8;--mute:#55606B}
+html.t5 h1,html.t5 h2,html.t5 h3{font-weight:600;letter-spacing:-.03em}
+html.t5 .hero h1{font-size:clamp(40px,5.6vw,80px);line-height:1.05}
+html.t5 .hero h1 em{font-style:normal;color:#F3A3B6}
+html.t5 .hero .tag{font-style:normal;font-size:15px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+html.t5 .btn{border-radius:999px}html.t5 nav.main .btn{border-radius:999px}
+html.t5 .dash,html.t5 .kpi,html.t5 .art .cov{border-radius:14px}
+html.t5 .quote{font-weight:500}
+html.t5 .aud .n,html.t5 .princ .n{font-weight:600}
+
+
+html.f1{--serif:"Cormorant Garamond",Georgia,serif;--sans:"Montserrat",Arial,sans-serif}
+html.f2{--serif:"Bodoni Moda",Georgia,serif;--sans:"Jost",Arial,sans-serif}
+html.f2 h1,html.f2 h2,html.f2 h3{font-weight:400;letter-spacing:-.01em}html.f2 .hero h1{font-size:clamp(44px,6.2vw,88px)}html.f2 body{font-size:17px;font-weight:400}
+html.f3{--serif:"Marcellus","Amiri",Georgia,serif;--sans:"Nunito Sans","IBM Plex Sans Arabic",Arial,sans-serif}
+html.f3 h1,html.f3 h2,html.f3 h3{font-weight:400;letter-spacing:.01em}html.f3 .hero h1{font-size:clamp(42px,6vw,84px);line-height:1.08}html.f3 h1 em,html.f3 .hero .tag,html.f3 .quote{font-style:normal}
+html.f4{--serif:"EB Garamond",Georgia,serif;--sans:"Inter",Arial,sans-serif}
+html.f4 h1,html.f4 h2,html.f4 h3{font-weight:400;letter-spacing:-.01em}html.f4 body{font-size:16px}
+html.f5{--serif:"DM Serif Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif}
+html.f5 h1,html.f5 h2,html.f5 h3{font-weight:400;letter-spacing:-.015em}html.f5 .hero h1{font-size:clamp(42px,6vw,84px);line-height:1.04}
+html.f6{--serif:"Fraunces",Georgia,serif;--sans:"Manrope",Arial,sans-serif}
+html.f6 h1,html.f6 h2,html.f6 h3{font-weight:300;letter-spacing:-.02em}html.f6 .hero h1{font-size:clamp(44px,6.2vw,88px)}
+.sw .sample{font-size:19px;line-height:1.2}
+/* final: accessible gold buttons */
+html.t3 .btn.pri{background:#8F6D3B}html.t3 .btn.pri:hover{background:#7A5C31}
+html.t3 .final .btn.pri{background:#8F6D3B}
+footer .ar{font-family:var(--sans)}
+.cj{padding-top:96px}.cjg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:40px}
+.cjc{display:block;text-decoration:none;border-radius:18px;overflow:hidden;background:#FFFFFF;border:1px solid var(--line);transition:transform .25s,box-shadow .25s}
+.cjc:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(0,0,0,.10)}.cjc .jx{border-radius:0}
+.cjc span{display:block;padding:18px 22px;font-family:var(--serif);font-size:24px;color:var(--navy)}
+@media(max-width:760px){.cjg{grid-template-columns:minmax(0,1fr)}}
+/* switcher */
+.sw{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:50;background:#FFFFFF;border:1px solid #DCD8D0;border-radius:12px;box-shadow:0 20px 50px rgba(10,37,64,.25);padding:14px 16px;width:min(760px,calc(100% - 24px));font-family:Inter,Arial,sans-serif}
+.sw .row{display:flex;gap:8px;overflow-x:auto}
+.sw button{flex:1 0 auto;min-height:44px;border:1px solid #DCD8D0;background:#FFFFFF;border-radius:8px;padding:6px 12px;cursor:pointer;font:600 14px Inter,Arial,sans-serif;color:#0A2540;display:flex;gap:8px;align-items:center}
+.sw button i{width:14px;height:14px;border-radius:50%;flex:none}
+.sw button[aria-pressed=true]{background:#0A2540;color:#FFFFFF;border-color:#0A2540}
+.sw p{margin:10px 2px 0;font-size:13px;color:#5A5F66;line-height:1.45}
+.sw p b{color:#0A2540}
+.sw .x{position:absolute;top:-14px;right:10px;width:44px;height:28px;border-radius:14px;border:1px solid #DCD8D0;background:#FFFFFF;font-size:12px;cursor:pointer;color:#0A2540}
+.sw.min .row,.sw.min p{display:none}.sw.min{width:auto;padding:10px 14px}
+.sw .lab{display:none;font-weight:600;font-size:14px;color:#0A2540}.sw.min .lab{display:block}
+
 </style>
 <link rel="stylesheet" href="/assets/journeys.css">
 <link rel="stylesheet" href="/assets/motion.css">
-<link rel="stylesheet" href="/assets/fonts/fonts.css">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/home-rtl.css">
 <link rel="stylesheet" href="/assets/visuals.css">
 <link rel="stylesheet" href="/assets/theme-knowledge.css">
 </head>
 <body>
-<div dir="rtl" style="font-family: var(--sans); color: #3A3F47; width: 100%; min-width: 0; text-align: right">
-
-<div class="vtop"><div class="w"><span>دبي · أبوظبي · الشارقة · الإمارات الشمالية</span><nav aria-label="روابط سريعة"><a href="/ar/careers">الوظائف</a><a href="/" lang="en" hreflang="en">English</a></nav></div></div>
-<header class="vhdr"><div class="w"><a href="/ar/" aria-label="مجموعة فالمور للتعليم – الصفحة الرئيسية"><img src="/assets/valmore-logo-horizontal.png" alt="مجموعة فالمور للتعليم" width="176" height="44"></a>
-<button type="button" class="vmenu" aria-expanded="false" aria-controls="vnav" onclick="var n=document.getElementById('vnav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">القائمة</button>
-<nav class="vnav" id="vnav" aria-label="القائمة الرئيسية"><a href="/ar/" aria-current="page">الرئيسية</a><a href="/ar/about">من نحن</a><a href="/ar/packages">الباقات</a><a href="/ar/school-management">إدارة المدارس</a><a href="/ar/client-journeys">رحلة العميل</a><a href="/ar/insights">رؤى ومقالات</a><a href="/ar/contact">تواصل معنا</a><a class="vbtn" href="/ar/contact">احجز استشارة</a></nav></div></header>
-
-<section style="background: #EDEAE4">
-<div style="max-width: 1240px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
-<div style="flex: 1 1 460px; min-width: 0">
-<p style="margin: 0 0 16px; color: #7E5F35; font-family: 'Noto Kufi Arabic', sans-serif; font-size: 20px">مدارس أعظم بتخطيط متقن</p>
-<h1 style="margin: 0 0 20px; font-weight: 700; color: #0D1B2A; font-size: 46px; line-height: 1.45">من الخطة الأولى إلى مدرسة تثق بها الأسر.</h1>
-<p style="margin: 0 0 32px; font-size: 19px; line-height: 1.9; max-width: 560px">نخطط للمدارس ونؤسسها وندير تشغيلها في جميع أنحاء الإمارات، بالشراكة مع المستثمرين والمطوّرين وملّاك المدارس والعلامات التعليمية الدولية، ونبقى إلى جانبهم لنساعدهم على النمو.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 14px">
-<a href="/ar/contact" style="background: #8F6D3B; color: #FFFFFF; text-decoration: none; padding: 15px 28px; border-radius: 4px; font-weight: bold; font-size: 17px">احجز استشارة</a>
-<a href="#services" style="border: 2px solid #0D1B2A; color: #0D1B2A; text-decoration: none; padding: 13px 26px; border-radius: 4px; font-weight: bold; font-size: 17px">استكشف الباقات</a>
+<div class="top"><div class="wrap"><span>دبي · أبوظبي · الشارقة · الإمارات الشمالية</span><div><a href="/ar/careers">الوظائف</a><a href="/ar/insights">رؤى ومقالات</a><a href="/" hreflang="en" lang="en">English</a></div></div></div>
+<header class="site" id="hdr"><div class="wrap">
+<a href="/ar/" aria-label="مجموعة فالمور للتعليم – الصفحة الرئيسية"><img src="/assets/valmore-logo-horizontal.png" alt="Valmore Education Group" width="176" height="44"></a>
+<button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">القائمة</button>
+<nav class="main" id="mainNav" aria-label="القائمة الرئيسية"><a href="/ar/" aria-current="page">الرئيسية</a><a href="/ar/about">من نحن</a><a href="/ar/packages">الباقات</a><a href="/ar/school-management">إدارة المدارس</a><a href="/ar/client-journeys">رحلة العميل</a><a href="/ar/insights">رؤى ومقالات</a><a href="/ar/contact">تواصل معنا</a><a class="btn pri" href="/ar/contact">احجز استشارة</a></nav>
+</div></header>
+<main>
+<section class="hero" style="padding:0">
+<div class="wrap">
+<p class="tag">مدارس أعظم بتخطيط متقن</p>
+<h1>من الخطة الأولى إلى مدرسة <em>تثق بها الأسر.</em></h1>
+<p class="lede">نخطط للمدارس ونؤسسها وندير تشغيلها في جميع أنحاء الإمارات، للمستثمرين والمطوّرين وملّاك المدارس والعلامات التعليمية الدولية، ونبقى إلى جانبهم لنساعدهم على النمو.</p>
+<div class="cta"><a class="btn pri" href="/ar/contact">احجز استشارة</a><a class="btn ghost" href="#journey">تعرّف على طريقة عملنا</a></div>
 </div>
-</div>
-<div class="ph" aria-hidden="true" style="flex: 1 1 440px; min-width: 0; height: 460px; border-radius: 6px"></div>
-</div>
+<svg class="journey-svg" id="heroRiver" viewBox="0 0 1440 260" preserveAspectRatio="xMidYMid meet" role="img" aria-label="The six stages of a school: Plan, Build, Operate, Sustain, Manage, Grow">
+<path class="thin draw" d="M-20 150 C 200 90, 380 210, 620 160 S 1000 60, 1460 120"/>
+<path class="thin draw" d="M-20 225 C 240 170, 420 250, 680 215 S 1060 140, 1460 190"/>
+<path id="rv" class="river draw" d="M-20 190 C 220 120, 400 240, 660 190 S 1040 90, 1460 150"/>
+<g id="nodes"></g>
+</svg>
 </section>
 
-<section id="serve" style="max-width: 1240px; margin: 0 auto; padding: 88px 24px 40px">
-<p style="margin: 0 0 8px; color: #7E5F35; font-weight: bold; font-size: 15px">من نخدم</p>
-<h2 style="margin: 0 0 40px; font-weight: 600; color: #0D1B2A; font-size: 34px; line-height: 1.5">شريك واحد، أيًّا كانت نقطة انطلاقك</h2>
-<div style="display: flex; flex-wrap: wrap; gap: 24px">
-<div style="flex: 1 1 300px; border: 1px solid #E7E9EC; border-radius: 6px; padding: 32px" class="vx"><span class="vxm vxm-l"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-coins an-bob"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="-8" cy="14" rx="16" ry="6" fill="#EEB969"/><path d="M-24 14 V20 A16 6 0 0 0 8 20 V14"/><ellipse cx="-8" cy="4" rx="16" ry="6" fill="#EEB969"/><ellipse cx="-8" cy="-6" rx="16" ry="6" fill="#EEB969"/><circle cx="16" cy="-12" r="13" fill="#DE8C6C"/><path d="M16 -18 V-6"/></g></g></svg></span><div style="height:14px"></div>
-<h3 style="margin: 0 0 12px; color: #0D1B2A; font-size: 21px">المستثمرون والمطوّرون</h3>
-<p style="margin: 0 0 20px; line-height: 1.9">حوّلوا الأرض ورأس المال إلى مدرسة مرخّصة ومكتملة الكادر والطلاب، بنموذج مالي تستطيعون الدفاع عنه أمام مجلس إدارتكم.</p>
-<a href="/ar/packages" style="font-weight: bold; text-decoration: none">للمستثمرين ←</a>
-</div>
-<div style="flex: 1 1 300px; border: 1px solid #E7E9EC; border-radius: 6px; padding: 32px" class="vx"><span class="vxm vxm-l"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-school an-bob"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-28 -2 L0 -20 L28 -2"/><rect x="-22" y="-2" width="44" height="28"/><path d="M-6 26 V12 H6 V26"/><path d="M-14 6 V16 M14 6 V16"/><path d="M0 -20 V-34"/><path d="M0 -34 L14 -30 L0 -26" fill="#DE8C6C"/></g></g></svg></span><div style="height:14px"></div>
-<h3 style="margin: 0 0 12px; color: #0D1B2A; font-size: 21px">ملّاك المدارس</h3>
-<p style="margin: 0 0 20px; line-height: 1.9">عزّزوا الحوكمة والقيادة ونتائج التقييم، أو أوكلوا التشغيل اليومي لفريق يرفع تقاريره إليكم.</p>
-<a href="/ar/school-management" style="font-weight: bold; text-decoration: none">لملّاك المدارس ←</a>
-</div>
-<div style="flex: 1 1 300px; border: 1px solid #E7E9EC; border-radius: 6px; padding: 32px" class="vx"><span class="vxm vxm-l"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-globe an-spinslow"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle r="26" fill="#F6F0E5"/><ellipse rx="11" ry="26"/><path d="M-26 0 H26 M-22 -13 H22 M-22 13 H22"/><path d="M8 -22 C 16 -16, 6 -6, 14 0 C 20 6, 12 14, 18 20" stroke="#DE8C6C"/></g></g></svg></span><div style="height:14px"></div>
-<h3 style="margin: 0 0 12px; color: #0D1B2A; font-size: 21px">العلامات التعليمية الدولية</h3>
-<p style="margin: 0 0 20px; line-height: 1.9">انقلوا مدرستكم إلى الإمارات مع شريك محلي يعرف الجهات التنظيمية والسوق والأسر.</p>
-<a href="/ar/service/35" style="font-weight: bold; text-decoration: none">للعلامات التعليمية ←</a>
-</div>
-</div>
-</section>
+<div class="regs"><div class="wrap"><p>كل خطة وسياسة وإطار يُكتب وفق متطلبات الجهات التنظيمية للتعليم في الإمارات.</p><ul><li>هيئة المعرفة</li><li>دائرة التعليم والمعرفة</li><li>هيئة الشارقة للتعليم الخاص</li><li>وزارة التربية والتعليم</li></ul></div></div>
 
-<section id="services" style="max-width: 1240px; margin: 0 auto; padding: 56px 24px 88px">
-<p style="margin: 0 0 8px; color: #7E5F35; font-weight: bold; font-size: 15px">خدماتنا</p>
-<h2 style="margin: 0 0 12px; font-weight: 600; color: #0D1B2A; font-size: 34px; line-height: 1.5">38 خدمة تغطي دورة حياة المدرسة كاملة</h2>
-<p style="margin: 0 0 40px; font-size: 17px; line-height: 1.9; max-width: 720px">اختاروا خدمة واحدة أو الرحلة كاملة. تنتهي كل مرحلة بقرار واضح للمالك.</p>
-<svg viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" style="width: 100%; height: 48px; display: block; margin-bottom: 8px; transform: scaleX(-1)"><path d="M0 40 C 200 0, 400 60, 600 30 S 1000 0, 1200 25" fill="none" stroke="#7E5F35" stroke-width="5" stroke-linecap="round"></path></svg>
-<div class="vx" style="display: flex; flex-wrap: wrap; gap: 20px">
-<div style="flex: 1 1 250px; background: #EDEAE4; border-radius: 6px; padding: 28px">
-<span class="vxm vxm-l" style="margin-bottom:14px"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-chart an-pulse"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-22 22 H24 M-22 22 V-24"/><rect x="-14" y="4" width="8" height="18"/><rect x="0" y="-6" width="8" height="28"/><rect x="14" y="-16" width="8" height="38" fill="#EEB969"/><path d="M-18 -2 L-4 -12 L8 -16 L22 -28"/></g></g></svg><b>01</b></span>
-<h3 style="margin: 0 0 10px; color: #0D1B2A; font-size: 22px">التخطيط</h3>
-<p style="margin: 0; line-height: 1.9">دراسة الجدوى، والنموذج المالي، واختيار الموقع والمنهج، والخطتان الاستراتيجية والأكاديمية.</p>
-</div>
-<div style="flex: 1 1 250px; background: #EDEAE4; border-radius: 6px; padding: 28px">
-<span class="vxm vxm-l" style="margin-bottom:14px"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-crane an-bob"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-16 28 V-26 M-26 -26 H26 M-16 -16 L-6 -26 M18 -26 V-6"/><rect x="12" y="-6" width="12" height="8"/><rect x="2" y="10" width="22" height="18" fill="#EEB969"/><path d="M-26 28 H28"/></g></g></svg><b>02</b></span>
-<h3 style="margin: 0 0 10px; color: #0D1B2A; font-size: 22px">التأسيس</h3>
-<p style="margin: 0; line-height: 1.9">أطر الحوكمة ومجلس الأمناء، والهيكل التنظيمي، والسياسات، والأنظمة، والتصاريح، والتوظيف.</p>
-</div>
-<div style="flex: 1 1 250px; background: #EDEAE4; border-radius: 6px; padding: 28px">
-<span class="vxm vxm-l" style="margin-bottom:14px"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-gear an-spin"><g fill="none"><circle r="20" stroke="#24524E" stroke-width="9" stroke-dasharray="7.85 7.85"/><circle r="15" stroke="#24524E" stroke-width="3"/><circle r="6" fill="#EEB969" stroke="#24524E" stroke-width="3"/></g></g></svg><b>03</b></span>
-<h3 style="margin: 0 0 10px; color: #0D1B2A; font-size: 22px">التشغيل</h3>
-<p style="margin: 0; line-height: 1.9">دعم ميداني خلال السنوات الثلاث الأولى، والبيانات والتقييم، وصولًا إلى الجاهزية لأول تقييم مدرسي.</p>
-</div>
-<div style="flex: 1 1 250px; background: #EDEAE4; border-radius: 6px; padding: 28px">
-<span class="vxm vxm-l" style="margin-bottom:14px"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-rosette an-sway"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-10 10 L-16 32 L-6 26 L0 34 M10 10 L16 32 L6 26 L0 34" fill="#DE8C6C"/><circle cx="0" cy="-4" r="20" fill="#F6F0E5"/><path d="M0 -16 L4 -8 L13 -7 L6 -1 L8 8 L0 4 L-8 8 L-6 -1 L-13 -7 L-4 -8 Z" fill="#EEB969"/></g></g></svg><b>04</b></span>
-<h3 style="margin: 0 0 10px; color: #0D1B2A; font-size: 22px">الاستدامة</h3>
-<p style="margin: 0; line-height: 1.9">شراكة طويلة الأمد، ومراجعات الجودة، والتوسّع، وعقود الإدارة الشاملة.</p>
-</div>
-</div>
-<p style="margin: 32px 0 0"><a href="/ar/packages" style="font-weight: bold; text-decoration: none; font-size: 17px">عرض الخدمات الـ 38 كاملة ←</a></p>
-</section>
-
-<section id="packages" style="background: #F6F4F0">
-<div style="max-width: 1240px; margin: 0 auto; padding: 88px 24px">
-<p style="margin: 0 0 8px; color: #7E5F35; font-weight: bold; font-size: 15px">الباقات</p>
-<h2 style="margin: 0 0 40px; font-weight: 600; color: #0D1B2A; font-size: 34px; line-height: 1.5">ست طرق للعمل معنا</h2>
-<div style="display: flex; flex-wrap: wrap; gap: 20px">
-
-<a href="/ar/packages" style="flex: 1 1 340px; background: #FFFFFF; border: 1px solid #E7E9EC; border-radius: 6px; padding: 28px; text-decoration: none; color: #3A3F47; display: block">
-<h3 style="margin: 0 0 8px; color: #0D1B2A; font-weight: 600; font-size: 24px">التخطيط</h3>
-<p style="margin: 0 0 14px; line-height: 1.9">دراسة الجدوى والنموذج المالي والخطتان الاستراتيجية والأكاديمية، جاهزة للمستثمرين والجهات التنظيمية.</p>
-<span style="color: #7E5F35; font-weight: bold">اعرف المزيد ←</span>
-</a>
-
-<a href="/ar/packages" style="flex: 1 1 340px; background: #FFFFFF; border: 1px solid #E7E9EC; border-radius: 6px; padding: 28px; text-decoration: none; color: #3A3F47; display: block">
-<h3 style="margin: 0 0 8px; color: #0D1B2A; font-weight: 600; font-size: 24px">التأسيس</h3>
-<p style="margin: 0 0 14px; line-height: 1.9">كل ما يلزم للافتتاح: الحوكمة والكوادر والسياسات والأنظمة والتصاريح.</p>
-<span style="color: #7E5F35; font-weight: bold">اعرف المزيد ←</span>
-</a>
-
-<a href="/ar/packages" style="flex: 1 1 340px; background: #FFFFFF; border: 1px solid #E7E9EC; border-radius: 6px; padding: 28px; text-decoration: none; color: #3A3F47; display: block">
-<h3 style="margin: 0 0 8px; color: #0D1B2A; font-weight: 600; font-size: 24px">التشغيل</h3>
-<p style="margin: 0 0 14px; line-height: 1.9">ثلاث سنوات من الدعم الميداني، من يوم الافتتاح حتى أول تقييم مدرسي.</p>
-<span style="color: #7E5F35; font-weight: bold">اعرف المزيد ←</span>
-</a>
-
-<a href="/ar/packages" style="flex: 1 1 340px; background: #FFFFFF; border: 1px solid #E7E9EC; border-radius: 6px; padding: 28px; text-decoration: none; color: #3A3F47; display: block">
-<h3 style="margin: 0 0 8px; color: #0D1B2A; font-weight: 600; font-size: 24px">الاستدامة</h3>
-<p style="margin: 0 0 14px; line-height: 1.9">مراجعات وتوجيه وتحسين مستمر للمدارس القائمة.</p>
-<span style="color: #7E5F35; font-weight: bold">اعرف المزيد ←</span>
-</a>
-
-<a href="/ar/school-management" style="flex: 1 1 340px; background: #FFFFFF; border: 1px solid #E7E9EC; border-radius: 6px; padding: 28px; text-decoration: none; color: #3A3F47; display: block">
-<h3 style="margin: 0 0 8px; color: #0D1B2A; font-weight: 600; font-size: 24px">الإدارة</h3>
-<p style="margin: 0 0 14px; line-height: 1.9">عقد إدارة شامل أو مرن، بأتعاب مرتبطة بالنتائج.</p>
-<span style="color: #7E5F35; font-weight: bold">اعرف المزيد ←</span>
-</a>
-
-<a href="/ar/packages" style="flex: 1 1 340px; background: #FFFFFF; border: 1px solid #E7E9EC; border-radius: 6px; padding: 28px; text-decoration: none; color: #3A3F47; display: block">
-<h3 style="margin: 0 0 8px; color: #0D1B2A; font-weight: 600; font-size: 24px">النمو</h3>
-<p style="margin: 0 0 14px; line-height: 1.9">فروع جديدة، وشراكات مع علامات تعليمية، واستشارات استثمارية.</p>
-<span style="color: #7E5F35; font-weight: bold">اعرف المزيد ←</span>
-</a>
-
-</div>
-</div>
-</section>
-
-<section id="management" style="background: #8F6D3B; color: #FFFFFF">
-<div style="max-width: 1240px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
-<div style="flex: 1 1 480px; min-width: 0">
-<p style="margin: 0 0 8px; color: #D6BE93; font-weight: bold; font-size: 15px">إدارة المدارس</p>
-<h2 style="margin: 0 0 20px; font-weight: 600; font-size: 36px; line-height: 1.5">مدرستكم تُدار وفق المعايير التي تضعونها</h2>
-<p style="margin: 0 0 28px; font-size: 18px; line-height: 1.9">عقد إدارة مصمَّم حولكم: اختاروا جميع الخدمات أو ما تحتاجونه منها فقط، مع أتعاب مرتبطة بالنتائج وتقارير واضحة للملّاك ومجلس الأمناء.</p>
-<a href="/ar/school-management" style="background: #FFFFFF; color: #7E5F35; text-decoration: none; padding: 15px 28px; border-radius: 4px; font-weight: bold; display: inline-block">كيف تعمل عقود الإدارة</a>
-</div>
-<ul style="flex: 1 1 380px; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px; font-size: 17px">
-<li style="background: #7A5C31; border-radius: 6px; padding: 18px 22px">نطاق مرن: جميع الخدمات أو مجموعة مختارة منها</li>
-<li style="background: #7A5C31; border-radius: 6px; padding: 18px 22px">أتعاب مرتبطة بنتائج متفق عليها</li>
-<li style="background: #7A5C31; border-radius: 6px; padding: 18px 22px">لوحات متابعة شهرية وتقارير فصلية لمجلس الأمناء</li>
-<li style="background: #7A5C31; border-radius: 6px; padding: 18px 22px">نتولّى القيادة والتوظيف والامتثال</li>
+<section id="serve"><div class="wrap split">
+<div class="rv"><p class="kicker">من نخدم</p><h2 class="h2">فريق واحد مسؤول، أيًّا كانت نقطة انطلاقك.</h2><p class="sub">تُبنى معظم المدارس عبر سلسلة من المستشارين يسلّمون ويغادرون. نحن نتولى الرحلة كاملة، أو الجزء الذي تحتاجه فقط.</p></div>
+<ul class="vx aud rv">
+<li><a href="/ar/packages"><span class="vxm vxm-l" style="--i:0"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-coins an-bob"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="-8" cy="14" rx="16" ry="6" fill="#EEB969"/><path d="M-24 14 V20 A16 6 0 0 0 8 20 V14"/><ellipse cx="-8" cy="4" rx="16" ry="6" fill="#EEB969"/><ellipse cx="-8" cy="-6" rx="16" ry="6" fill="#EEB969"/><circle cx="16" cy="-12" r="13" fill="#DE8C6C"/><path d="M16 -18 V-6"/></g></g></svg></span><div><h3>المستثمرون والمطوّرون</h3><p>حوّلوا الأرض ورأس المال إلى مدرسة مرخّصة ومكتملة الكادر والطلاب، بنموذج مالي تستطيعون الدفاع عنه أمام مجلس إدارتكم.</p></div><span class="go" aria-hidden="true">→</span></a></li>
+<li><a href="/ar/school-management"><span class="vxm vxm-l" style="--i:0"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-school an-bob"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-28 -2 L0 -20 L28 -2"/><rect x="-22" y="-2" width="44" height="28"/><path d="M-6 26 V12 H6 V26"/><path d="M-14 6 V16 M14 6 V16"/><path d="M0 -20 V-34"/><path d="M0 -34 L14 -30 L0 -26" fill="#DE8C6C"/></g></g></svg></span><div><h3>ملّاك المدارس</h3><p>عزّزوا الحوكمة والقيادة ونتائج التقييم، أو أوكلوا التشغيل اليومي لفريق يرفع تقاريره إليكم.</p></div><span class="go" aria-hidden="true">→</span></a></li>
+<li><a href="/ar/service/35"><span class="vxm vxm-l" style="--i:0"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-globe an-spinslow"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle r="26" fill="#F6F0E5"/><ellipse rx="11" ry="26"/><path d="M-26 0 H26 M-22 -13 H22 M-22 13 H22"/><path d="M8 -22 C 16 -16, 6 -6, 14 0 C 20 6, 12 14, 18 20" stroke="#DE8C6C"/></g></g></svg></span><div><h3>العلامات التعليمية الدولية</h3><p>انقلوا مدرستكم إلى الإمارات مع شريك محلي يعرف الجهات التنظيمية والسوق والأسر.</p></div><span class="go" aria-hidden="true">→</span></a></li>
 </ul>
-</div>
-</section>
+</div></section>
 
-<section id="about" style="max-width: 1240px; margin: 0 auto; padding: 88px 24px">
-<p style="margin: 0 0 8px; color: #7E5F35; font-weight: bold; font-size: 15px">لماذا فالمور</p>
-<h2 style="margin: 0 0 40px; font-weight: 600; color: #0D1B2A; font-size: 34px; line-height: 1.5">قائمة على الحوكمة، ومُدارة بالنتائج</h2>
-<div style="display: flex; flex-wrap: wrap; gap: 32px">
-<div class="vx" style="flex: 1 1 250px"><span class="vxm vxm-l" style="margin-bottom:14px"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-stamp an-stamp"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-8 -28 H8 V-10 C 8 -4, 24 -4, 24 6 H-24 C -24 -4, -8 -4, -8 -10 Z" fill="#EEB969"/><rect x="-28" y="6" width="56" height="10" rx="2"/><path d="M-22 26 H22" stroke="#DE8C6C" stroke-width="5"/></g></g></svg></span><h3 style="margin: 0 0 10px; color: #0D1B2A; font-size: 19px">جاهزية تنظيمية من اليوم الأول</h3><p style="margin: 0; line-height: 1.9">خطط وسياسات وأطر مكتوبة وفق متطلبات الجهات التنظيمية في الإمارات، بالعربية والإنجليزية.</p></div>
-<div class="vx" style="flex: 1 1 250px"><span class="vxm vxm-l" style="margin-bottom:14px"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-shield an-pulse"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -30 L24 -20 V0 C 24 16, 12 24, 0 30 C -12 24, -24 16, -24 0 V-20 Z" fill="#EEB969"/><path d="M-10 0 L-2 8 L12 -8" stroke-width="4"/></g></g></svg></span><h3 style="margin: 0 0 10px; color: #0D1B2A; font-size: 19px">الحوكمة في صميم عملنا</h3><p style="margin: 0; line-height: 1.9">أطر حوكمة المدرسة ومجلس الأمناء يصمّمها مختصون في الحوكمة حاصلون على شهادات الأيزو.</p></div>
-<div class="vx" style="flex: 1 1 250px"><span class="vxm vxm-l" style="margin-bottom:14px"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-rings an-pulse"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="-10" cy="0" r="17" fill="#EEB969" fill-opacity=".7"/><circle cx="10" cy="0" r="17" fill="#DE8C6C" fill-opacity=".6"/></g></g></svg></span><h3 style="margin: 0 0 10px; color: #0D1B2A; font-size: 19px">شريك واحد من البداية إلى النهاية</h3><p style="margin: 0; line-height: 1.9">لا تنقّل بين المستشارين: الفريق الذي يخطط لمدرستكم هو من يساعد في تشغيلها.</p></div>
-<div class="vx" style="flex: 1 1 250px"><span class="vxm vxm-l" style="margin-bottom:14px"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-target an-pulse"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle r="26"/><circle r="17" fill="#EEB969"/><circle r="8" fill="#F6F0E5"/><path d="M0 0 L24 -24 M16 -26 L24 -24 L22 -16"/></g></g></svg></span><h3 style="margin: 0 0 10px; color: #0D1B2A; font-size: 19px">مسؤولون عن النتائج</h3><p style="margin: 0; line-height: 1.9">مراحل واضحة، وتقارير صادقة، وأتعاب مرتبطة بالنتائج في عقود الإدارة.</p></div>
-</div>
-</section>
-
-<section style="background: #0D1B2A; color: #FFFFFF">
-<div style="max-width: 1240px; margin: 0 auto; padding: 64px 24px; display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between">
-<div style="flex: 1 1 260px"><p style="margin: 0; font-family: var(--serif); font-size: 64px; color: #FFFFFF" class="vx vxn" data-n="38">38</p><p style="margin: 4px 0 0; color: #B6BEC6; font-size: 17px">خدمة تغطي دورة حياة المدرسة</p></div>
-<div style="flex: 1 1 260px"><p style="margin: 0; font-family: var(--serif); font-size: 64px; color: #FFFFFF" class="vx vxn" data-n="3">3</p><p style="margin: 4px 0 0; color: #B6BEC6; font-size: 17px">سنوات من الدعم الميداني حتى أول تقييم</p></div>
-<div style="flex: 1 1 260px"><p style="margin: 0; font-family: var(--serif); font-size: 64px; color: #FFFFFF" class="vx vxn" data-n="1">1</p><p style="margin: 4px 0 0; color: #B6BEC6; font-size: 17px">شريك من الخطة الأولى حتى النجاح المستدام</p></div>
-</div>
-</section>
-
-<section id="insights" style="max-width: 1240px; margin: 0 auto; padding: 88px 24px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 40px">
-<div><p style="margin: 0 0 8px; color: #7E5F35; font-weight: bold; font-size: 15px">رؤى ومقالات</p>
-<h2 style="margin: 0; font-weight: 600; color: #0D1B2A; font-size: 34px; line-height: 1.5">أفكار حول مدارس الإمارات</h2></div>
-<a href="/ar/insights" style="font-weight: bold; text-decoration: none">جميع المقالات ←</a>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 24px">
-
-<a href="/ar/insights/new-school-permit-dubai" style="flex: 1 1 300px; text-decoration: none; color: #3A3F47; display: block">
-<div class="ph" aria-hidden="true" style="height: 200px; border-radius: 6px; margin-bottom: 18px"></div>
-<p style="margin: 0 0 8px; color: #7E5F35; font-size: 14px; font-weight: bold">التنظيم</p>
-<h3 style="margin: 0; color: #0D1B2A; font-size: 19px; line-height: 1.7">ما تحتاجه المدرسة الجديدة في دبي قبل الحصول على التصريح</h3>
-</a>
-
-<a href="/ar/insights/effective-school-boards" style="flex: 1 1 300px; text-decoration: none; color: #3A3F47; display: block">
-<div class="ph" aria-hidden="true" style="height: 200px; border-radius: 6px; margin-bottom: 18px"></div>
-<p style="margin: 0 0 8px; color: #7E5F35; font-size: 14px; font-weight: bold">الحوكمة</p>
-<h3 style="margin: 0; color: #0D1B2A; font-size: 19px; line-height: 1.7">خمس عادات لمجالس الأمناء الفعّالة</h3>
-</a>
-
-<a href="/ar/insights/first-inspection" style="flex: 1 1 300px; text-decoration: none; color: #3A3F47; display: block">
-<div class="ph" aria-hidden="true" style="height: 200px; border-radius: 6px; margin-bottom: 18px"></div>
-<p style="margin: 0 0 8px; color: #7E5F35; font-size: 14px; font-weight: bold">التقييم</p>
-<h3 style="margin: 0; color: #0D1B2A; font-size: 19px; line-height: 1.7">الاستعداد لأول تقييم مدرسي في دبي</h3>
-</a>
-
-</div>
-</section>
-
-<section id="careers" style="background: #EDEAE4">
-<div style="max-width: 1240px; margin: 0 auto; padding: 64px 24px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between">
-<div style="flex: 1 1 520px; min-width: 0">
-<p style="margin: 0 0 8px; color: #7E5F35; font-weight: bold; font-size: 15px">الوظائف · فالمور للمواهب</p>
-<h2 style="margin: 0 0 12px; font-weight: 600; color: #0D1B2A; font-size: 30px; line-height: 1.5">قُد، وعلّم، وانمُ مع المدارس التي نؤسسها</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.9">نستقطب المديرين ورؤساء الأقسام والمعلمين وكوادر التشغيل لمدارس في جميع أنحاء الإمارات.</p>
-</div>
-<a href="/ar/careers#talent" style="border: 2px solid #0D1B2A; color: #0D1B2A; text-decoration: none; padding: 13px 26px; border-radius: 4px; font-weight: bold">الانضمام إلى منصة المواهب</a>
-</div>
-</section>
-
-<section id="contact" style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; text-align: center">
-<h2 style="margin: 0 0 16px; font-weight: 600; color: #0D1B2A; font-size: 40px; line-height: 1.5">تخططون لإنشاء مدرسة؟ لنتحدث.</h2>
-<p style="margin: 0 auto 32px; font-size: 18px; line-height: 1.9; max-width: 620px">أخبرونا أين وصلتم في مشروعكم، وسنعود إليكم خلال يومَي عمل بخطوة تالية واضحة.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: center">
-<a href="/ar/contact" style="background: #8F6D3B; color: #FFFFFF; text-decoration: none; padding: 15px 30px; border-radius: 4px; font-weight: bold; font-size: 17px">احجز استشارة</a>
-<a href="/ar/packages" style="border: 2px solid #0D1B2A; color: #0D1B2A; text-decoration: none; padding: 13px 28px; border-radius: 4px; font-weight: bold; font-size: 17px">استكشف الباقات</a>
-</div>
-</section>
+<section class="journey" id="journey"><div class="wrap">
+<div class="head rv"><div><p class="kicker">ما نقدّمه · 6 باقات، 38 خدمة</p><h2 class="h2">ست باقات، شريك واحد.</h2></div><p class="sub" style="margin:0">باقة لكل مرحلة من عمر المدرسة. اختر باقة لعرض الخدمات التي تتضمنها.</p></div>
+<div class="tabs rv" role="tablist" aria-label="الباقات"><button role="tab" id="tab-0" aria-controls="stage-0" aria-selected="true" tabindex="0"><span class="n">01</span><span class="t">التخطيط</span><span class="c">3 خدمات</span></button><button role="tab" id="tab-1" aria-controls="stage-1" aria-selected="false" tabindex="-1"><span class="n">02</span><span class="t">التأسيس</span><span class="c">13 خدمة</span></button><button role="tab" id="tab-2" aria-controls="stage-2" aria-selected="false" tabindex="-1"><span class="n">03</span><span class="t">التشغيل</span><span class="c">8 خدمات</span></button><button role="tab" id="tab-3" aria-controls="stage-3" aria-selected="false" tabindex="-1"><span class="n">04</span><span class="t">الاستدامة</span><span class="c">8 خدمات</span></button><button role="tab" id="tab-4" aria-controls="stage-4" aria-selected="false" tabindex="-1"><span class="n">05</span><span class="t">الإدارة</span><span class="c">خدمة واحدة</span></button><button role="tab" id="tab-5" aria-controls="stage-5" aria-selected="false" tabindex="-1"><span class="n">06</span><span class="t">النمو</span><span class="c">5 خدمات</span></button><span class="bar" id="tabBar" aria-hidden="true"></span></div>
+<div class="panel" id="stage-0" role="tabpanel" aria-labelledby="tab-0">
+<div class="panel-head"><p class="kicker">الباقة 1 من 6 · القرار</p><h3>التخطيط</h3><p>هل تستحق المدرسة الإنشاء، وما الذي ينبغي أن تكون عليه؟ دراسة الجدوى والاستراتيجية والخطة الأكاديمية، جاهزة للمستثمرين والجهات التنظيمية.</p><a class="arrow" href="/ar/packages#pkg-plan">عرض باقة التخطيط</a></div>
+<ul class="svc-list"><li><a href="/ar/service/1"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-coins an-bob"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="-8" cy="14" rx="16" ry="6" fill="#EEB969"/><path d="M-24 14 V20 A16 6 0 0 0 8 20 V14"/><ellipse cx="-8" cy="4" rx="16" ry="6" fill="#EEB969"/><ellipse cx="-8" cy="-6" rx="16" ry="6" fill="#EEB969"/><circle cx="16" cy="-12" r="13" fill="#DE8C6C"/><path d="M16 -18 V-6"/></g></g></svg></span>دراسة الجدوى والنموذج المالي</a></li><li><a href="/ar/service/2"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-target an-pulse"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle r="26"/><circle r="17" fill="#EEB969"/><circle r="8" fill="#F6F0E5"/><path d="M0 0 L24 -24 M16 -26 L24 -24 L22 -16"/></g></g></svg></span>الرؤية والرسالة والخطة الاستراتيجية</a></li><li><a href="/ar/service/3"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-book an-tilt"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -16 C -10 -24, -22 -24, -30 -20 V22 C -22 18, -10 18, 0 26 C 10 18, 22 18, 30 22 V-20 C 22 -24, 10 -24, 0 -16 Z" fill="#F6F0E5"/><path d="M0 -16 V26"/><path d="M-22 -10 H-8 M-22 -2 H-8 M8 -10 H22 M8 -2 H22" stroke="#DE8C6C"/></g></g></svg></span>الخطة الأكاديمية</a></li></ul></div><div class="panel" id="stage-1" role="tabpanel" aria-labelledby="tab-1" hidden>
+<div class="panel-head"><p class="kicker">الباقة 2 من 6 · الافتتاح</p><h3>التأسيس</h3><p>كل ما يلزم للافتتاح: الحوكمة والكوادر والسياسات والأنظمة ومتطلبات المبنى وجميع التصاريح، في برنامج واحد.</p><a class="arrow" href="/ar/packages#pkg-build">عرض باقة التأسيس</a></div>
+<ul class="svc-list"><li><a href="/ar/service/4"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-shield an-pulse"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -30 L24 -20 V0 C 24 16, 12 24, 0 30 C -12 24, -24 16, -24 0 V-20 Z" fill="#EEB969"/><path d="M-10 0 L-2 8 L12 -8" stroke-width="4"/></g></g></svg></span>إطار حوكمة المدرسة</a></li><li><a href="/ar/service/5"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-people an-bob"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="-10" cy="-10" r="8"/><circle cx="12" cy="-12" r="9" fill="#DE8C6C"/><path d="M-24 22 C -24 6, 4 6, 4 22"/><path d="M-2 24 C -2 4, 28 4, 28 24"/></g></g></svg></span>إطار حوكمة مجلس الأمناء</a></li><li><a href="/ar/service/6"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-org an-pulse"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="-10" y="-30" width="20" height="14" rx="3" fill="#EEB969"/><path d="M0 -16 V-4 M-22 -4 H22 M-22 -4 V8 M0 -4 V8 M22 -4 V8"/><rect x="-32" y="8" width="20" height="14" rx="3"/><rect x="-10" y="8" width="20" height="14" rx="3" fill="#DE8C6C"/><rect x="12" y="8" width="20" height="14" rx="3"/></g></g></svg></span>الهيكل التنظيمي</a></li><li><a href="/ar/service/7"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-userplus an-bob"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="-6" cy="-12" r="11" fill="#EEB969"/><path d="M-28 26 C -28 6, 16 6, 16 26"/><circle cx="20" cy="-10" r="10" fill="#DE8C6C"/><path d="M20 -16 V-4 M14 -10 H26"/></g></g></svg></span>استقطاب المدير والقيادات العليا</a></li><li><a href="/ar/service/8"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-teacher an-bob"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="-30" y="-28" width="40" height="28" rx="2" fill="#F6F0E5"/><path d="M-24 -18 H-4 M-24 -10 H-12" stroke="#DE8C6C"/><circle cx="20" cy="-6" r="9" fill="#EEB969"/><path d="M6 28 C 6 12, 34 12, 34 28 M10 0 L4 -6"/></g></g></svg></span>استقطاب المعلمين</a></li><li><a href="/ar/service/9"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-wrench an-tilt"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 -28 A12 12 0 0 0 4 -12 L-24 16 A6 6 0 0 0 -16 24 L12 -4 A12 12 0 0 0 28 -14 L20 -12 L14 -20 Z" fill="#EEB969"/><circle cx="-19" cy="19" r="2" fill="#24524E"/></g></g></svg></span>استقطاب كوادر التشغيل</a></li><li><a href="/ar/service/10"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-doc an-tilt"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-18 -26 H8 L18 -16 V26 H-18 Z"/><path d="M8 -26 V-16 H18"/><path d="M-10 -10 H8 M-10 -2 H8 M-10 6 H0"/><circle cx="12" cy="16" r="12" fill="#DE8C6C"/><path d="M6 16 L10 20 L18 11" stroke="#FFFFFF"/></g></g></svg></span>دليل السياسات</a></li><li><a href="/ar/service/11"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-clipboard an-tilt"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="-18" y="-22" width="36" height="48" rx="4"/><rect x="-8" y="-28" width="16" height="10" rx="2" fill="#EEB969"/><path d="M-10 -6 L-6 -2 L0 -10 M4 -6 H12 M-10 10 L-6 14 L0 6 M4 10 H12"/></g></g></svg></span>الإجراءات التشغيلية</a></li><li><a href="/ar/service/12"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-lock an-tilt"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="-20" y="-4" width="40" height="30" rx="5" fill="#EEB969"/><path d="M-12 -4 V-14 A12 12 0 0 1 12 -14 V-4"/><circle cx="0" cy="10" r="4" fill="#24524E"/></g></g></svg></span>الأدلة والعقود والنماذج</a></li><li><a href="/ar/service/13"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-laptop an-pulse"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="-24" y="-22" width="48" height="32" rx="3" fill="#F6F0E5"/><path d="M-32 18 H32 L28 24 H-28 Z" fill="#EEB969"/><path d="M-14 -4 L-6 -12 L2 -6 L14 -16" stroke="#DE8C6C"/></g></g></svg></span>اختيار الأنظمة الإلكترونية</a></li><li><a href="/ar/service/14"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-database an-bob"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="0" cy="-20" rx="22" ry="8" fill="#EEB969"/><path d="M-22 -20 V20 A22 8 0 0 0 22 20 V-20"/><path d="M-22 -6 A22 8 0 0 0 22 -6 M-22 8 A22 8 0 0 0 22 8" stroke="#DE8C6C"/></g></g></svg></span>إعداد الأنظمة والبيانات</a></li><li><a href="/ar/service/15"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-stamp an-stamp"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-8 -28 H8 V-10 C 8 -4, 24 -4, 24 6 H-24 C -24 -4, -8 -4, -8 -10 Z" fill="#EEB969"/><rect x="-28" y="6" width="56" height="10" rx="2"/><path d="M-22 26 H22" stroke="#DE8C6C" stroke-width="5"/></g></g></svg></span>التنسيق الحكومي والتصاريح</a></li><li><a href="/ar/service/16"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-flag an-sway"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-18 30 V-30"/><path d="M-18 -28 C -6 -34, 6 -22, 22 -28 V2 C 6 8, -6 -4, -18 2 Z" fill="#EEB969"/><path d="M-6 -14 L0 -8 L10 -20" stroke="#DE8C6C"/></g></g></svg></span>مراجعة الجاهزية للافتتاح</a></li></ul></div><div class="panel" id="stage-2" role="tabpanel" aria-labelledby="tab-2" hidden>
+<div class="panel-head"><p class="kicker">الباقة 3 من 6 · الترسيخ</p><h3>التشغيل</h3><p>دعم ميداني خلال السنوات الثلاث الأولى: البيانات والتقييم والقبول والجاهزية لأول تقييم مدرسي.</p><a class="arrow" href="/ar/packages#pkg-operate">عرض باقة التشغيل</a></div>
+<ul class="svc-list"><li><a href="/ar/service/17"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-rings an-pulse"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="-10" cy="0" r="17" fill="#EEB969" fill-opacity=".7"/><circle cx="10" cy="0" r="17" fill="#DE8C6C" fill-opacity=".6"/></g></g></svg></span>شريك التشغيل</a></li><li><a href="/ar/service/18"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-linechart an-pulse"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-28 -26 V26 H28"/><path d="M-20 14 L-8 2 L2 8 L20 -16" stroke="#DE8C6C" stroke-width="4"/><circle cx="20" cy="-16" r="4" fill="#EEB969"/><circle cx="-8" cy="2" r="3.5" fill="#EEB969"/></g></g></svg></span>التقييم وتحليل البيانات</a></li><li><a href="/ar/service/19"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-magnifier an-scan"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="-6" cy="-6" r="16" fill="#F6F0E5"/><path d="M6 6 L22 22" stroke-width="6"/><path d="M-14 -6 L-8 -12 L-2 -4 L4 -10"/></g></g></svg></span>التقييم الذاتي وخطط التحسين</a></li><li><a href="/ar/service/20"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-people an-bob"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="-10" cy="-10" r="8"/><circle cx="12" cy="-12" r="9" fill="#DE8C6C"/><path d="M-24 22 C -24 6, 4 6, 4 22"/><path d="M-2 24 C -2 4, 28 4, 28 24"/></g></g></svg></span>دعم الحوكمة</a></li><li><a href="/ar/service/21"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-eye an-pulse"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-30 0 C -16 -22, 16 -22, 30 0 C 16 22, -16 22, -30 0 Z" fill="#F6F0E5"/><circle r="10" fill="#EEB969"/><circle r="4" fill="#24524E"/></g></g></svg></span>التقييم التجريبي والجاهزية</a></li><li><a href="/ar/service/22"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-rosette an-sway"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-10 10 L-16 32 L-6 26 L0 34 M10 10 L16 32 L6 26 L0 34" fill="#DE8C6C"/><circle cx="0" cy="-4" r="20" fill="#F6F0E5"/><path d="M0 -16 L4 -8 L13 -7 L6 -1 L8 8 L0 4 L-8 8 L-6 -1 L-13 -7 L-4 -8 Z" fill="#EEB969"/></g></g></svg></span>تطوير الموظفين وتقييم الأداء</a></li><li><a href="/ar/service/23"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-megaphone an-tilt"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-24 -8 H-10 L18 -24 V24 L-10 8 H-24 Z" fill="#EEB969"/><path d="M-18 8 L-14 26 H-6 L-8 8"/><path d="M24 -10 C 30 -4, 30 4, 24 10" stroke="#DE8C6C"/></g></g></svg></span>نمو الالتحاق والاحتفاظ بالطلاب</a></li><li><a href="/ar/service/24"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-gauge an-sway"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-24 12 A24 24 0 0 1 24 12"/><path d="M-24 12 H24"/><path d="M0 12 L14 -6" stroke="#DE8C6C" stroke-width="4"/><circle cx="0" cy="12" r="4" fill="#24524E"/><path d="M-16 -4 L-12 0 M0 -10 V-5 M16 -4 L12 0"/></g></g></svg></span>المتابعة المالية</a></li></ul></div><div class="panel" id="stage-3" role="tabpanel" aria-labelledby="tab-3" hidden>
+<div class="panel-head"><p class="kicker">الباقة 4 من 6 · التحسين</p><h3>الاستدامة</h3><p>مراجعات جودة مستمرة وتوجيه للقيادات وتخطيط للتحسين للمدارس القائمة.</p><a class="arrow" href="/ar/packages#pkg-sustain">عرض باقة الاستدامة</a></div>
+<ul class="svc-list"><li><a href="/ar/service/25"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-rings an-pulse"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="-10" cy="0" r="17" fill="#EEB969" fill-opacity=".7"/><circle cx="10" cy="0" r="17" fill="#DE8C6C" fill-opacity=".6"/></g></g></svg></span>شراكة تشغيل مستمرة</a></li><li><a href="/ar/service/26"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-chart an-pulse"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-22 22 H24 M-22 22 V-24"/><rect x="-14" y="4" width="8" height="18"/><rect x="0" y="-6" width="8" height="28"/><rect x="14" y="-16" width="8" height="38" fill="#EEB969"/><path d="M-18 -2 L-4 -12 L8 -16 L22 -28"/></g></g></svg></span>برنامج رفع التقييم</a></li><li><a href="/ar/service/27"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-linechart an-pulse"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-28 -26 V26 H28"/><path d="M-20 14 L-8 2 L2 8 L20 -16" stroke="#DE8C6C" stroke-width="4"/><circle cx="20" cy="-16" r="4" fill="#EEB969"/><circle cx="-8" cy="2" r="3.5" fill="#EEB969"/></g></g></svg></span>خدمة التقييم والبيانات السنوية</a></li><li><a href="/ar/service/28"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-scale an-sway"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -26 V24 M-16 26 H16 M-26 -16 H26"/><circle cx="0" cy="-26" r="3" fill="#24524E"/><path d="M-26 -16 L-34 4 H-18 Z" fill="#EEB969"/><path d="M26 -16 L18 4 H34 Z" fill="#DE8C6C"/></g></g></svg></span>مراجعة فاعلية مجلس الأمناء</a></li><li><a href="/ar/service/29"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-userplus an-bob"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="-6" cy="-12" r="11" fill="#EEB969"/><path d="M-28 26 C -28 6, 16 6, 16 26"/><circle cx="20" cy="-10" r="10" fill="#DE8C6C"/><path d="M20 -16 V-4 M14 -10 H26"/></g></g></svg></span>تعاقب القيادات والتوظيف</a></li><li><a href="/ar/service/30"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-shield an-pulse"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -30 L24 -20 V0 C 24 16, 12 24, 0 30 C -12 24, -24 16, -24 0 V-20 Z" fill="#EEB969"/><path d="M-10 0 L-2 8 L12 -8" stroke-width="4"/></g></g></svg></span>إدارة الجودة والاعتماد</a></li><li><a href="/ar/service/31"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-stamp an-stamp"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-8 -28 H8 V-10 C 8 -4, 24 -4, 24 6 H-24 C -24 -4, -8 -4, -8 -10 Z" fill="#EEB969"/><rect x="-28" y="6" width="56" height="10" rx="2"/><path d="M-22 26 H22" stroke="#DE8C6C" stroke-width="5"/></g></g></svg></span>تحديث السياسات والتصاريح والامتثال</a></li><li><a href="/ar/service/32"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-building an-bob"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="-22" y="-28" width="28" height="56" fill="#F6F0E5"/><rect x="6" y="-6" width="20" height="34" fill="#EEB969"/><path d="M-14 -18 H-8 M-2 -18 H0 M-14 -8 H-8 M-14 2 H-8 M-14 12 H-8 M12 4 H20 M12 14 H20" stroke="#DE8C6C"/></g></g></svg></span>استشارات التوسّع</a></li></ul></div><div class="panel" id="stage-4" role="tabpanel" aria-labelledby="tab-4" hidden>
+<div class="panel-head"><p class="kicker">الباقة 5 من 6 · التشغيل</p><h3>الإدارة</h3><p>عقد إدارة شامل أو مرن، بأتعاب مرتبطة بنتائج متفق عليها، وتقارير للمالك ومجلس الأمناء.</p><a class="arrow" href="/ar/school-management">كيف تعمل عقود الإدارة</a></div>
+<ul class="svc-list"><li><a href="/ar/service/33"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-school an-bob"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-28 -2 L0 -20 L28 -2"/><rect x="-22" y="-2" width="44" height="28"/><path d="M-6 26 V12 H6 V26"/><path d="M-14 6 V16 M14 6 V16"/><path d="M0 -20 V-34"/><path d="M0 -34 L14 -30 L0 -26" fill="#DE8C6C"/></g></g></svg></span>عقد إدارة المدرسة</a></li></ul></div><div class="panel" id="stage-5" role="tabpanel" aria-labelledby="tab-5" hidden>
+<div class="panel-head"><p class="kicker">الباقة 6 من 6 · التوسّع</p><h3>النمو</h3><p>فروع جديدة، وشراكات مع علامات دولية، واستشارات استثمارية، وتخطيط للتخارج.</p><a class="arrow" href="/ar/packages#pkg-grow">عرض باقة النمو</a></div>
+<ul class="svc-list"><li><a href="/ar/service/34"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-tree an-sway"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M0 30 V0 M0 10 L-10 2 M0 4 L10 -4"/><circle cx="0" cy="-12" r="16" fill="#EEB969"/><circle cx="-14" cy="-2" r="10" fill="#F6F0E5"/><circle cx="14" cy="-6" r="10" fill="#DE8C6C"/><path d="M-22 30 H22"/></g></g></svg></span>العلامة المدرسية والنموذج التعليمي</a></li><li><a href="/ar/service/35"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-globe an-spinslow"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle r="26" fill="#F6F0E5"/><ellipse rx="11" ry="26"/><path d="M-26 0 H26 M-22 -13 H22 M-22 13 H22"/><path d="M8 -22 C 16 -16, 6 -6, 14 0 C 20 6, 12 14, 18 20" stroke="#DE8C6C"/></g></g></svg></span>الشراكات مع العلامات الدولية</a></li><li><a href="/ar/service/36"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-coins an-bob"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="-8" cy="14" rx="16" ry="6" fill="#EEB969"/><path d="M-24 14 V20 A16 6 0 0 0 8 20 V14"/><ellipse cx="-8" cy="4" rx="16" ry="6" fill="#EEB969"/><ellipse cx="-8" cy="-6" rx="16" ry="6" fill="#EEB969"/><circle cx="16" cy="-12" r="13" fill="#DE8C6C"/><path d="M16 -18 V-6"/></g></g></svg></span>استشارات المستثمرين والتمويل</a></li><li><a href="/ar/service/37"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-pin an-bob"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M0 30 C -10 14, -22 4, -22 -8 A22 22 0 0 1 22 -8 C 22 4, 10 14, 0 30 Z" fill="#EEB969"/><circle cx="0" cy="-8" r="8" fill="#F6F0E5"/></g></g></svg></span>استشارات المواقع والعقارات والاستحواذ</a></li><li><a href="/ar/service/38"><span class="vxm vxm-s"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-people an-bob"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="-10" cy="-10" r="8"/><circle cx="12" cy="-12" r="9" fill="#DE8C6C"/><path d="M-24 22 C -24 6, 4 6, 4 22"/><path d="M-2 24 C -2 4, 28 4, 28 24"/></g></g></svg></span>منصة المواهب والتوظيف</a></li></ul></div>
+<p style="margin:48px 0 0"><a class="arrow" href="/ar/packages">عرض جميع الباقات والخدمات</a></p>
+</div></section>
 
 <section class="tz vx"><div class="tz-w"><p class="tz-k">رحلة العميل</p><h2 class="tz-h">رحلتان، على الخريطة.</h2><div class="tz-g"><a class="tz-c" href="/ar/client-journeys#investors"><div class="tz-art"><svg viewBox="0 0 420 220" aria-hidden="true"><path class="th1" d="M0 220 L0 160 C 90 120, 160 190, 260 150 S 380 120, 420 140 L420 220Z"/><path class="th2" d="M0 220 L0 190 C 100 160, 200 210, 300 185 S 400 170, 420 180 L420 220Z"/><circle class="tsun" cx="360" cy="40" r="20"/><path class="trv" pathLength="1" d="M10 150 C 80 60, 150 190, 220 110 S 340 40, 410 90"/><path class="trf" d="M10 150 C 80 60, 150 190, 220 110 S 340 40, 410 90"/><g class="tm" style="--i:0"><circle cx="38" cy="112" r="15"/><circle cx="38" cy="112" r="5" class="tc"/></g><g class="tm" style="--i:1"><circle cx="104" cy="118" r="15"/><circle cx="104" cy="118" r="5" class="tc"/></g><g class="tm" style="--i:2"><circle cx="170" cy="140" r="15"/><circle cx="170" cy="140" r="5" class="tc"/></g><g class="tm" style="--i:3"><circle cx="236" cy="104" r="15"/><circle cx="236" cy="104" r="5" class="tc"/></g><g class="tm" style="--i:4"><circle cx="305" cy="70" r="15"/><circle cx="305" cy="70" r="5" class="tc"/></g><g class="tm" style="--i:5"><circle cx="380" cy="78" r="15"/><circle cx="380" cy="78" r="5" class="tc"/></g><circle class="tdot" r="7"><animateMotion dur="7s" repeatCount="indefinite" path="M10 150 C 80 60, 150 190, 220 110 S 340 40, 410 90"/></circle></svg></div><div class="tz-t"><h3>المستثمرون والمطوّرون</h3><p>من الأرض ورأس المال إلى مدرسة تثق بها الأسر.</p><span class="tz-go">تابع النهر <i aria-hidden="true">←</i></span></div></a><a class="tz-c" href="/ar/client-journeys#owners"><div class="tz-art"><svg viewBox="-120 -110 240 220" aria-hidden="true"><circle class="tor" r="102"/><g class="tspin"><circle class="tring" r="78"/><circle class="tn" cx="0" cy="-78" r="15" transform="rotate(0)"/><circle class="tn" cx="0" cy="-78" r="15" transform="rotate(72)"/><circle class="tn" cx="0" cy="-78" r="15" transform="rotate(144)"/><circle class="tn" cx="0" cy="-78" r="15" transform="rotate(216)"/><circle class="tn" cx="0" cy="-78" r="15" transform="rotate(288)"/></g><circle class="thub" r="40"/><circle class="trip" r="40"/><path class="tgrow" d="M 60 50 C 80 70, 96 80, 104 96"/><circle class="tleaf" cx="106" cy="98" r="9"/><circle class="tdot" r="6"><animateMotion dur="6s" repeatCount="indefinite" path="M 0 -78 A 78 78 0 1 1 -0.1 -78"/></circle></svg></div><div class="tz-t"><h3>ملّاك المدارس</h3><p>دورة سنوية تُبقي مدرستك في تحسّن مستمر.</p><span class="tz-go">أدِر الدورة <i aria-hidden="true">←</i></span></div></a></div></div></section>
-<footer style="background: #0D1B2A; color: #B6BEC6; font-size: 15px">
-<div style="max-width: 1240px; margin: 0 auto; padding: 64px 24px 32px; display: flex; flex-wrap: wrap; gap: 40px">
-<div style="flex: 2 1 320px">
-<img src="/assets/valmore-logo-stacked-bilingual-reversed.png" alt="مجموعة فالمور للتعليم" style="height: 140px; width: auto; display: block; margin-bottom: 16px">
-<p style="margin: 0; color: #D6BE93; font-family: 'Noto Kufi Arabic', sans-serif">مدارس أعظم بتخطيط متقن</p>
+<section class="mgmt"><div class="wrap split">
+<div class="rv"><p class="kicker" style="color:#E4B9C6">إدارة المدارس</p><h2 class="h2">مدرستكم تُدار وفق المعايير التي تضعونها.</h2>
+<ul><li>إدارة شاملة أو انتقائية أو إشرافية: جميع الوحدات أو ما تحتاجونه منها فقط</li><li>أتعاب مرتبطة بنتائج متفق عليها مع المالك</li><li>لوحات متابعة شهرية وتقارير فصلية لمجلس الأمناء</li><li>نتولى القيادة والتوظيف والامتثال</li></ul>
+<a class="btn ghost" href="/ar/school-management">كيف تعمل عقود الإدارة</a></div>
+<div class="dash rv" aria-label="مثال توضيحي للوحة المالك الشهرية">
+<div class="dh"><b>لوحة المالك</b><span>تقرير شهري · مثال توضيحي</span></div>
+<div class="kpis"><div class="kpi"><small>التسجيل مقابل الخطة</small><strong>96%</strong><em>▲ 4 نقاط</em></div><div class="kpi"><small>استبقاء الكوادر</small><strong>91%</strong><em>▲ نقطتان</em></div><div class="kpi"><small>رضا أولياء الأمور</small><strong>4.6</strong><em>▲ 0.2</em></div></div>
+<div class="rows">
+<div><span>الميزانية حتى تاريخه</span><span class="track"><i style="width:72%"></i></span><span>72%</span></div>
+<div><span>تحصيل الرسوم</span><span class="track"><i style="width:94%"></i></span><span>94%</span></div>
+<div><span>إجراءات التقييم</span><span class="track"><i class="c" style="width:65%"></i></span><span>13/20</span></div>
+<div><span>مراجعات السياسات</span><span class="track"><i style="width:88%"></i></span><span>88%</span></div>
 </div>
-<div style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0 0 4px; color: #FFFFFF; font-weight: bold">الشركة</p>
-<a href="/ar/about" style="color: #B6BEC6; text-decoration: none">من نحن</a><a href="/ar/insights" style="color: #B6BEC6; text-decoration: none">رؤى ومقالات</a><a href="/ar/careers" style="color: #B6BEC6; text-decoration: none">الوظائف</a><a href="/ar/contact" style="color: #B6BEC6; text-decoration: none">تواصل معنا</a>
+<p class="note">أرقام توضيحية. يحدد كل عقد مؤشرات أدائه الخاصة.</p>
 </div>
-<div style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0 0 4px; color: #FFFFFF; font-weight: bold">ماذا نقدّم</p>
-<a href="/ar/packages" style="color: #B6BEC6; text-decoration: none">الباقات</a><a href="/ar/school-management" style="color: #B6BEC6; text-decoration: none">إدارة المدارس</a><a href="#serve" style="color: #B6BEC6; text-decoration: none">من نخدم</a>
-</div>
-<div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0 0 4px; color: #FFFFFF; font-weight: bold">تواصل معنا</p>
-<span>دبي، الإمارات العربية المتحدة</span><a href="/ar/contact" style="color: #B6BEC6; text-decoration: none; font-family: var(--sans)">أرسلوا لنا رسالة</a>
-</div>
-</div>
-<div style="max-width: 1240px; margin: 0 auto; padding: 20px 24px 32px; border-top: 1px solid #24364B; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-size: 14px">
-<span>© 2026 مجموعة فالمور للتعليم ذ.م.م</span>
-<span><a href="/ar/privacy" style="color: #B6BEC6">سياسة الخصوصية</a> · <a href="/ar/terms" style="color: #B6BEC6">شروط الاستخدام</a></span>
-</div>
-</footer>
+</div></section>
 
+<section><div class="wrap">
+<div class="rv" style="max-width:760px"><p class="kicker">لماذا فالمور</p><h2 class="h2">قائمة على الحوكمة، ومُدارة بالنتائج.</h2></div>
+<div class="princ vx">
+<div class="rv"><span class="vxm vxm-l"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-stamp an-stamp"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-8 -28 H8 V-10 C 8 -4, 24 -4, 24 6 H-24 C -24 -4, -8 -4, -8 -10 Z" fill="#EEB969"/><rect x="-28" y="6" width="56" height="10" rx="2"/><path d="M-22 26 H22" stroke="#DE8C6C" stroke-width="5"/></g></g></svg></span><h3>جاهزية تنظيمية من اليوم الأول</h3><p>خطط وسياسات وأطر مكتوبة وفق متطلبات الجهات التنظيمية في الإمارات، بالعربية والإنجليزية.</p></div>
+<div class="rv"><span class="vxm vxm-l"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-shield an-pulse"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -30 L24 -20 V0 C 24 16, 12 24, 0 30 C -12 24, -24 16, -24 0 V-20 Z" fill="#EEB969"/><path d="M-10 0 L-2 8 L12 -8" stroke-width="4"/></g></g></svg></span><h3>الحوكمة في صميم عملنا</h3><p>أطر حوكمة المدرسة ومجلس الأمناء يصمّمها مختصون في الحوكمة حاصلون على شهادات الأيزو.</p></div>
+<div class="rv"><span class="vxm vxm-l"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-rings an-pulse"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="-10" cy="0" r="17" fill="#EEB969" fill-opacity=".7"/><circle cx="10" cy="0" r="17" fill="#DE8C6C" fill-opacity=".6"/></g></g></svg></span><h3>فريق واحد من البداية إلى النهاية</h3><p>لا تنقّل بين المستشارين: الفريق الذي يخطط لمدرستكم هو من يساعد في تشغيلها.</p></div>
+<div class="rv"><span class="vxm vxm-l"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-target an-pulse"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle r="26"/><circle r="17" fill="#EEB969"/><circle r="8" fill="#F6F0E5"/><path d="M0 0 L24 -24 M16 -26 L24 -24 L22 -16"/></g></g></svg></span><h3>مسؤولون عن النتائج</h3><p>مراحل واضحة، وتقارير صادقة، وأتعاب مرتبطة بالنتائج في عقود الإدارة.</p></div>
 </div>
-<script>document.querySelectorAll('input[name=_next]').forEach(function(i){i.value=location.origin+(location.pathname.indexOf('/ar')===0?'/ar':'')+'/thank-you';});</script>
+<p class="quote rv">لا تكتمل المدرسة يوم افتتاحها. <span>بل يبدأ العمل الحقيقي حينها.</span></p>
+</div></section>
+
+<section class="process"><div class="wrap">
+<div class="rv" style="max-width:760px"><p class="kicker">كيف نعمل</p><h2 class="h2">من أول حديث حتى التسليم.</h2></div>
+<ol class="steps vx">
+<li class="rv"><span class="vxm vxm-l"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-chat an-bob"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-28 -22 H14 V4 H-12 L-22 14 V4 H-28 Z" fill="#F6F0E5"/><path d="M20 -8 H30 V16 H24 V24 L16 16 H-4 V10" fill="#EEB969"/></g></g></svg><b>1</b></span><h3>حوار</h3><p>نستمع إلى أين وصلتم، وما تملكونه، وما تحتاجون إلى تقريره تاليًا.</p></li>
+<li class="rv"><span class="vxm vxm-l"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-doc an-tilt"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-18 -26 H8 L18 -16 V26 H-18 Z"/><path d="M8 -26 V-16 H18"/><path d="M-10 -10 H8 M-10 -2 H8 M-10 6 H0"/><circle cx="12" cy="16" r="12" fill="#DE8C6C"/><path d="M6 16 L10 20 L18 11" stroke="#FFFFFF"/></g></g></svg><b>2</b></span><h3>عرض</h3><p>نطاق وفريق وجدول زمني وأتعاب واضحة، يُتفق عليها قبل بدء أي عمل.</p></li>
+<li class="rv"><span class="vxm vxm-l"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-crane an-bob"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-16 28 V-26 M-26 -26 H26 M-16 -16 L-6 -26 M18 -26 V-6"/><rect x="12" y="-6" width="12" height="8"/><rect x="2" y="10" width="22" height="18" fill="#EEB969"/><path d="M-26 28 H28"/></g></g></svg><b>3</b></span><h3>التنفيذ</h3><p>مراحل تعتمدونها، ومسؤول واحد لمشروعكم، وتقارير يمكنكم مشاركتها مع مجلس إدارتكم.</p></li>
+<li class="rv"><span class="vxm vxm-l"><svg class="mi" viewBox="-36 -36 72 72" aria-hidden="true" focusable="false"><g class="ia ia-handover an-bob"><g fill="none" stroke="#24524E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-30 8 H-14 L-2 0 H10 A4 4 0 0 1 10 8 H-2"/><path d="M-30 22 H-10 L18 8 A5 5 0 0 0 12 0" /><rect x="-6" y="-28" width="22" height="20" rx="3" fill="#EEB969"/><path d="M5 -28 V-8" stroke="#DE8C6C"/></g></g></svg><b>4</b></span><h3>التسليم أو الاستمرار</h3><p>نسلّم مدرسة عاملة بأنظمتها، أو نبقى لإدارتها أو دعمها.</p></li>
+</ol>
+</div></section>
+
+<section class="ins"><div class="wrap">
+<div class="head rv"><div><p class="kicker">رؤى ومقالات</p><h2 class="h2">أفكار حول مدارس الإمارات.</h2></div><a class="arrow" href="/ar/insights">جميع المقالات</a></div>
+<div class="arts rv"><a class="art" href="/ar/insights/new-school-permit-dubai"><div class="cov"><svg viewBox="0 0 400 220" aria-hidden="true"><rect width="400" height="220" style="fill:var(--navy)"/><rect x="40" y="150" width="40" height="40" rx="3" style="fill:var(--navy2)"/><rect x="92" y="128" width="40" height="62" rx="3" style="fill:var(--navy2)"/><rect x="144" y="106" width="40" height="84" rx="3" style="fill:var(--navy2)"/><rect x="196" y="84" width="40" height="106" rx="3" style="fill:var(--navy2)"/><rect x="248" y="62" width="40" height="128" rx="3" style="fill:var(--crim)"/><path d="M30 196H370" stroke="#6E8FB5" stroke-width="1"/><text x="310" y="60" fill="#DDE3EA" font-family="Source Serif 4,Georgia,serif" font-size="44">5</text><text x="310" y="82" fill="#9FB0C4" font-family="Inter,Arial,sans-serif" font-size="12">phases</text></svg></div><p class="kicker">التنظيم</p><h3>ما تحتاجه المدرسة الجديدة في دبي قبل الحصول على التصريح</h3><p>المراحل الخمس، والوثائق المطلوبة لكل منها، والمدة الفعلية لكل مرحلة.</p></a><a class="art" href="/ar/insights/effective-school-boards"><div class="cov"><svg viewBox="0 0 400 220" aria-hidden="true"><rect width="400" height="220" style="fill:var(--stone2)"/><circle cx="200" cy="110" r="52" style="fill:var(--navy)"/><circle cx="200.0" cy="32.0" r="11" style="fill:var(--crim)"/><circle cx="250.1" cy="50.2" r="11" style="fill:var(--stone)"/><circle cx="276.8" cy="96.5" r="11" style="fill:var(--stone)"/><circle cx="267.5" cy="149.0" r="11" style="fill:var(--stone)"/><circle cx="226.7" cy="183.3" r="11" style="fill:var(--stone)"/><circle cx="173.3" cy="183.3" r="11" style="fill:var(--stone)"/><circle cx="132.5" cy="149.0" r="11" style="fill:var(--stone)"/><circle cx="123.2" cy="96.5" r="11" style="fill:var(--stone)"/><circle cx="149.9" cy="50.2" r="11" style="fill:var(--stone)"/></svg></div><p class="kicker">الحوكمة</p><h3>خمس عادات لمجالس الأمناء الفعّالة</h3><p>ما الذي يميّز المجالس التي توجّه المدرسة عن تلك التي تكتفي بتلقي التقارير.</p></a><a class="art" href="/ar/insights/first-inspection"><div class="cov"><svg viewBox="0 0 400 220" aria-hidden="true"><rect width="400" height="220" style="fill:var(--stone)"/><rect x="60" y="40" width="28" height="28" rx="3" style="fill:var(--navy2)"/><rect x="96" y="40" width="28" height="28" rx="3" style="fill:var(--navy)"/><rect x="132" y="40" width="28" height="28" rx="3" style="fill:var(--navy)"/><rect x="168" y="40" width="28" height="28" rx="3" style="fill:var(--navy2)"/><rect x="204" y="40" width="28" height="28" rx="3" style="fill:var(--navy)"/><rect x="240" y="40" width="28" height="28" rx="3" style="fill:var(--navy)"/><rect x="276" y="40" width="28" height="28" rx="3" style="fill:var(--navy2)"/><rect x="312" y="40" width="28" height="28" rx="3" style="fill:var(--navy)"/><rect x="60" y="76" width="28" height="28" rx="3" style="fill:var(--navy)"/><rect x="96" y="76" width="28" height="28" rx="3" style="fill:var(--navy)"/><rect x="132" y="76" width="28" height="28" rx="3" style="fill:var(--navy2)"/><rect x="168" y="76" width="28" height="28" rx="3" style="fill:var(--navy)"/><rect x="204" y="76" width="28" height="28" rx="3" style="fill:var(--navy)"/><rect x="240" y="76" width="28" height="28" rx="3" style="fill:var(--crim)"/><rect x="276" y="76" width="28" height="28" rx="3" style="fill:var(--navy)"/><rect x="312" y="76" width="28" height="28" rx="3" style="fill:var(--navy)"/><rect x="60" y="112" width="28" height="28" rx="3" style="fill:var(--navy)"/><rect x="96" y="112" width="28" height="28" rx="3" style="fill:var(--navy2)"/><rect x="132" y="112" width="28" height="28" rx="3" style="fill:var(--navy)"/><rect x="168" y="112" width="28" height="28" rx="3" style="fill:var(--navy)"/><rect x="204" y="112" width="28" height="28" rx="3" style="fill:var(--navy2)"/><rect x="240" y="112" width="28" height="28" rx="3" style="fill:var(--navy)"/><rect x="276" y="112" width="28" height="28" rx="3" style="fill:var(--navy)"/><rect x="312" y="112" width="28" height="28" rx="3" style="fill:var(--navy2)"/><rect x="60" y="148" width="28" height="28" rx="3" style="fill:var(--navy2)"/><rect x="96" y="148" width="28" height="28" rx="3" style="fill:var(--navy)"/><rect x="132" y="148" width="28" height="28" rx="3" style="fill:var(--navy)"/><rect x="168" y="148" width="28" height="28" rx="3" style="fill:var(--navy2)"/><rect x="204" y="148" width="28" height="28" rx="3" style="fill:var(--navy)"/><rect x="240" y="148" width="28" height="28" rx="3" style="fill:var(--navy)"/><rect x="276" y="148" width="28" height="28" rx="3" style="fill:var(--navy2)"/><rect x="312" y="148" width="28" height="28" rx="3" style="fill:var(--navy)"/><path d="M246 90l6 6 12-14" stroke="#FFFFFF" stroke-width="3" fill="none"/></svg></div><p class="kicker">التقييم</p><h3>الاستعداد لأول تقييم مدرسي في دبي</h3><p>كيف يجري أول تقييم شامل، وما الذي يجب تجهيزه قبل وصول الإشعار.</p></a></div>
+</div></section>
+
+<section class="careers"><div class="wrap rv"><div><h2>قُد، وعلّم، وانمُ مع المدارس التي نؤسسها.</h2><p>نستقطب المديرين ورؤساء الأقسام والمعلمين وكوادر التشغيل لمدارس في جميع أنحاء الإمارات.</p></div><a class="btn" href="/ar/careers#talent">انضم إلى منصة المواهب</a></div></section>
+
+<section class="final"><div class="wrap rv"><h2>تخططون لإنشاء مدرسة؟<br>لنتحدث.</h2><p>أخبرونا أين وصلتم في مشروعكم، وسنعود إليكم خلال يومَي عمل بخطوة تالية واضحة.</p><a class="btn pri" href="/ar/contact">احجز استشارة</a></div>
+<svg viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 120 C 300 40, 520 150, 820 100 S 1200 30, 1460 70" fill="none" stroke="#FFFFFF" stroke-width="10"/></svg></section>
+</main>
+<footer><div class="wrap">
+<div><img src="/assets/valmore-logo-horizontal-reversed.png" alt="Valmore Education Group" width="192" height="48"><p class="ar" lang="ar">مجموعة فالمور للتعليم</p><p class="tl">مدارس أعظم بتخطيط متقن</p></div>
+<div><h4>الشركة</h4><ul><li><a href="/ar/about">من نحن</a></li><li><a href="/ar/insights">رؤى ومقالات</a></li><li><a href="/ar/careers">الوظائف</a></li><li><a href="/ar/contact">تواصل معنا</a></li></ul></div>
+<div><h4>ماذا نقدّم</h4><ul><li><a href="/ar/packages">الباقات</a></li><li><a href="/ar/school-management">إدارة المدارس</a></li><li><a href="#serve">من نخدم</a></li></ul></div>
+<div><h4>تواصل معنا</h4><ul><li><a href="/ar/contact">دبي، الإمارات العربية المتحدة</a></li><li><a href="/ar/contact">أرسلوا لنا رسالة</a></li><li><a href="/" hreflang="en" lang="en">English</a></li></ul></div>
+</div><div class="legal"><div class="wrap"><span>© 2026 مجموعة فالمور للتعليم ذ.م.م</span><span><a href="/ar/privacy">سياسة الخصوصية</a> · <a href="/ar/terms">شروط الاستخدام</a></span></div></div></footer>
+<script>
+(function(){
+  var hdr=document.getElementById('hdr');
+  addEventListener('scroll',function(){hdr.classList.toggle('scrolled',scrollY>10)},{passive:true});
+  var mb=document.getElementById('menuBtn'),nav=document.getElementById('mainNav');
+  mb.addEventListener('click',function(){var o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+  // hero river: stage nodes placed along the path
+  var p=document.getElementById('rv'),g=document.getElementById('nodes'),L=p.getTotalLength(),names=['التخطيط','التأسيس','التشغيل','الاستدامة','الإدارة','النمو'];
+  document.querySelectorAll('.draw').forEach(function(el){el.style.setProperty('--len',el.getTotalLength())});
+  var NS='http://www.w3.org/2000/svg';
+  names.forEach(function(n,i){
+    var pt=p.getPointAtLength(L*(0.1+i*0.16)),gg=document.createElementNS(NS,'g');gg.setAttribute('class','node');gg.style.animationDelay=(0.5+i*0.28)+'s';
+    var c=document.createElementNS(NS,'circle');c.setAttribute('cx',pt.x);c.setAttribute('cy',pt.y);c.setAttribute('r',9);
+    var up=i%2===0,t=document.createElementNS(NS,'text');t.setAttribute('x',pt.x);t.setAttribute('y',pt.y+(up?-30:44));t.setAttribute('text-anchor','middle');t.textContent=n;
+    var k=document.createElementNS(NS,'text');k.setAttribute('class','num');k.setAttribute('x',pt.x);k.setAttribute('y',pt.y+(up?-50:64));k.setAttribute('text-anchor','middle');k.textContent='0'+(i+1);
+    gg.appendChild(c);gg.appendChild(t);gg.appendChild(k);g.appendChild(gg);
+  });
+  // journey tabs
+  var tabs=[].slice.call(document.querySelectorAll('[role=tab]')),bar=document.getElementById('tabBar');
+  function sel(i,focus){tabs.forEach(function(t,j){var on=i===j;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;document.getElementById('stage-'+j).hidden=!on});
+    bar.style.left=tabs[i].offsetLeft+'px';bar.style.width=tabs[i].offsetWidth+'px';if(focus)tabs[i].focus()}
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){sel(i)});t.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'||e.key==='ArrowDown'){e.preventDefault();sel((i+1)%tabs.length,true)}
+    if(e.key==='ArrowLeft'||e.key==='ArrowUp'){e.preventDefault();sel((i+tabs.length-1)%tabs.length,true)}})});
+  sel(0);addEventListener('resize',function(){sel(tabs.findIndex(function(t){return t.getAttribute('aria-selected')==='true'}))});
+  // reveal
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{rootMargin:'0px 0px -8% 0px'});
+    document.querySelectorAll('.rv').forEach(function(el){io.observe(el)})}else{document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')})}
+})();
+</script>
+
 <script src="/assets/journeys.js" defer></script>
 <script src="/assets/motion.js" defer></script>
-<script src="/assets/site.js" defer></script>
 <script src="/assets/visuals.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,11 @@
+
+[dir=rtl] body{font-family:"IBM Plex Sans Arabic","Barlow",Arial,sans-serif}
+[dir=rtl] .kicker,[dir=rtl] .tag,[dir=rtl] .tz-k,[dir=rtl] .ln-v,[dir=rtl] .c,[dir=rtl] .n{letter-spacing:0!important}
+[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{letter-spacing:0!important;line-height:1.35!important}
+[dir=rtl] .t3 .hero h1{line-height:1.25!important;font-size:clamp(40px,6vw,84px)!important}
+[dir=rtl] .aud a:hover{padding-left:0;padding-right:12px}
+[dir=rtl] .go,[dir=rtl] .arrow::after{display:inline-block;transform:scaleX(-1)}
+[dir=rtl] .aud a:hover .go{transform:scaleX(-1) translateX(6px)}
+[dir=rtl] .svc-list a{text-align:right}
+[dir=rtl] .tabs button{text-align:right}
+[dir=rtl] .quote{text-align:right}
