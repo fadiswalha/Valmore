@@ -88,5 +88,36 @@ input,select,textarea{color:#3A3F47}
 <script>document.querySelectorAll('input[name=_next]').forEach(function(i){i.value=location.origin+(location.pathname.indexOf('/ar')===0?'/ar':'')+'/thank-you';});</script>
 <script src="/assets/site.js" defer></script>
 <script src="/assets/visuals.js" defer></script>
+<script>
+(function(){
+var KIND={'contact':'contact','careers':'careers','insights':'newsletter'};
+var p=location.pathname.replace(/\.html$/,'').split('/').pop();var kind=KIND[p];if(!kind)return;
+var lang=document.documentElement.lang==='ar'?'ar':'en';
+document.querySelectorAll('form[action*="formsubmit.co"]').forEach(function(f){
+ f.addEventListener('submit',function(e){
+  if(f.dataset.fallback==='1')return;
+  e.preventDefault();
+  var btn=f.querySelector('[type=submit]');if(btn){btn.disabled=true;btn.dataset.t=btn.textContent;btn.textContent=lang==='ar'?'جارٍ الإرسال…':'Sending…'}
+  var fields={},file=null,fd=new FormData(f);
+  fd.forEach(function(v,k){if(typeof v==='string')fields[k]=v;else if(v&&v.size)file=v});
+  var nxt=(fields._next||'/thank-you').replace(/^https?:\/\/[^\/]+/,'');
+  function fail(){f.dataset.fallback='1';if(btn){btn.disabled=false}f.submit()}
+  function send(fileObj){
+   fetch('/api/form-submit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({kind:kind,lang:lang,page:location.pathname,fields:fields,file:fileObj})})
+   .then(function(r){return r.json().then(function(j){return r.ok&&j.ok})})
+   .then(function(ok){
+     if(!ok)return fail();
+     try{var c=new FormData();Object.keys(fields).forEach(function(k){if(k!=='_next')c.append(k,fields[k])});
+       if(fileObj)c.append('cv_note','CV saved on the website results page');
+       fetch(f.action.replace('formsubmit.co/','formsubmit.co/ajax/'),{method:'POST',body:c,headers:{'Accept':'application/json'},keepalive:true}).catch(function(){})}catch(x){}
+     setTimeout(function(){location.href=nxt},250)})
+   .catch(fail)}
+  if(file){
+   if(file.size>3000000){alert(lang==='ar'?'حجم الملف أكبر من 3 ميغابايت.':'Please attach a PDF under 3 MB.');if(btn){btn.disabled=false;btn.textContent=btn.dataset.t}return}
+   var rd=new FileReader();rd.onload=function(){send({name:file.name,data:String(rd.result).split(',')[1]})};rd.onerror=fail;rd.readAsDataURL(file)
+  }else send(null)
+ })})
+})();
+</script>
 </body>
 </html>

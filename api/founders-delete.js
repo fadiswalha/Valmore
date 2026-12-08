@@ -10,7 +10,7 @@ module.exports = async (req, res) => {
   const given = crypto.createHash('sha256').update(String((body && body.passcode) || '')).digest('hex');
   if (!crypto.timingSafeEqual(Buffer.from(given), Buffer.from(HASH))) { await new Promise(r => setTimeout(r, 800)); return res.status(401).json({ ok: false, error: 'Wrong passcode' }); }
   const url = String((body && body.url) || '');
-  if (!/^https:\/\/[a-z0-9.-]+\.blob\.vercel-storage\.com\/founders\//i.test(url)) return res.status(400).json({ ok: false, error: 'Invalid item' });
+  if (!/^https:\/\/[a-z0-9.-]+\.blob\.vercel-storage\.com\/(founders|messages)\//i.test(url)) return res.status(400).json({ ok: false, error: 'Invalid item' });
   try { await del(url); return res.status(200).json({ ok: true }); }
   catch (e) { console.error('founders-delete failed', e && e.message); return res.status(500).json({ ok: false, error: 'Could not delete' }); }
 };

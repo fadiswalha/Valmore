@@ -52,7 +52,7 @@ th{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute
 <body>
 <header><div class="w"><img src="/assets/valmore-logo-horizontal.png" alt="Valmore Education Group"><span class="sub" style="color:#5A5F66;font-size:14px">Private · not linked from the site</span></div></header>
 <main class="w">
-<h1>Founder questionnaire results</h1>
+<h1>Founder questionnaire and website messages</h1>
 <p class="lede">Every submission of the founder questionnaire, newest first.</p>
 <form class="gate card" id="gate">
 <label for="pc">Passcode</label>
@@ -64,6 +64,10 @@ th{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute
 <div class="stats" id="stats"></div>
 <div class="bar"><button type="button" id="dl">Download all answers (CSV)</button><button type="button" class="ghost" id="rf">Refresh</button><button type="button" class="ghost" id="lo">Lock</button></div>
 <div id="list"></div>
+<h2 style="margin:48px 0 6px">Website messages</h2>
+<p class="lede" style="margin-bottom:16px">Contact enquiries, CV registrations and newsletter sign-ups sent from the website, newest first.</p>
+<div class="bar" id="mtabs"></div>
+<div id="mlist"></div>
 </section>
 </main>
 <script>
@@ -97,7 +101,7 @@ function load(code){
   fetch('/api/founders-results',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({passcode:code})})
   .then(function(r){return r.json().then(function(j){return {s:r.status,j:j}})})
   .then(function(r){
-    if(r.s===200&&r.j.ok){try{sessionStorage.setItem('vfr',code)}catch(e){}data=r.j.items||[];err.textContent='';gate.hidden=true;out.hidden=false;render()}
+    if(r.s===200&&r.j.ok){try{sessionStorage.setItem('vfr',code)}catch(e){}data=r.j.items||[];err.textContent='';gate.hidden=true;out.hidden=false;render();mload(code)}
     else{err.textContent=r.s===401?'That passcode is not right.':(r.j&&r.j.error)||'Could not load results.';try{sessionStorage.removeItem('vfr')}catch(e){}}
   }).catch(function(){err.textContent='Could not reach the results service.'});
 }
@@ -110,6 +114,26 @@ document.getElementById('list').addEventListener('click',function(e){var b=e.tar
   if(d.dataset.arm!=='1'){d.dataset.arm='1';d.textContent='Confirm delete';d.style.background='#B42318';d.style.color='#fff';return}
   d.textContent='Deleting…';var c='';try{c=sessionStorage.getItem('vfr')||''}catch(x){}
   fetch('/api/founders-delete',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({passcode:c,url:p._url})}).then(function(r){return r.json()}).then(function(j){if(j.ok)load(c);else{d.textContent='Could not delete'}}).catch(function(){d.textContent='Could not delete'})});
+var msgs=[],mk='all';var KL={contact:'Enquiry',careers:'CV',newsletter:'Newsletter'};
+var FL={name:'Name',organization:'Organisation',email:'Email',tel:'Phone',type:'Type of school',emirate:'Emirate',stage:'Stage',message:'Message',consent:'Consent',role:'Role'};
+function mrender(){
+  var c={all:msgs.length,contact:0,careers:0,newsletter:0};msgs.forEach(function(m){c[m.kind]=(c[m.kind]||0)+1});
+  document.getElementById('mtabs').innerHTML=['all','contact','careers','newsletter'].map(function(k){return '<button type="button" class="'+(mk===k?'':'ghost')+'" data-mk="'+k+'">'+(k==='all'?'All':KL[k])+' ('+c[k]+')</button>'}).join('');
+  var L=msgs.filter(function(m){return mk==='all'||m.kind===mk});
+  document.getElementById('mlist').innerHTML=L.length?L.map(function(m){var i=msgs.indexOf(m),f=m.fields||{};
+    var rows=Object.keys(f).map(function(k){return '<tr><th style="text-align:left;padding:6px 14px 6px 0;vertical-align:top;white-space:nowrap">'+esc(FL[k]||k)+'</th><td style="padding:6px 0;white-space:pre-wrap">'+esc(f[k])+'</td></tr>'}).join('');
+    return '<details class="person card"><summary style="grid-template-columns:minmax(0,1.4fr) minmax(0,1.4fr) 110px 190px"><div><h3>'+esc(f.name||f.email)+'</h3><div class="sub">'+esc(fmt(m.received_at))+(m.lang==='ar'?' · Arabic':'')+'</div></div><div class="sub hide-s">'+esc(f.email||'')+'</div><div><span class="pill contrib">'+esc(KL[m.kind]||m.kind)+'</span></div><div style="display:flex;gap:6px;flex-wrap:wrap">'+(m.has_file?'<button type="button" class="ghost" data-cv="'+i+'">Download CV</button>':'')+'<button type="button" class="ghost" data-mdel="'+i+'">Delete</button></div></summary><div style="padding:0 22px 20px"><table>'+rows+'</table></div></details>'}).join(''):'<p class="sub">No messages yet.</p>';
+}
+function mload(code){fetch('/api/messages-results',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({passcode:code})}).then(function(r){return r.json()}).then(function(j){if(j.ok){msgs=j.items||[];mrender()}}).catch(function(){})}
+document.getElementById('mtabs').addEventListener('click',function(e){var b=e.target.closest('[data-mk]');if(b){mk=b.getAttribute('data-mk');mrender()}});
+document.getElementById('mlist').addEventListener('click',function(e){var c='';try{c=sessionStorage.getItem('vfr')||''}catch(x){}
+  var v=e.target.closest('[data-cv]');if(v){e.preventDefault();var m=msgs[+v.getAttribute('data-cv')];v.textContent='Preparing…';
+    fetch('/api/messages-results',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({passcode:c,url:m._url})}).then(function(r){return r.json()}).then(function(j){v.textContent='Download CV';if(!j.ok||!j.file)return;
+      var bin=atob(j.file.data),u=new Uint8Array(bin.length);for(var k=0;k<bin.length;k++)u[k]=bin.charCodeAt(k);
+      var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([u],{type:'application/pdf'}));a.download=j.file.name||'cv.pdf';document.body.appendChild(a);a.click();a.remove()});return}
+  var d=e.target.closest('[data-mdel]');if(!d)return;e.preventDefault();var m2=msgs[+d.getAttribute('data-mdel')];
+  if(d.dataset.arm!=='1'){d.dataset.arm='1';d.textContent='Confirm delete';d.style.background='#B42318';d.style.color='#fff';return}
+  d.textContent='Deleting…';fetch('/api/founders-delete',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({passcode:c,url:m2._url})}).then(function(r){return r.json()}).then(function(j){if(j.ok)mload(c);else d.textContent='Could not delete'})});
 var saved='';try{saved=sessionStorage.getItem('vfr')||''}catch(e){}if(saved)load(saved);
 })();
 </script>
