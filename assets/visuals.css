@@ -1,4 +1,5 @@
 
+
 .vx-back{display:inline-flex;align-items:center;gap:6px;margin:0 0 14px;padding:8px 16px;min-height:40px;box-sizing:border-box;border-radius:20px;background:#FFFFFF;border:1px solid #E0D4BE;color:#2F6A66;font:800 16px "Barlow Condensed","IBM Plex Sans Arabic",sans-serif;text-transform:uppercase;text-decoration:none;transition:background .2s,border-color .2s}
 .vx-back:hover{background:#357470;border-color:#357470;color:#FFFFFF}
 
@@ -99,7 +100,8 @@ a:hover .vxm,a:focus-visible .vxm{box-shadow:0 0 0 6px rgba(238,185,105,.35)}
 @keyframes xdraw{to{stroke-dashoffset:0}}
 
 /* ---- homepage: audiences, journey list, principles, steps ---- */
-.t3 .aud li a{align-items:center}
+.t3 .aud li a,.t3 .aud a{align-items:center;grid-template-columns:84px minmax(0,1fr) 40px}
+@media(max-width:900px){.t3 .aud a,.t3 .aud li a{grid-template-columns:64px minmax(0,1fr);gap:16px}.t3 .aud .vxm{width:64px;height:64px}.t3 .aud h3{font-size:24px}}
 .t3 .aud .vxm{margin-inline-end:6px}
 .t3 .svc-list li a{display:flex;align-items:center;gap:12px}
 .t3 .svc-list .vxm{opacity:1;transform:none;width:44px!important;height:44px!important;min-width:44px;padding:0!important;margin:0!important}
@@ -147,7 +149,7 @@ a:hover .vxm,a:focus-visible .vxm{box-shadow:0 0 0 6px rgba(238,185,105,.35)}
 /* ---- service pages ---- */
 .vxhead{padding-inline-end:170px!important}
 .vxhead>.vxm{position:absolute;top:56px;inset-inline-end:24px}
-@media(max-width:760px){.vxhead{padding-inline-end:24px!important}.vxhead>.vxm{position:static;margin-bottom:16px;width:84px;height:84px}}
+@media(max-width:760px){.vxhead{padding-inline-end:24px!important;display:flex;flex-direction:column;align-items:flex-start}.vxhead>.vxm{position:static;order:2;margin:0 0 14px;width:72px;height:72px}.vxhead>.vx-back{order:1}.vxhead>*{order:3}}
 .vxf-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-bottom:56px}
 .vxf{display:flex;gap:14px;align-items:flex-start;background:#FFFFFF;border:1px solid #E0D4BE;border-radius:16px;padding:18px}
 .vxf p{margin:0}

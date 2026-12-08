@@ -89,6 +89,8 @@ html.th-k.t3 .quote span{color:#B5583A!important}
 html.th-k .st-when{color:#A9502F!important}
 html.th-k .req{color:inherit!important}
 html.th-k .num{color:#A9502F!important}
+.story{overflow-x:clip}
+.vtop a{display:inline-flex;align-items:center;min-height:36px;padding:0 6px}
 html.th-k [style*="background: #13263A"] p[style*="color"]:first-child{color:#FFFFFF!important}
 html.th-k.t3 .go{color:#357470!important}
 html.th-k .jx .jl span,html.th-k .jx .jl p{color:inherit}
