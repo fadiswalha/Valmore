@@ -1,3 +1,4 @@
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-back]');if(!a)return;var r=document.referrer;if(r&&r.indexOf(location.origin)===0&&history.length>1){e.preventDefault();history.back()}});
 (function(){var ls=[].slice.call(document.querySelectorAll('.ln')),as=[].slice.call(document.querySelectorAll('.ln-nav a'));if(!ls.length)return;
 function upd(){var y=innerHeight*0.35,cur=ls[0];ls.forEach(function(l){if(l.getBoundingClientRect().top<y)cur=l});as.forEach(function(a){var on=a.getAttribute('href')==='#'+cur.id;a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})}
 addEventListener('scroll',upd,{passive:true});upd();})();

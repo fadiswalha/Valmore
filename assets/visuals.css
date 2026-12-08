@@ -1,4 +1,7 @@
 
+.vx-back{display:inline-flex;align-items:center;gap:6px;margin:0 0 14px;padding:8px 16px;min-height:40px;box-sizing:border-box;border-radius:20px;background:#FFFFFF;border:1px solid #E0D4BE;color:#2F6A66;font:800 16px "Barlow Condensed","IBM Plex Sans Arabic",sans-serif;text-transform:uppercase;text-decoration:none;transition:background .2s,border-color .2s}
+.vx-back:hover{background:#357470;border-color:#357470;color:#FFFFFF}
+
 /* ---- offer ladder ---- */
 .ld{background:#EDE4D2;padding:56px 0 64px}
 .ld-w{max-width:1240px;margin:0 auto;padding:0 24px}
