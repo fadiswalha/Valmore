@@ -1,6 +1,6 @@
 // Saves a website form (contact, careers, newsletter) to Vercel Blob storage.
 const { put } = require('@vercel/blob');
-const KINDS = ['contact', 'careers', 'newsletter'];
+const KINDS = ['contact', 'careers', 'newsletter', 'chat'];
 function slug(s) { return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40) || 'message'; }
 
 module.exports = async (req, res) => {

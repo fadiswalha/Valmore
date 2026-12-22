@@ -65,7 +65,7 @@ th{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute
 <div class="bar"><button type="button" id="dl">Download all answers (CSV)</button><button type="button" class="ghost" id="rf">Refresh</button><button type="button" class="ghost" id="lo">Lock</button></div>
 <div id="list"></div>
 <h2 style="margin:48px 0 6px">Website messages</h2>
-<p class="lede" style="margin-bottom:16px">Contact enquiries, CV registrations and newsletter sign-ups sent from the website, newest first.</p>
+<p class="lede" style="margin-bottom:16px">Contact enquiries, CV registrations, newsletter sign-ups and leads from the website assistant, newest first.</p>
 <div class="bar" id="mtabs"></div>
 <div id="mlist"></div>
 </section>
@@ -114,11 +114,11 @@ document.getElementById('list').addEventListener('click',function(e){var b=e.tar
   if(d.dataset.arm!=='1'){d.dataset.arm='1';d.textContent='Confirm delete';d.style.background='#B42318';d.style.color='#fff';return}
   d.textContent='Deleting…';var c='';try{c=sessionStorage.getItem('vfr')||''}catch(x){}
   fetch('/api/founders-delete',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({passcode:c,url:p._url})}).then(function(r){return r.json()}).then(function(j){if(j.ok)load(c);else{d.textContent='Could not delete'}}).catch(function(){d.textContent='Could not delete'})});
-var msgs=[],mk='all';var KL={contact:'Enquiry',careers:'CV',newsletter:'Newsletter'};
-var FL={name:'Name',organization:'Organisation',email:'Email',tel:'Phone',type:'Type of school',emirate:'Emirate',stage:'Stage',message:'Message',consent:'Consent',role:'Role'};
+var msgs=[],mk='all';var KL={contact:'Enquiry',careers:'CV',newsletter:'Newsletter',chat:'Assistant lead'};
+var FL={name:'Name',organization:'Organisation',email:'Email',tel:'Phone',type:'Type of school',emirate:'Emirate',stage:'Stage',message:'Message',consent:'Consent',role:'Role',phone:'Phone',transcript:'Conversation'};
 function mrender(){
-  var c={all:msgs.length,contact:0,careers:0,newsletter:0};msgs.forEach(function(m){c[m.kind]=(c[m.kind]||0)+1});
-  document.getElementById('mtabs').innerHTML=['all','contact','careers','newsletter'].map(function(k){return '<button type="button" class="'+(mk===k?'':'ghost')+'" data-mk="'+k+'">'+(k==='all'?'All':KL[k])+' ('+c[k]+')</button>'}).join('');
+  var c={all:msgs.length,contact:0,careers:0,newsletter:0,chat:0};msgs.forEach(function(m){c[m.kind]=(c[m.kind]||0)+1});
+  document.getElementById('mtabs').innerHTML=['all','contact','careers','newsletter','chat'].map(function(k){return '<button type="button" class="'+(mk===k?'':'ghost')+'" data-mk="'+k+'">'+(k==='all'?'All':KL[k])+' ('+c[k]+')</button>'}).join('');
   var L=msgs.filter(function(m){return mk==='all'||m.kind===mk});
   document.getElementById('mlist').innerHTML=L.length?L.map(function(m){var i=msgs.indexOf(m),f=m.fields||{};
     var rows=Object.keys(f).map(function(k){return '<tr><th style="text-align:left;padding:6px 14px 6px 0;vertical-align:top;white-space:nowrap">'+esc(FL[k]||k)+'</th><td style="padding:6px 0;white-space:pre-wrap">'+esc(f[k])+'</td></tr>'}).join('');

@@ -1,0 +1,36 @@
+
+.va-btn{position:fixed;bottom:22px;inset-inline-end:22px;z-index:9998;display:flex;align-items:center;gap:10px;height:56px;padding:0 20px 0 16px;border:0;border-radius:28px;background:#2E3192;color:#fff;font:600 15px/1 Outfit,"IBM Plex Sans Arabic",Arial,sans-serif;cursor:pointer;box-shadow:0 14px 30px -12px rgba(28,31,92,.7);transition:transform .2s,background .2s}
+.va-btn:hover{background:#23266F;transform:translateY(-2px)}
+.va-btn svg{width:24px;height:24px;flex:none}
+.va-btn .va-dot{position:absolute;top:8px;inset-inline-start:36px;width:10px;height:10px;border-radius:50%;background:#E03C31;border:2px solid #2E3192}
+.va-panel{position:fixed;bottom:92px;inset-inline-end:22px;z-index:9999;width:390px;max-width:calc(100vw - 24px);height:600px;max-height:calc(100vh - 120px);display:flex;flex-direction:column;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(28,31,92,.55);font:400 15px/1.5 Outfit,"IBM Plex Sans Arabic",Arial,sans-serif;color:#232326;opacity:0;transform:translateY(16px) scale(.98);pointer-events:none;transition:opacity .2s,transform .2s}
+.va-panel.open{opacity:1;transform:none;pointer-events:auto}
+.va-head{display:flex;align-items:center;gap:12px;padding:14px 16px;background:#2E3192;color:#fff;border-bottom:3px solid #C2A56B}
+.va-head img{width:36px;height:24px;object-fit:contain}
+.va-head b{display:block;font-size:16px;font-weight:700}.va-head small{display:block;font-size:12px;opacity:.8}
+.va-x{margin-inline-start:auto;width:36px;height:36px;border:0;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;font-size:20px;line-height:1;cursor:pointer}
+.va-log{flex:1;overflow-y:auto;padding:16px;background:#F4F5F9;display:flex;flex-direction:column;gap:10px}
+.va-m{max-width:86%;padding:10px 14px;border-radius:14px;white-space:pre-wrap;word-wrap:break-word}
+.va-m.b{align-self:flex-start;background:#fff;border:1px solid #E1E3EE;border-start-start-radius:4px}
+.va-m.u{align-self:flex-end;background:#2E3192;color:#fff;border-end-end-radius:4px}
+.va-m a{color:#2E3192;font-weight:600}.va-m.u a{color:#fff}
+.va-typing{display:inline-flex;gap:4px}.va-typing i{width:7px;height:7px;border-radius:50%;background:#AEB2F0;animation:vab 1s infinite}.va-typing i:nth-child(2){animation-delay:.15s}.va-typing i:nth-child(3){animation-delay:.3s}
+@keyframes vab{50%{transform:translateY(-4px);background:#2E3192}}
+.va-chips{display:flex;flex-wrap:wrap;gap:6px}
+.va-chips button{border:1px solid #C9CCE6;background:#fff;color:#2E3192;border-radius:16px;padding:6px 12px;font:500 13px/1.3 inherit;font-family:inherit;cursor:pointer}
+.va-chips button:hover{background:#E9EAF7}
+.va-in{display:flex;gap:8px;padding:12px;border-top:1px solid #E1E3EE;background:#fff}
+.va-in textarea{flex:1;resize:none;height:44px;max-height:110px;border:1px solid #C9CCE6;border-radius:10px;padding:11px 12px;font:inherit;color:#232326;outline:none}
+.va-in textarea:focus{border-color:#2E3192}
+.va-send{width:44px;height:44px;flex:none;border:0;border-radius:10px;background:#E03C31;color:#fff;cursor:pointer}
+.va-send:disabled{opacity:.5;cursor:default}
+.va-send svg{width:20px;height:20px}
+html[dir=rtl] .va-send svg{transform:scaleX(-1)}
+.va-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:0 12px 10px;background:#fff;font-size:11.5px;color:#6A6F78}
+.va-foot button{border:0;background:none;color:#E03C31;font:600 13px/1 inherit;font-family:inherit;cursor:pointer;padding:4px 0;white-space:nowrap}
+.va-lead{display:grid;gap:8px;background:#fff;border:1px solid #E1E3EE;border-radius:12px;padding:12px}
+.va-lead input,.va-lead select{border:1px solid #C9CCE6;border-radius:8px;padding:9px 10px;font:inherit;font-size:14px}
+.va-lead .row{display:flex;gap:8px}.va-lead .row>*{flex:1}
+.va-lead button{border:0;border-radius:8px;background:#E03C31;color:#fff;font:600 14px/1 inherit;font-family:inherit;padding:11px;cursor:pointer}
+@media(max-width:520px){.va-btn span{display:none}.va-btn{padding:0;width:56px;justify-content:center}.va-panel{inset-inline-end:12px;bottom:84px;height:calc(100vh - 110px)}}
+@media print{.va-btn,.va-panel{display:none}}
