@@ -1,4 +1,4 @@
-:root{--navy:#0D1B2A;--navy2:#24364B;--gold:#A8834F;--goldbtn:#8F6D3B;--goldtxt:#7E5F35;--stone:#F5F2EC;--stone2:#ECE6DA;--ink:#2F343B;--mute:#5A5F66;--line:#DCD8D0;
+:root{--navy:#0D1B2A;--navy2:#24364B;--gold:#A8834F;--goldbtn:#8F6D3B;--goldtxt:#7E5F35;--stone:#F5F6F9;--stone2:#ECEEF3;--ink:#2F343B;--mute:#5A5F66;--line:#DADCE5;
 --serif:"Marcellus","Amiri",Georgia,serif;--sans:"Nunito Sans","IBM Plex Sans Arabic",Arial,Helvetica,sans-serif}
 body{font-family:var(--sans)}
 h1,h2,h3,h4{font-family:var(--serif);font-weight:400;letter-spacing:.005em}

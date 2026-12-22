@@ -1,4 +1,4 @@
-.jx{position:relative;width:100%;aspect-ratio:1600/1000;overflow:hidden;border-radius:18px;background:#24524E;color:#FFFFFF;container-type:inline-size}
+.jx{position:relative;width:100%;aspect-ratio:1600/1000;overflow:hidden;border-radius:18px;background:#23266F;color:#FFFFFF;container-type:inline-size}
 .jx-in{position:absolute;top:0;left:0;width:1600px;height:1000px;transform-origin:0 0;transform:scale(var(--s,.5))}
 .jx p{margin:0}
 .jx .riv{stroke-dasharray:1;stroke-dashoffset:1}
