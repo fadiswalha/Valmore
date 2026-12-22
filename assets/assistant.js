@@ -45,7 +45,7 @@ btn.onclick=function(){open(!panel.classList.contains('open'))};
 panel.querySelector('.va-x').onclick=function(){open(false);btn.focus()};
 send.onclick=function(){ask(ta.value)};
 ta.addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();ask(ta.value)}});
-ta.addEventListener('input',function(){ta.style.height='44px';ta.style.height=Math.min(ta.scrollHeight,110)+'px'});
+ta.addEventListener('input',function(){ta.style.height='44px';ta.style.height=Math.min(ta.scrollHeight,110)+'px';ta.style.overflowY=ta.scrollHeight>110?'auto':'hidden'});
 panel.querySelector('.va-lb').onclick=lead;
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&panel.classList.contains('open'))open(false)});
 })();

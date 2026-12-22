@@ -20,7 +20,7 @@
 .va-chips button{border:1px solid #C9CCE6;background:#fff;color:#2E3192;border-radius:16px;padding:6px 12px;font:500 13px/1.3 inherit;font-family:inherit;cursor:pointer}
 .va-chips button:hover{background:#E9EAF7}
 .va-in{display:flex;gap:8px;padding:12px;border-top:1px solid #E1E3EE;background:#fff}
-.va-in textarea{flex:1;resize:none;height:44px;max-height:110px;border:1px solid #C9CCE6;border-radius:10px;padding:11px 12px;font:inherit;color:#232326;outline:none}
+.va-in textarea{flex:1;resize:none;height:44px;max-height:110px;overflow-y:hidden;line-height:1.4;border:1px solid #C9CCE6;border-radius:10px;padding:11px 12px;font:inherit;color:#232326;outline:none}
 .va-in textarea:focus{border-color:#2E3192}
 .va-send{width:44px;height:44px;flex:none;border:0;border-radius:10px;background:#E03C31;color:#fff;cursor:pointer}
 .va-send:disabled{opacity:.5;cursor:default}
