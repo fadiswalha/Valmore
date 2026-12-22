@@ -1,7 +1,7 @@
 
 /* header: cream with a mustard line */
 .vhdr,header.site{background:#FFFFFF!important;border-bottom-color:transparent!important;box-shadow:inset 0 -3px 0 #C2A56B!important}
-.vhdr.scrolled,header.site.scrolled{background:rgba(255,255,255,.97)!important;box-shadow:inset 0 -3px 0 #C2A56B,0 8px 20px rgba(43,43,43,.07)!important}
+.vhdr.scrolled,header.site.scrolled{background:#FFFFFF!important;box-shadow:inset 0 -3px 0 #C2A56B,0 8px 20px rgba(43,43,43,.07)!important}
 
 .vl{display:inline-flex;align-items:center;gap:12px;height:46px;transition:height .3s ease,gap .3s ease;vertical-align:middle}
 .vl-ic{height:100%;width:auto;overflow:visible}
