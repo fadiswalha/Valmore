@@ -11,7 +11,7 @@ var T=AR?{btn:'اسأل فالمور',title:'مساعد فالمور',sub:'ذك�
 var ICON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"/></svg>';
 var SEND='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg>';
 function el(h){var d=document.createElement('div');d.innerHTML=h.trim();return d.firstChild}
-var btn=el('<button class="va-btn" type="button" aria-expanded="false" aria-controls="vaPanel">'+ICON+'<span>'+T.btn+'</span><i class="va-dot"></i></button>');
+var btn=el('<button class="va-btn" type="button" aria-expanded="false" aria-controls="vaPanel"><b class="va-ic"><img src="/assets/valmore-icon.png" alt=""></b><span>'+T.btn+'</span><i class="va-dot"></i></button>');
 var panel=el('<div class="va-panel" id="vaPanel" role="dialog" aria-label="'+T.title+'"><div class="va-head"><img src="/assets/valmore-icon-reversed.png" alt=""><div><b>'+T.title+'</b><small>'+T.sub+'</small></div><button class="va-x" type="button" aria-label="Close">×</button></div><div class="va-log" aria-live="polite"></div><div class="va-in"><textarea rows="1" maxlength="1200" placeholder="'+T.ph+'" aria-label="'+T.ph+'"></textarea><button class="va-send" type="button" aria-label="Send">'+SEND+'</button></div><div class="va-foot"><span>'+T.note+'</span><button type="button" class="va-lb">'+T.lead+'</button></div></div>');
 document.body.appendChild(btn);document.body.appendChild(panel);
 var log=panel.querySelector('.va-log'),ta=panel.querySelector('textarea'),send=panel.querySelector('.va-send');

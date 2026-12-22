@@ -1,8 +1,8 @@
 
-.va-btn{position:fixed;bottom:22px;inset-inline-end:22px;z-index:9998;display:flex;align-items:center;gap:10px;height:56px;padding:0 20px 0 16px;border:0;border-radius:28px;background:#2E3192;color:#fff;font:600 15px/1 Outfit,"IBM Plex Sans Arabic",Arial,sans-serif;cursor:pointer;box-shadow:0 14px 30px -12px rgba(28,31,92,.7);transition:transform .2s,background .2s}
+.va-btn{position:fixed;bottom:22px;inset-inline-end:22px;z-index:9998;display:flex;align-items:center;gap:10px;height:56px;padding:0 20px 0 9px;border:0;border-radius:28px;background:#2E3192;color:#fff;font:600 15px/1 Outfit,"IBM Plex Sans Arabic",Arial,sans-serif;cursor:pointer;box-shadow:0 14px 30px -12px rgba(28,31,92,.7);transition:transform .2s,background .2s}
 .va-btn:hover{background:#23266F;transform:translateY(-2px)}
-.va-btn svg{width:24px;height:24px;flex:none}
-.va-btn .va-dot{position:absolute;top:8px;inset-inline-start:36px;width:10px;height:10px;border-radius:50%;background:#E03C31;border:2px solid #2E3192}
+.va-ic{display:grid;place-items:center;width:38px;height:38px;flex:none;border-radius:50%;background:#fff}.va-ic img{width:27px;height:auto;display:block}
+.va-btn .va-dot{position:absolute;top:7px;inset-inline-start:38px;width:10px;height:10px;border-radius:50%;background:#E03C31;border:2px solid #2E3192}
 .va-panel{position:fixed;bottom:92px;inset-inline-end:22px;z-index:9999;width:390px;max-width:calc(100vw - 24px);height:600px;max-height:calc(100vh - 120px);display:flex;flex-direction:column;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(28,31,92,.55);font:400 15px/1.5 Outfit,"IBM Plex Sans Arabic",Arial,sans-serif;color:#232326;opacity:0;transform:translateY(16px) scale(.98);pointer-events:none;transition:opacity .2s,transform .2s}
 .va-panel.open{opacity:1;transform:none;pointer-events:auto}
 .va-head{display:flex;align-items:center;gap:12px;padding:14px 16px;background:#2E3192;color:#fff;border-bottom:3px solid #C2A56B}
@@ -32,5 +32,5 @@ html[dir=rtl] .va-send svg{transform:scaleX(-1)}
 .va-lead input,.va-lead select{border:1px solid #C9CCE6;border-radius:8px;padding:9px 10px;font:inherit;font-size:14px}
 .va-lead .row{display:flex;gap:8px}.va-lead .row>*{flex:1}
 .va-lead button{border:0;border-radius:8px;background:#E03C31;color:#fff;font:600 14px/1 inherit;font-family:inherit;padding:11px;cursor:pointer}
-@media(max-width:520px){.va-btn span{display:none}.va-btn{padding:0;width:56px;justify-content:center}.va-panel{inset-inline-end:12px;bottom:84px;height:calc(100vh - 110px)}}
+@media(max-width:520px){.va-btn span{display:none}.va-btn{padding:0;width:56px;justify-content:center}.va-btn .va-dot{inset-inline-start:40px}.va-panel{inset-inline-end:12px;bottom:84px;height:calc(100vh - 110px)}}
 @media print{.va-btn,.va-panel{display:none}}
