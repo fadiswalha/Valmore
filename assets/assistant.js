@@ -1,5 +1,5 @@
 (function(){
-var PUBLIC=false;
+var PUBLIC=true;
 try{var q=new URLSearchParams(location.search).get('assistant');if(q==='1')localStorage.setItem('vassist','1');if(q==='0')localStorage.removeItem('vassist');}catch(e){}
 var on=PUBLIC;try{on=on||localStorage.getItem('vassist')==='1'}catch(e){}
 if(!on)return;
