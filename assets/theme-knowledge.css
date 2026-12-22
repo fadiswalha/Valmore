@@ -104,6 +104,9 @@ html.th-k [style*="background: #8F6D3B"],html.th-k [style*="background:#8F6D3B"]
 html.th-k [style*="background: #8F6D3B"] [style*="color"],html.th-k [style*="background:#8F6D3B"] [style*="color"]{color:#FFFFFF!important}
 html.th-k a[style*="background: #8F6D3B"]:hover{background:#B92E25!important}
 @media(max-width:480px){form[action*="formsubmit"]{flex:1 1 100%!important;min-width:0!important;max-width:100%!important}form[action*="formsubmit"] label,form[action*="formsubmit"] input,form[action*="formsubmit"] select{min-width:0!important;max-width:100%!important}}
+nav.main a,.vnav a{white-space:nowrap}
+@media(min-width:1001px) and (max-width:1340px){nav.main,.vnav{gap:16px!important;font-size:14px!important}nav.main .btn,.vnav .vbtn{padding:0 14px!important;font-size:14px!important}}
+@media(min-width:1001px) and (max-width:1120px){nav.main,.vnav{gap:12px!important;font-size:13.5px!important}.vl-w{display:none!important}}
 .btn.ghost,a.btn.ghost{text-transform:none!important;letter-spacing:0!important}
 html.th-k .vtop{background:#232326!important}
 .vtop a,.vtop span{color:#FFFFFF}
