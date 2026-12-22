@@ -9,7 +9,7 @@
 .vl-r{width:2px;align-self:stretch;margin:3px 0;background:#C68C29;transform-origin:50% 50%}
 .vl-w{display:flex;flex-direction:column;justify-content:center;line-height:1;white-space:nowrap}
 .vl-w b{font:800 30px/.9 "Barlow Condensed",Arial,sans-serif;letter-spacing:.06em;color:#0B4848;transition:font-size .3s ease}
-.vl-w i{font:700 8.2px/1 "Barlow",Arial,sans-serif;font-style:normal;letter-spacing:.43em;color:#B07C26;margin-top:5px;transition:font-size .3s ease,letter-spacing .3s ease}
+.vl-w i{font:700 8.2px/1 "Barlow",Arial,sans-serif;font-style:normal;letter-spacing:.98em;color:#B07C26;margin-top:5px;transition:font-size .3s ease,letter-spacing .3s ease}
 /* hover: the strokes spread apart and lift */
 a:hover>.vl .vl-t,a:focus-visible>.vl .vl-t{transform:translateY(9%)}
 a:hover>.vl .vl-m,a:focus-visible>.vl .vl-m{transform:translate(-4%,-16%)}
@@ -18,7 +18,7 @@ a:hover>.vl .vl-g,a:hover>.vl .vl-d,a:focus-visible>.vl .vl-g,a:focus-visible>.v
 @keyframes vlIn{from{opacity:0;transform:translate(-28%,-30%) rotate(-8deg)}to{opacity:1;transform:none}}
 @keyframes vlRule{from{transform:scaleY(0)}to{transform:none}}
 @keyframes vlName{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
-@keyframes vlTag{from{opacity:0;letter-spacing:.1em}to{opacity:1;letter-spacing:.43em}}
+@keyframes vlTag{from{opacity:0;letter-spacing:.1em}to{opacity:1;letter-spacing:.98em}}
 .vl-play .vl-s{animation:vlIn .8s cubic-bezier(.2,1.2,.4,1) backwards}
 .vl-play .vl-t{animation-delay:.05s}.vl-play .vl-m{animation-delay:.25s}.vl-play .vl-g,.vl-play .vl-d{animation-delay:.42s}
 .vl-play .vl-r{animation:vlRule .5s ease .6s both}

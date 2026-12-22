@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brand sample – Valmore Education</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/valmore-icon-cube.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#2E3192;--blue2:#23266F;--red:#E03C31;--red2:#B92E25;--ink:#232326;--ink2:#38383C;--gold:#C2A56B;--mist:#F1F2F6;--line:#DADCE5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:400 17px/1.6 Outfit,Arial,sans-serif;color:var(--ink);background:#fff}
+a{color:inherit}
+.w{max-width:1200px;margin:0 auto;padding:0 28px}
+.note{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:8px 16px}
+.note b{color:var(--gold)}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:80px;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:40px}
+.brand .lw{display:flex;flex-direction:column;line-height:1;font-weight:800;font-size:25px;letter-spacing:.04em;color:var(--blue)}
+.brand .lw i{font-style:normal;font-weight:600;font-size:9.6px;letter-spacing:.62em;color:var(--red);margin-top:5px}
+nav{display:flex;gap:26px;align-items:center;font-weight:500;font-size:15px}
+nav a{text-decoration:none;position:relative;padding:6px 0}
+nav a:not(.btn)::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:3px;background:var(--red);transition:right .25s}
+nav a:not(.btn):hover::after{right:0}
+.btn{display:inline-flex;align-items:center;gap:8px;font:700 15px/1 Outfit,sans-serif;text-decoration:none;padding:15px 24px;border-radius:0;border:2px solid transparent;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.red{background:var(--red);color:#fff}.btn.red:hover{background:var(--red2)}
+.btn.line{border-color:var(--blue);color:var(--blue)}.btn.line:hover{background:var(--blue);color:#fff}
+.btn.white{background:#fff;color:var(--red)}
+.kick{display:inline-block;font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-bottom:14px}
+h1,h2,h3,h4{font-family:Outfit,sans-serif;margin:0;line-height:1.05;letter-spacing:-.01em}
+/* hero */
+.hero{background:linear-gradient(90deg,#fff 0 58%,var(--mist) 58% 100%);overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;min-height:640px;padding-top:40px;padding-bottom:40px}
+.hero h1{font-size:clamp(44px,6vw,76px);font-weight:800;color:var(--blue)}
+.hero h1 span{color:var(--red)}
+.hero p{font-size:20px;max-width:520px;margin:22px 0 32px;color:var(--ink2)}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.awards{display:flex;gap:12px;margin-top:40px;flex-wrap:wrap}
+.award{display:flex;flex-direction:column;justify-content:space-between;width:118px;height:118px;padding:12px;font-weight:700;font-size:13px;line-height:1.15}
+.award small{font-weight:500;font-size:11px}
+.aw-b{background:var(--blue);color:#fff}.aw-r{background:var(--red);color:#fff}.aw-d{background:var(--ink);color:#fff}.aw-d b{color:var(--gold);font-size:22px}
+/* cube stack (two visible faces, like stacked display cubes) */
+.stage{display:flex;justify-content:center;align-items:flex-end;padding:30px 0 10px}
+.stack{display:flex;flex-direction:column;align-items:center}
+.cube{--s:190px;position:relative;display:flex;width:calc(var(--s)*1.42);height:var(--s);margin-top:calc(var(--s)*.06);animation:drop .9s cubic-bezier(.2,.8,.2,1.15) both;animation-delay:calc(.54s - var(--i)*.18s);filter:drop-shadow(0 14px 14px rgba(20,20,40,.18))}
+.cube:nth-child(1){--s:142px;translate:10px 0}.cube:nth-child(2){--s:170px;translate:-6px 0}.cube:nth-child(3){--s:196px;translate:4px 0}.cube:nth-child(4){--s:226px}
+.f{padding:16px;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.fr{width:var(--s);height:var(--s);flex:none}
+.sd{width:calc(var(--s)*.42);height:var(--s);flex:none;overflow:hidden;transform-origin:left center;transform:skewY(-14deg)}
+.sdi{width:var(--s);height:var(--s);transform:scaleX(.42);transform-origin:left center;filter:brightness(.8)}
+.c-blue .f{background:var(--blue);color:#fff}.c-red .f{background:var(--red);color:#fff}.c-dark .f{background:var(--ink);color:#fff}.c-white .f{background:#fff;color:var(--blue);align-items:center;text-align:center}
+.c-white .sdi{filter:brightness(.88)}
+.f .k{font-weight:800;font-size:22px;line-height:1.05}.f .k.big{font-size:28px}.f .s{font-size:13px;opacity:.85}.f .s.small{font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.f em{font-style:normal;font-weight:700;margin-top:10px;font-size:13px}.f em.gold{color:var(--gold);font-size:24px}
+.f .huge{font-weight:800;font-size:42px;line-height:.95}
+.f img{width:62%}.f .lw{display:flex;flex-direction:column;font-weight:800;font-size:21px;letter-spacing:.04em;margin-top:8px;line-height:1}.f .lw i{font-style:normal;font-weight:600;font-size:7.5px;letter-spacing:.62em;color:var(--red);margin-top:4px}
+.c-blue .f{justify-content:space-between}
+@keyframes drop{from{opacity:0;translate:0 -140px}to{opacity:1}}
+.stack:hover .cube{animation:float 2.4s ease-in-out infinite;animation-delay:calc(var(--i)*.15s)}
+@keyframes float{50%{transform:translateY(-8px)}}
+/* sections */
+section.b{padding:100px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:44px;flex-wrap:wrap}
+.head h2{font-size:clamp(34px,4.2vw,52px);font-weight:800;color:var(--blue);max-width:640px}
+.head p{max-width:420px;margin:0;color:var(--ink2)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.tile{position:relative;display:flex;flex-direction:column;aspect-ratio:1/1;padding:30px;text-decoration:none;transition:transform .25s,box-shadow .25s;overflow:hidden}
+.tile:hover{transform:translateY(-6px);box-shadow:0 22px 40px -18px rgba(20,20,40,.45);z-index:2}
+.tile .tn{font-weight:800;font-size:15px;letter-spacing:.12em}
+.tile h3{font-size:54px;font-weight:800;margin-top:auto}
+.tile p{margin:10px 0 18px;font-size:16px;max-width:300px}
+.tile .ta{font-weight:700;font-size:14px}
+.t-blue{background:var(--blue);color:#fff}.t-red{background:var(--red);color:#fff}.t-dark{background:var(--ink);color:#fff}.t-dark .tn,.t-dark .ta{color:var(--gold)}
+.t-white{background:#fff;color:var(--blue);outline:1px solid var(--line);outline-offset:-1px}.t-white .ta{color:var(--red)}
+.tile::after{content:"";position:absolute;right:-40px;top:-40px;width:120px;height:120px;background:rgba(255,255,255,.08);transform:rotate(45deg)}
+/* band */
+.band{background:var(--ink);color:#fff;padding:70px 0}
+.band .w{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.stat b{display:block;font-weight:800;font-size:64px;line-height:1;color:var(--gold)}
+.stat span{display:block;margin-top:10px;font-size:15px;opacity:.85;max-width:200px}
+.stat{border-left:3px solid var(--red);padding-left:18px}
+/* steps */
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:s}
+.steps li{background:var(--mist);padding:28px 24px 30px;border-top:6px solid var(--blue);opacity:0;transform:translateY(20px);transition:.6s;transition-delay:calc(var(--i)*.12s)}
+.steps li:nth-child(2n){border-top-color:var(--red)}
+.in .steps li{opacity:1;transform:none}
+.sq{display:grid;place-items:center;width:46px;height:46px;background:var(--blue);color:#fff;font-weight:800;font-size:20px;margin-bottom:22px}
+.steps li:nth-child(2n) .sq{background:var(--red)}
+.steps h4{font-size:22px;font-weight:700;color:var(--blue);margin-bottom:8px}.steps p{margin:0;font-size:15px;color:var(--ink2)}
+/* palette */
+.pal{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin-top:10px}
+.pal div{aspect-ratio:1/1.1;padding:16px;display:flex;flex-direction:column;justify-content:flex-end;font-size:13px;font-weight:600}
+.pal b{font-size:17px}
+/* final */
+.final{background:var(--red);color:#fff;padding:90px 0;position:relative;overflow:hidden}
+.final h2{font-size:clamp(52px,8vw,112px);font-weight:800;line-height:.92}
+.final .w{display:grid;grid-template-columns:1.2fr .8fr;align-items:end;gap:30px}
+.final p{font-size:19px;margin:0 0 26px}
+.final::after{content:"";position:absolute;right:-90px;bottom:-90px;width:300px;height:300px;background:var(--red2);transform:rotate(18deg)}
+footer{background:var(--ink);color:#fff;padding:46px 0;font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer .brand .lw{color:#fff}footer .lw i{color:var(--gold)}
+footer small{opacity:.7}
+@media(max-width:980px){.hero{background:#fff}.hero .w{grid-template-columns:1fr;min-height:0}.tiles{grid-template-columns:1fr 1fr}.band .w,.steps{grid-template-columns:1fr 1fr}.pal{grid-template-columns:repeat(3,1fr)}.final .w{grid-template-columns:1fr}nav a:not(.btn){display:none}}
+@media(max-width:600px){nav .btn{padding:12px 14px;font-size:13px;white-space:nowrap}.brand .lw{font-size:21px}.brand img{height:32px}.tiles{grid-template-columns:1fr}.tile{aspect-ratio:auto;min-height:260px}.band .w,.steps{grid-template-columns:1fr}.stack{transform:scale(.74);transform-origin:top center;margin-bottom:-190px}.awards .award{width:100px;height:100px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.steps li{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="note">Brand sample · a proposed look in <b>blue, red, charcoal and gold</b> · not linked from the live site</div>
+<header><div class="w">
+<a class="brand" href="/"><img src="/assets/valmore-icon-cube.svg" alt=""><span class="lw">VALMORE<i>EDUCATION</i></span></a>
+<nav><a href="/about">About</a><a href="/packages">Packages</a><a href="/school-management">School management</a><a href="/insights">Insights</a><a class="btn red" href="/contact">Book a consultation</a></nav>
+</div></header>
+
+<section class="hero"><div class="w">
+<div>
+<span class="kick">School setup and management · UAE</span>
+<h1>From the first plan to a school <span>families trust.</span></h1>
+<p>Valmore Education plans, builds and runs schools for investors, owners and international brands, with one accountable team from feasibility to handover.</p>
+<div class="cta"><a class="btn red" href="/contact">Book a consultation</a><a class="btn line" href="/packages">See our six packages</a></div>
+<div class="awards">
+<div class="award aw-b">Ajman Free Zone<small>Licensed establishment</small></div>
+<div class="award aw-d"><span>Services</span><b>38</b></div>
+<div class="award aw-r">Regulator-ready<small>from day one</small></div>
+</div>
+</div>
+<div class="stage"><div class="stack"><div class="cube c-blue" style="--i:0"><div class="f fr"><b class="k">Six packages</b><span class="s">One partner</span><em>UAE · 2026</em></div><div class="sd"><div class="f sdi"><b class="k">Six packages</b><span class="s">One partner</span><em>UAE · 2026</em></div></div></div><div class="cube c-white" style="--i:1"><div class="f fr"><img src="/assets/valmore-icon-cube.svg" alt=""><span class="lw">VALMORE<i>EDUCATION</i></span></div><div class="sd"><div class="f sdi"><img src="/assets/valmore-icon-cube.svg" alt=""><span class="lw">VALMORE<i>EDUCATION</i></span></div></div></div><div class="cube c-dark" style="--i:2"><div class="f fr"><span class="s small">Plan · Build · Operate</span><b class="k big">38 SERVICES</b><em class="gold">2026</em></div><div class="sd"><div class="f sdi"><span class="s small">Plan · Build · Operate</span><b class="k big">38 SERVICES</b><em class="gold">2026</em></div></div></div><div class="cube c-red" style="--i:3"><div class="f fr"><b class="huge">Great<br>Schools<br>Start</b></div><div class="sd"><div class="f sdi"><b class="huge">Great<br>Schools<br>Start</b></div></div></div></div></div>
+</div></section>
+
+<section class="b"><div class="w">
+<div class="head"><div><span class="kick">What we offer</span><h2>Six packages, one partner.</h2></div><p>Each package is a block you can stack. Start with one, or build the whole school with us.</p></div>
+<div class="tiles"><a class="tile t-blue" href="/packages#pkg-plan"><span class="tn">01</span><h3>Plan</h3><p>Feasibility, site and concept before a dirham is committed.</p><span class="ta">Explore →</span></a><a class="tile t-red" href="/packages#pkg-build"><span class="tn">02</span><h3>Build</h3><p>Permits, design brief and fit-out managed to opening day.</p><span class="ta">Explore →</span></a><a class="tile t-dark" href="/packages#pkg-operate"><span class="tn">03</span><h3>Operate</h3><p>Leadership, staffing and systems for a confident first year.</p><span class="ta">Explore →</span></a><a class="tile t-white" href="/packages#pkg-sustain"><span class="tn">04</span><h3>Sustain</h3><p>Inspection readiness and quality that holds year after year.</p><span class="ta">Explore →</span></a><a class="tile t-blue" href="/packages#pkg-manage"><span class="tn">05</span><h3>Manage</h3><p>Full school management, accountable to results you set.</p><span class="ta">Explore →</span></a><a class="tile t-red" href="/packages#pkg-grow"><span class="tn">06</span><h3>Grow</h3><p>Enrolment, reputation and expansion to a second campus.</p><span class="ta">Explore →</span></a></div>
+</div></section>
+
+<section class="band"><div class="w">
+<div class="stat"><b>6</b><span>packages from plan to growth</span></div>
+<div class="stat"><b>38</b><span>services, each with a named owner</span></div>
+<div class="stat"><b>7</b><span>emirates we work across</span></div>
+<div class="stat"><b>2</b><span>working days to a first reply</span></div>
+</div></section>
+
+<section class="b" id="how"><div class="w">
+<div class="head"><div><span class="kick">How we work</span><h2>From first conversation to handover.</h2></div></div>
+<ol class="steps"><li style="--i:0"><span class="sq">1</span><h4>Conversation</h4><p>We listen to your plans and your constraints.</p></li><li style="--i:1"><span class="sq">2</span><h4>Proposal</h4><p>A clear scope, timeline and fixed fee.</p></li><li style="--i:2"><span class="sq">3</span><h4>Delivery</h4><p>One accountable team, monthly reporting.</p></li><li style="--i:3"><span class="sq">4</span><h4>Handover or stay</h4><p>You take the keys, or we run it with you.</p></li></ol>
+</div></section>
+
+<section class="b" style="padding-top:0"><div class="w">
+<div class="head"><div><span class="kick">The palette</span><h2>Bold blocks, clear colours.</h2></div><p>Royal blue leads, red calls to action, charcoal carries numbers and gold marks the year and the detail.</p></div>
+<div class="pal">
+<div style="background:#2E3192;color:#fff"><b>Royal blue</b>#2E3192</div>
+<div style="background:#E03C31;color:#fff"><b>Signal red</b>#E03C31</div>
+<div style="background:#232326;color:#fff"><b>Charcoal</b>#232326</div>
+<div style="background:#C2A56B;color:#232326"><b>Gold</b>#C2A56B</div>
+<div style="background:#F1F2F6;color:#232326"><b>Mist</b>#F1F2F6</div>
+<div style="background:#fff;color:#232326;outline:1px solid #DADCE5;outline-offset:-1px"><b>White</b>#FFFFFF</div>
+</div>
+</div></section>
+
+<section class="final"><div class="w">
+<h2>Great<br>schools<br>start here.</h2>
+<div style="position:relative;z-index:1"><p>Tell us where you are in your project. We'll come back within two working days with a clear next step.</p><a class="btn white" href="/contact">Book a consultation</a></div>
+</div></section>
+
+<footer><div class="w">
+<a class="brand" href="/"><img src="/assets/valmore-icon-cube.svg" alt=""><span class="lw">VALMORE<i>EDUCATION</i></span></a>
+<small>© 2026 Valmore Education FZE · Ajman Free Zone, UAE</small>
+</div></footer>
+<script>
+(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.2});document.querySelectorAll('#how').forEach(function(s){io.observe(s)})})();
+</script>
+</body>
+</html>
