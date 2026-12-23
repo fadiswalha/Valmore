@@ -33,4 +33,12 @@ html[dir=rtl] .va-send svg{transform:scaleX(-1)}
 .va-lead .row{display:flex;gap:8px}.va-lead .row>*{flex:1}
 .va-lead button{border:0;border-radius:8px;background:#E03C31;color:#fff;font:600 14px/1 inherit;font-family:inherit;padding:11px;cursor:pointer}
 @media(max-width:520px){.va-btn span{display:none}.va-btn{padding:0;width:56px;justify-content:center}.va-btn .va-dot{inset-inline-start:40px}.va-panel{inset-inline-end:12px;bottom:84px;height:calc(100vh - 110px)}}
-@media print{.va-btn,.va-panel{display:none}}
+.va-wa{position:fixed;bottom:90px;inset-inline-end:26px;z-index:9997;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#25D366;color:#fff;box-shadow:0 12px 26px -12px rgba(0,0,0,.45);transition:transform .2s}
+.va-wa:hover{transform:translateY(-2px) scale(1.04)}
+.va-wa svg{width:26px;height:26px}
+.va-wa .va-tip{position:absolute;inset-inline-end:58px;white-space:nowrap;background:#232326;color:#fff;font:500 13px/1 Outfit,"IBM Plex Sans Arabic",Arial,sans-serif;padding:8px 10px;border-radius:6px;opacity:0;transform:translateX(6px);transition:.2s;pointer-events:none}
+html[dir=rtl] .va-wa .va-tip{transform:translateX(-6px)}
+.va-wa:hover .va-tip,.va-wa:focus-visible .va-tip{opacity:1;transform:none}
+.va-panel.open~.va-wa{opacity:0;pointer-events:none}
+@media(max-width:520px){.va-wa{bottom:86px;inset-inline-end:26px}.va-wa .va-tip{display:none}}
+@media print{.va-btn,.va-panel,.va-wa{display:none}}
